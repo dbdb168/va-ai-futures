@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "next_check": "2026-11-29",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
@@ -17,38 +17,28 @@
       "published": "2026-10-04",
       "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "A locally-branded AI readiness initiative in Roanoke signals grassroots capacity-building beyond traditional tech hubs, suggesting distributed fluency development if implementation reaches beyond evaluation to actual training and peer networks.",
-      "fetched": "2026-11-28"
+      "signal_reading": "A community-led evaluation initiative in Roanoke Valley signals grassroots capacity-building for AI adoption outside traditional tech hubs, suggesting distributed fluency development through local ownership rather than platform dependence or metro concentration.",
+      "fetched": "2026-11-29"
     },
     {
-      "title": "AI is already common in Virginia Beach high schools. Leaders weigh guardrails - WTKR",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNem9uM2l6Snc5SGtrZDlMQUszdkFabGMwV3Z4cXdYenprTlZwQmRCNXFScWc1NXNHNkhvbzRfeDhhbnhFODl3eEJ5TWdDcVdpMlJEbnpCWFc5UzIzRTA5M2ZzdVB0RUVKV1lRZmVoQzlzWk1KUzhQRFJRVk9kWlNXNWlGLWNKa0JQcVFEbUxQbUFUekY2eGxWckpheUJ0LTN6VXkxcUNvMFBYWnJsY0YtZWVMcVVTSFBNSEdkOF94cXNhSU5iUnlyVkJEZ0dzNXc?oc=5",
-      "source": "WTKR",
-      "published": "2026-11-21",
-      "region": "Hampton Roads",
-      "scenario": "Software Does It For You",
-      "signal_reading": "AI already embedded in Virginia Beach high schools with leaders now considering guardrails indicates platform-driven shallow adoption has already distributed broadly, with governance catching up to usage rather than capability-building leading deployment.",
-      "fetched": "2026-11-28"
-    },
-    {
-      "title": "VCU partners with the Better Business Bureau to bring AI support to Central Virginia businesses - VCU News",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRlZmMVoyS0pKWEVnWXBLS1BXS2h4TEZzLW1HWDM1bGlsUHFORWZyRWdrd1hDR0tqTTRlRUFQdXlJV0tSOWo5b1FTWnIwbTNlcVFYUWdqOXByTTBRZFJzWGJMa3JhVFNoXzl2UXdRNkpFcUQxaHpNLUxuX2s3TWN3VDdtZ1NTTnR3dVY1OHZvTXh6cnZSd1c3ZmhxS0NQMi1ISVBPQkk4VVdoWVpSNzhqRmMzT1lwNzF3bzJma0Y1QUV3UQ?oc=5",
-      "source": "VCU News",
-      "published": "2026-11-18",
-      "region": "Richmond Metro",
+      "title": "UVA President Scott Beardsley charts University’s future in artificial intelligence - UVA Today",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVjB5LWNHOTc5UUF0T0pkSFZ3Ylh3UHdVYzI1bXNFbDRYWEhnMk5RWm92dWR3djVwUWJreVB0cWF4dUVJbjdHRjZJMkFTdnZ2RGYwYVZxWnVQcUxabjl2dDRMZlcxR1Babk92NXlOYXhHUlBXUWxmaTBYdVpDYmZzOXZkeFZLLXc1QlpKOFNvdHRManNEX2FwbG5IOGZHT0pZMldEV1NvY1lGdmNZWXBoNDc5SQ?oc=5",
+      "source": "UVA Today",
+      "published": "2026-11-20",
+      "region": "Statewide (Charlottesville anchor)",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "VCU partnering with BBB to deliver AI support concentrates expertise in Richmond's academic-business corridor, creating a hub-spoke model where Central Virginia businesses access centralized knowledge rather than building distributed internal capacity.",
-      "fetched": "2026-11-28"
+      "signal_reading": "UVA's presidential focus on AI strategy concentrates research and educational infrastructure in an established academic hub, reinforcing knowledge production in metro-adjacent areas while raising questions about knowledge transfer to underserved regions.",
+      "fetched": "2026-11-29"
     },
     {
-      "title": "Warner, Anthropic launch AI pilot to help Hampton Roads military families find local resources - The Legacy Newspaper",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWlR3Z1daMjE3Rzl5aWx3aDNycnp3Z193emZCYzVLMTRZc2NTQnltZXEwQUE0OU0xQUdUT2I5eVk4RmM0WUJUd2ZlTHQyZmYxT2VkMjRuX2xjemxPU0lBbXNCQUdDQk5qZGQ5OVFaYTJFdVJ1OHRLdmlraFI3TmFuaWlKd3N1R0t6anpVQXBhYW16bnVOMjJSUEFabW9OZlFtY3Y4Wkc3Vnl4WEQxbUZaWGQweFZXeDRmM1hXcDJmQW1kY3hK?oc=5",
-      "source": "The Legacy Newspaper",
-      "published": "2026-11-14",
+      "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTThVY1JRdlZMQzQ1UWx1ZERBakpGQmhVazcwak1EOV91U01SaTVzZ25wX3hSOXRwQi1yaVRPa1JpVnBjZ2lyYmZkZlBKc25tNDVQOUNGNlluQmMwbmc?oc=5",
+      "source": "City of Norfolk (.gov)",
+      "published": "2026-10-05",
       "region": "Hampton Roads",
       "scenario": "Software Does It For You",
-      "signal_reading": "Senator Warner deploying Anthropic's platform AI to serve military families represents shallow but high-impact distributed adoption—solving real problems through vendor tools rather than developing regional AI development capability.",
-      "fetched": "2026-11-28"
+      "signal_reading": "Norfolk PD's implementation of turnkey AI for non-emergency calls represents shallow, platform-delivered adoption in a mid-tier metro—distributed geographically but not building deep local AI capability or fluency.",
+      "fetched": "2026-11-29"
     },
     {
       "title": "ODU, CHKD want to map hotspots of childhood asthma in Hampton Roads with AI - WHRO",
@@ -57,8 +47,18 @@
       "published": "2026-11-11",
       "region": "Hampton Roads",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "ODU and CHKD using AI for asthma mapping demonstrates deep technical application concentrated in research institutions, potentially widening the gap between university-led innovation and community-level AI fluency unless knowledge transfer occurs.",
-      "fetched": "2026-11-28"
+      "signal_reading": "ODU-CHKD partnership using AI for health mapping demonstrates deep technical capability emerging in Hampton Roads' research institutions, but concentration in university-hospital nexus rather than community-wide distribution signals hub-based excellence.",
+      "fetched": "2026-11-29"
+    },
+    {
+      "title": "Google revealed as company considering Roanoke County site for data center - Virginia Business",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JV0RqUmNYY3E0c0dIOGU3Z0cwcEU1OUxsTU1HczliSnVYeEZVd1QzYmUybzJRTGxmeXJkWlluV3ktV1E2ZkNLa09QdkdQcEhBNnk0OW9PU1ZDelo4TTZlMHRDWGg1YllteGFuNC1oUUk0bGFGeUs0dFZGS3FjZnM?oc=5",
+      "source": "Virginia Business",
+      "published": "2026-10-16",
+      "region": "Roanoke / New River Valley",
+      "scenario": "Pockets of Excellence",
+      "signal_reading": "Google's potential data center in Roanoke County represents infrastructure concentration that could enable local capability development, but signals a scenario where AI capacity follows corporate investment patterns rather than organic, distributed adoption.",
+      "fetched": "2026-11-29"
     }
   ]
 }
