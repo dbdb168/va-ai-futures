@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-11-29",
-  "next_check": "2026-11-29",
+  "next_check": "2026-11-30",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
     "Virginia Business (virginiabusiness.com)",
@@ -17,17 +17,17 @@
       "published": "2026-10-04",
       "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "A community-led evaluation initiative in Roanoke Valley signals grassroots capacity-building for AI adoption outside traditional tech hubs, suggesting distributed fluency development through local ownership rather than platform dependence or metro concentration.",
+      "signal_reading": "A grassroots regional initiative evaluating AI adoption signals potential for distributed capability building in mid-sized markets, though success depends on whether evaluation translates to deep implementation or remains exploratory.",
       "fetched": "2026-11-29"
     },
     {
-      "title": "UVA President Scott Beardsley charts University’s future in artificial intelligence - UVA Today",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVjB5LWNHOTc5UUF0T0pkSFZ3Ylh3UHdVYzI1bXNFbDRYWEhnMk5RWm92dWR3djVwUWJreVB0cWF4dUVJbjdHRjZJMkFTdnZ2RGYwYVZxWnVQcUxabjl2dDRMZlcxR1Babk92NXlOYXhHUlBXUWxmaTBYdVpDYmZzOXZkeFZLLXc1QlpKOFNvdHRManNEX2FwbG5IOGZHT0pZMldEV1NvY1lGdmNZWXBoNDc5SQ?oc=5",
-      "source": "UVA Today",
-      "published": "2026-11-20",
-      "region": "Statewide (Charlottesville anchor)",
-      "scenario": "Pockets of Excellence",
-      "signal_reading": "UVA's presidential focus on AI strategy concentrates research and educational infrastructure in an established academic hub, reinforcing knowledge production in metro-adjacent areas while raising questions about knowledge transfer to underserved regions.",
+      "title": "AI is already common in Virginia Beach high schools. Leaders weigh guardrails - WTKR",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNem9uM2l6Snc5SGtrZDlMQUszdkFabGMwV3Z4cXdYenprTlZwQmRCNXFScWc1NXNHNkhvbzRfeDhhbnhFODl3eEJ5TWdDcVdpMlJEbnpCWFc5UzIzRTA5M2ZzdVB0RUVKV1lRZmVoQzlzWk1KUzhQRFJRVk9kWlNXNWlGLWNKa0JQcVFEbUxQbUFUekY2eGxWckpheUJ0LTN6VXkxcUNvMFBYWnJsY0YtZWVMcVVTSFBNSEdkOF94cXNhSU5iUnlyVkJEZ0dzNXc?oc=5",
+      "source": "WTKR",
+      "published": "2026-11-21",
+      "region": "Hampton Roads",
+      "scenario": "Software Does It For You",
+      "signal_reading": "AI already common in Virginia Beach high schools with leaders now adding guardrails indicates rapid platform-driven adoption reaching distributed regions, but focus on governance rather than capability development suggests shallow integration.",
       "fetched": "2026-11-29"
     },
     {
@@ -37,27 +37,27 @@
       "published": "2026-10-05",
       "region": "Hampton Roads",
       "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk PD's implementation of turnkey AI for non-emergency calls represents shallow, platform-delivered adoption in a mid-tier metro—distributed geographically but not building deep local AI capability or fluency.",
+      "signal_reading": "Norfolk police deploying turnkey AI for non-emergency call handling demonstrates distributed adoption of pre-built solutions in public services, spreading AI geographically but without building local technical depth.",
       "fetched": "2026-11-29"
     },
     {
-      "title": "ODU, CHKD want to map hotspots of childhood asthma in Hampton Roads with AI - WHRO",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSUVpSVZHWTFYN214bERPSnE3SThCdzI5am9UOGMxUHBtd1Nmc2ZWT2JuckJLVTNhMUI3UjVydWU4am1Gc29uQnBZaVlrazBfRlVsc1Uwd091ZE0tdWJQYTRMa2pWbERab3RZVFJwWWRGUUxYRzZvTTk5LXlVRGhvUUdOQzRJUDRXREZLRU1HTmNnN2VIQTVFZlVrYVdvTVFKLUN2R3g5S19ReWZRckxqQ3VWaw?oc=5",
-      "source": "WHRO",
-      "published": "2026-11-11",
-      "region": "Hampton Roads",
+      "title": "VCU partners with the Better Business Bureau to bring AI support to Central Virginia businesses - VCU News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRlZmMVoyS0pKWEVnWXBLS1BXS2h4TEZzLW1HWDM1bGlsUHFORWZyRWdrd1hDR0tqTTRlRUFQdXlJV0tSOWo5b1FTWnIwbTNlcVFYUWdqOXByTTBRZFJzWGJMa3JhVFNoXzl2UXdRNkpFcUQxaHpNLUxuX2s3TWN3VDdtZ1NTTnR3dVY1OHZvTXh6cnZSd1c3ZmhxS0NQMi1ISVBPQkk4VVdoWVpSNzhqRmMzT1lwNzF3bzJma0Y1QUV3UQ?oc=5",
+      "source": "VCU News",
+      "published": "2026-11-18",
+      "region": "Richmond Metro",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "ODU-CHKD partnership using AI for health mapping demonstrates deep technical capability emerging in Hampton Roads' research institutions, but concentration in university-hospital nexus rather than community-wide distribution signals hub-based excellence.",
+      "signal_reading": "VCU-BBB partnership bringing AI support to Central Virginia businesses concentrates expertise through institutional hubs rather than building distributed capacity, reinforcing the pattern of knowledge flowing from metro centers outward.",
       "fetched": "2026-11-29"
     },
     {
-      "title": "Google revealed as company considering Roanoke County site for data center - Virginia Business",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JV0RqUmNYY3E0c0dIOGU3Z0cwcEU1OUxsTU1HczliSnVYeEZVd1QzYmUybzJRTGxmeXJkWlluV3ktV1E2ZkNLa09QdkdQcEhBNnk0OW9PU1ZDelo4TTZlMHRDWGg1YllteGFuNC1oUUk0bGFGeUs0dFZGS3FjZnM?oc=5",
-      "source": "Virginia Business",
-      "published": "2026-10-16",
-      "region": "Roanoke / New River Valley",
-      "scenario": "Pockets of Excellence",
-      "signal_reading": "Google's potential data center in Roanoke County represents infrastructure concentration that could enable local capability development, but signals a scenario where AI capacity follows corporate investment patterns rather than organic, distributed adoption.",
+      "title": "AI pressure grows on Richmond's young workforce - Axios",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOGQybFFFLXBfQ0t1QXE3OGJ6M1JoVnJZakloMEJNRmJSOGo5MEM3cmF5VUpDbUNGWVZsWWRoRkZjU1ZNWl9pdC16WDB4VEZOSmlrOW12Sy1WelE5aHhNYzRhbERMNEJUNjI5cF9NZ3lCZUZ6X1BtT3NkWmtPYTNLZlNfWmlHajBPeGpnd3N5dlNsS3pOWjF3TFdjbFhkN3pKd3hqQ1NoRWI2SE5NanhtSnUtNm11OVdBWTY1VQ?oc=5",
+      "source": "Axios",
+      "published": "2026-04-02",
+      "region": "Richmond Metro",
+      "scenario": "The Widening Gap",
+      "signal_reading": "AI creating pressure on Richmond's young workforce without corresponding deep skill development programs signals displacement risk in secondary metros that lack NoVA's concentrated resources to rapidly upskill workers.",
       "fetched": "2026-11-29"
     }
   ]
