@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "next_check": "2026-11-30",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
@@ -17,8 +17,18 @@
       "published": "2026-10-04",
       "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "A grassroots regional initiative evaluating AI adoption signals potential for distributed capability building in mid-sized markets, though success depends on whether evaluation translates to deep implementation or remains exploratory.",
-      "fetched": "2026-11-29"
+      "signal_reading": "A community-wide initiative to evaluate AI applications across the Roanoke Valley signals grassroots capability-building beyond traditional tech hubs, suggesting distributed fluency development rather than passive platform adoption.",
+      "fetched": "2026-11-30"
+    },
+    {
+      "title": "AI pressure grows on Richmond's young workforce - Axios",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOGQybFFFLXBfQ0t1QXE3OGJ6M1JoVnJZakloMEJNRmJSOGo5MEM3cmF5VUpDbUNGWVZsWWRoRkZjU1ZNWl9pdC16WDB4VEZOSmlrOW12Sy1WelE5aHhNYzRhbERMNEJUNjI5cF9NZ3lCZUZ6X1BtT3NkWmtPYTNLZlNfWmlHajBPeGpnd3N5dlNsS3pOWjF3TFdjbFhkN3pKd3hqQ1NoRWI2SE5NanhtSnUtNm11OVdBWTY1VQ?oc=5",
+      "source": "Axios",
+      "published": "2026-04-02",
+      "region": "Richmond Metro",
+      "scenario": "Pockets of Excellence",
+      "signal_reading": "AI pressure on Richmond's young workforce indicates the capital region is experiencing skill displacement dynamics typically seen in mature tech markets, reinforcing its position as a secondary concentration hub while potentially widening gaps with less-developed regions.",
+      "fetched": "2026-11-30"
     },
     {
       "title": "AI is already common in Virginia Beach high schools. Leaders weigh guardrails - WTKR",
@@ -27,18 +37,8 @@
       "published": "2026-11-21",
       "region": "Hampton Roads",
       "scenario": "Software Does It For You",
-      "signal_reading": "AI already common in Virginia Beach high schools with leaders now adding guardrails indicates rapid platform-driven adoption reaching distributed regions, but focus on governance rather than capability development suggests shallow integration.",
-      "fetched": "2026-11-29"
-    },
-    {
-      "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTThVY1JRdlZMQzQ1UWx1ZERBakpGQmhVazcwak1EOV91U01SaTVzZ25wX3hSOXRwQi1yaVRPa1JpVnBjZ2lyYmZkZlBKc25tNDVQOUNGNlluQmMwbmc?oc=5",
-      "source": "City of Norfolk (.gov)",
-      "published": "2026-10-05",
-      "region": "Hampton Roads",
-      "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk police deploying turnkey AI for non-emergency call handling demonstrates distributed adoption of pre-built solutions in public services, spreading AI geographically but without building local technical depth.",
-      "fetched": "2026-11-29"
+      "signal_reading": "High school students already using AI tools in Virginia Beach, with leaders now considering guardrails, exemplifies platform-driven shallow adoption spreading through institutions—broad access without necessarily deep technical understanding.",
+      "fetched": "2026-11-30"
     },
     {
       "title": "VCU partners with the Better Business Bureau to bring AI support to Central Virginia businesses - VCU News",
@@ -46,19 +46,19 @@
       "source": "VCU News",
       "published": "2026-11-18",
       "region": "Richmond Metro",
-      "scenario": "Pockets of Excellence",
-      "signal_reading": "VCU-BBB partnership bringing AI support to Central Virginia businesses concentrates expertise through institutional hubs rather than building distributed capacity, reinforcing the pattern of knowledge flowing from metro centers outward.",
-      "fetched": "2026-11-29"
+      "scenario": "Build It Yourself",
+      "signal_reading": "VCU partnering with BBB to deliver AI support directly to small businesses represents distributed capability-building through trusted community networks, potentially enabling deeper adoption across Central Virginia's diverse business ecosystem.",
+      "fetched": "2026-11-30"
     },
     {
-      "title": "AI pressure grows on Richmond's young workforce - Axios",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOGQybFFFLXBfQ0t1QXE3OGJ6M1JoVnJZakloMEJNRmJSOGo5MEM3cmF5VUpDbUNGWVZsWWRoRkZjU1ZNWl9pdC16WDB4VEZOSmlrOW12Sy1WelE5aHhNYzRhbERMNEJUNjI5cF9NZ3lCZUZ6X1BtT3NkWmtPYTNLZlNfWmlHajBPeGpnd3N5dlNsS3pOWjF3TFdjbFhkN3pKd3hqQ1NoRWI2SE5NanhtSnUtNm11OVdBWTY1VQ?oc=5",
-      "source": "Axios",
-      "published": "2026-04-02",
-      "region": "Richmond Metro",
-      "scenario": "The Widening Gap",
-      "signal_reading": "AI creating pressure on Richmond's young workforce without corresponding deep skill development programs signals displacement risk in secondary metros that lack NoVA's concentrated resources to rapidly upskill workers.",
-      "fetched": "2026-11-29"
+      "title": "ODU, CHKD want to map hotspots of childhood asthma in Hampton Roads with AI - WHRO",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSUVpSVZHWTFYN214bERPSnE3SThCdzI5am9UOGMxUHBtd1Nmc2ZWT2JuckJLVTNhMUI3UjVydWU4am1Gc29uQnBZaVlrazBfRlVsc1Uwd091ZE0tdWJQYTRMa2pWbERab3RZVFJwWWRGUUxYRzZvTTk5LXlVRGhvUUdOQzRJUDRXREZLRU1HTmNnN2VIQTVFZlVrYVdvTVFKLUN2R3g5S19ReWZRckxqQ3VWaw?oc=5",
+      "source": "WHRO",
+      "published": "2026-11-11",
+      "region": "Hampton Roads",
+      "scenario": "Pockets of Excellence",
+      "signal_reading": "ODU and CHKD deploying AI for childhood asthma mapping demonstrates deep technical capability in Hampton Roads' research institutions, but concentration in specialized academic-medical contexts rather than broad community AI fluency.",
+      "fetched": "2026-11-30"
     }
   ]
 }
