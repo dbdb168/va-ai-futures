@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-30",
-  "next_check": "2026-11-30",
+  "last_updated": "2026-12-01",
+  "next_check": "2026-12-01",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
     "Virginia Business (virginiabusiness.com)",
@@ -11,44 +11,34 @@
   ],
   "signals": [
     {
+      "title": "Mahoney: This was our plan. Wood Haven is Roanoke County’s long-range economic development strategy at work.",
+      "url": "https://cardinalnews.org/2026/11/30/mahoney-this-was-our-plan-wood-haven-is-roanoke-countys-long-range-economic-development-strategy-at-work/",
+      "source": "Cardinal News",
+      "published": "2026-11-30",
+      "region": "Southwest",
+      "scenario": "The Widening Gap",
+      "signal_reading": "Roanoke County is pursuing a Google data center at Wood Haven mainly for tax revenue, citing Mecklenburg's data center funding a quarter of its budget. This is infrastructure hosting, not capability building. It could bring money into a non-metro region, but without workforce or local AI-use pathways it leaves Virginia on the shallow, concentrated track, where rural areas host compute that others use.",
+      "fetched": "2026-12-01"
+    },
+    {
       "title": "AI Ready Roanoke evaluates use for new technology in Roanoke Valley - Roanoke Times",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakdfc016Q28xNUdVNkxYOG9rNF9WMlpLZktmRFNKTGZQTzdQOWcweWxUMkRSRHBxbkNzTVZocUFab053d0lTek0zUmY5TmF5Um1uY2NEdjFOdE4wenVvTlgxMXctRjlOa3dGTHV6NUUzU3g3cDA2czZ5ZzEtWkZ0aWRvU1BhRmVPU05uek91U3hrNTRuX3FzdDJTcWlXc0lfWVlr?oc=5",
       "source": "Roanoke Times",
       "published": "2026-10-04",
       "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "A community-wide initiative to evaluate AI applications across the Roanoke Valley signals grassroots capability-building beyond traditional tech hubs, suggesting distributed fluency development rather than passive platform adoption.",
-      "fetched": "2026-11-30"
+      "signal_reading": "AI Ready Roanoke is a local effort to evaluate and apply AI across the Roanoke Valley, a region outside the NoVA/Richmond core. If it moves from evaluation to hands-on adoption through peer networks, it is the kind of distributed, deeper fluency that Build It Yourself depends on. It is still early-stage, so depth is unproven.",
+      "fetched": "2026-12-01"
     },
     {
-      "title": "AI pressure grows on Richmond's young workforce - Axios",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOGQybFFFLXBfQ0t1QXE3OGJ6M1JoVnJZakloMEJNRmJSOGo5MEM3cmF5VUpDbUNGWVZsWWRoRkZjU1ZNWl9pdC16WDB4VEZOSmlrOW12Sy1WelE5aHhNYzRhbERMNEJUNjI5cF9NZ3lCZUZ6X1BtT3NkWmtPYTNLZlNfWmlHajBPeGpnd3N5dlNsS3pOWjF3TFdjbFhkN3pKd3hqQ1NoRWI2SE5NanhtSnUtNm11OVdBWTY1VQ?oc=5",
-      "source": "Axios",
-      "published": "2026-04-02",
-      "region": "Richmond Metro",
+      "title": "Second Major Virginia Data Center Project Dies, Raising AI Site Selection Stakes - Data Center Knowledge",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWjYtVTRqWFpoTUgwcGpwOHJMbVkwcl8yRDZHVTVHZFJ0S0tIRTdGa2RQcHJNTGtaSlFsSE1hRzZXVXg4aGhfM0FTYlV2TEpqYmNpSktBVEFBMUZnWkxhd2pJNlFGVFBaQ3VnRFY4aGdsejVmeHpJbnhabDFsRlpwWGNiTkNzdXg1MVJuUWFvWS1NS0REQ1hjWW5kT09vM1FhVFBqSzJnSmRfWi1vWE9haHBPQXBncU9mOE8zMTBUbl9QSWdhdW1MTGtQNm92SFZOTDlUUHpZWTE1Zw?oc=5",
+      "source": "Data Center Knowledge",
+      "published": "2026-07-08",
+      "region": "Northern Virginia",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "AI pressure on Richmond's young workforce indicates the capital region is experiencing skill displacement dynamics typically seen in mature tech markets, reinforcing its position as a secondary concentration hub while potentially widening gaps with less-developed regions.",
-      "fetched": "2026-11-30"
-    },
-    {
-      "title": "AI is already common in Virginia Beach high schools. Leaders weigh guardrails - WTKR",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNem9uM2l6Snc5SGtrZDlMQUszdkFabGMwV3Z4cXdYenprTlZwQmRCNXFScWc1NXNHNkhvbzRfeDhhbnhFODl3eEJ5TWdDcVdpMlJEbnpCWFc5UzIzRTA5M2ZzdVB0RUVKV1lRZmVoQzlzWk1KUzhQRFJRVk9kWlNXNWlGLWNKa0JQcVFEbUxQbUFUekY2eGxWckpheUJ0LTN6VXkxcUNvMFBYWnJsY0YtZWVMcVVTSFBNSEdkOF94cXNhSU5iUnlyVkJEZ0dzNXc?oc=5",
-      "source": "WTKR",
-      "published": "2026-11-21",
-      "region": "Hampton Roads",
-      "scenario": "Software Does It For You",
-      "signal_reading": "High school students already using AI tools in Virginia Beach, with leaders now considering guardrails, exemplifies platform-driven shallow adoption spreading through institutions—broad access without necessarily deep technical understanding.",
-      "fetched": "2026-11-30"
-    },
-    {
-      "title": "VCU partners with the Better Business Bureau to bring AI support to Central Virginia businesses - VCU News",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRlZmMVoyS0pKWEVnWXBLS1BXS2h4TEZzLW1HWDM1bGlsUHFORWZyRWdrd1hDR0tqTTRlRUFQdXlJV0tSOWo5b1FTWnIwbTNlcVFYUWdqOXByTTBRZFJzWGJMa3JhVFNoXzl2UXdRNkpFcUQxaHpNLUxuX2s3TWN3VDdtZ1NTTnR3dVY1OHZvTXh6cnZSd1c3ZmhxS0NQMi1ISVBPQkk4VVdoWVpSNzhqRmMzT1lwNzF3bzJma0Y1QUV3UQ?oc=5",
-      "source": "VCU News",
-      "published": "2026-11-18",
-      "region": "Richmond Metro",
-      "scenario": "Build It Yourself",
-      "signal_reading": "VCU partnering with BBB to deliver AI support directly to small businesses represents distributed capability-building through trusted community networks, potentially enabling deeper adoption across Central Virginia's diverse business ecosystem.",
-      "fetched": "2026-11-30"
+      "signal_reading": "A second major Virginia data center project has died, which shows that NoVA's compute dominance is meeting community and power limits. This pressure may push siting toward other regions, but it also shows how heavily Virginia's AI capacity is concentrated in one metro hub. Whether it disperses or just stalls will determine whether concentration eases or deepens.",
+      "fetched": "2026-12-01"
     },
     {
       "title": "ODU, CHKD want to map hotspots of childhood asthma in Hampton Roads with AI - WHRO",
@@ -57,8 +47,18 @@
       "published": "2026-11-11",
       "region": "Hampton Roads",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "ODU and CHKD deploying AI for childhood asthma mapping demonstrates deep technical capability in Hampton Roads' research institutions, but concentration in specialized academic-medical contexts rather than broad community AI fluency.",
-      "fetched": "2026-11-30"
+      "signal_reading": "ODU and CHKD applying AI to map childhood asthma hotspots is a deep, domain-specific use of AI that pairs a research university with a hospital to address a local public-health problem. It shows real capability in Hampton Roads beyond NoVA, but it sits within institutional partnerships rather than spreading broadly to residents or small organizations, so it fits Pockets of Excellence.",
+      "fetched": "2026-12-01"
+    },
+    {
+      "title": "Virginia governor orders statewide plan to address AI cyberattacks - StateScoop",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZmRvLUFpSV9sRTYzeXNCMkozSDNPVEZ6eTdZaVE3c0p3VnlXU0lKdXNuZWU5SE1wdGNPUlVFSFprZnFpQTN3dG5PZTdFSDRFbVItR1BzVUxraExvWW94MmRxV2w3MHkwUXUteEZoOGg0dW9IbHA3TzlRNmplNXV4a0l4U1JCdnhPTWRJcEd1YTRtN1pj?oc=5",
+      "source": "StateScoop",
+      "published": "2026-10-23",
+      "region": "Statewide",
+      "scenario": "Software Does It For You",
+      "signal_reading": "The governor's order for a statewide plan on AI-enabled cyberattacks treats AI mainly as a risk to be managed through top-down policy and standardized tools. This is a statewide, distributed approach, but it relies on centrally delivered protections rather than local skill-building. That matches the broad-but-shallow pattern of Software Does It For You.",
+      "fetched": "2026-12-01"
     }
   ]
 }
