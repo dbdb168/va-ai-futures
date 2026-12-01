@@ -243,13 +243,15 @@ async function assessIndicators(regionData, existingIndicators) {
       'anthropic-version': '2023-06-01',
     },
     body: JSON.stringify({
-      model: 'claude-sonnet-4-5-20250929',
-      max_tokens: 1000,
+      model: 'claude-sonnet-5-5',
+      max_tokens: 4000,
+      output_config: { effort: 'low' },
       messages: [{ role: 'user', content: prompt }],
     }),
   });
 
-  const text = response.content && response.content[0] && response.content[0].text;
+  const textBlock = Array.isArray(response.content) && response.content.find(function (b) { return b.type === 'text'; });
+  const text = textBlock && textBlock.text;
   if (!text) {
     log('WARNING: No response from Claude. Indicators unchanged.');
     return existingIndicators;

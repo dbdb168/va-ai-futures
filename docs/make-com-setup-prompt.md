@@ -11,7 +11,7 @@ I need your help setting up a Make.com scenario (workflow) for a new assessment 
 I have a Virginia AI Futures assessment at `assess.html` that:
 1. Collects a user's email, name, business URL, and Virginia region
 2. Runs them through a 10-question AI fluency assessment (Anthropic's 4D Framework)
-3. Sends everything to Claude Sonnet 4.5 which generates a personalized scenario analysis
+3. Sends everything to Claude Sonnet 5.5 which generates a personalized scenario analysis
 4. Displays results on the page
 5. Sends a webhook POST to Make.com with all the data + a pre-rendered HTML email
 

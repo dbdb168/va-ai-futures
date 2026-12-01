@@ -302,7 +302,7 @@ No divider above footer.
 - **Charts**: Chart.js via react-chartjs-2 (dynamic import, SSR disabled)
 - **Analytics**: Vercel Analytics
 - **Database**: Neon Postgres via @neondatabase/serverless
-- **API**: Claude API (claude-sonnet-4-5-20250929) for assessment analysis
+- **API**: Claude API (claude-sonnet-5-5) for assessment analysis
 - **Webhook**: Make.com for email delivery
 - **Deployment**: Vercel
 

@@ -229,8 +229,9 @@
         'anthropic-dangerous-direct-browser-access': 'true'
       },
       body: JSON.stringify({
-        model: 'claude-sonnet-4-5-20250929',
-        max_tokens: 2500,
+        model: 'claude-sonnet-5-5',
+        max_tokens: 8000,
+        output_config: { effort: 'low' },
         messages: [
           { role: 'user', content: prompt }
         ]
@@ -245,7 +246,8 @@
       return res.json();
     })
     .then(function(data) {
-      var text = data.content && data.content[0] && data.content[0].text;
+      var textBlock = Array.isArray(data.content) && data.content.find(function(b) { return b.type === 'text'; });
+      var text = textBlock && textBlock.text;
       if (!text) throw new Error('No response from Claude');
 
       // Extract JSON from response (handles possible markdown wrapping)

@@ -205,8 +205,9 @@ export async function POST(req: NextRequest) {
       "anthropic-version": "2023-06-01",
     },
     body: JSON.stringify({
-      model: "claude-sonnet-4-5-20250929",
-      max_tokens: 2000,
+      model: "claude-sonnet-5-5",
+      max_tokens: 8000,
+      output_config: { effort: "low" },
       messages: [{ role: "user", content: prompt }],
     }),
   });
@@ -217,7 +218,10 @@ export async function POST(req: NextRequest) {
   }
 
   const claudeData = await claudeRes.json();
-  const text: string = claudeData.content?.[0]?.text || "";
+  const textBlock = Array.isArray(claudeData.content)
+    ? claudeData.content.find((b: { type?: string }) => b.type === "text")
+    : undefined;
+  const text: string = textBlock?.text || "";
 
   let analysis: Record<string, unknown>;
   try {

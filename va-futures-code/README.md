@@ -33,7 +33,7 @@ This project was built entirely with AI assistance using Claude Code. The entire
 | Fonts | Cormorant Garamond + Inter (Google Fonts) |
 | Icons | Lucide React |
 | Charts | Chart.js via react-chartjs-2 |
-| AI | Claude API (claude-sonnet-4-5) for assessment analysis |
+| AI | Claude API (claude-sonnet-5-5) for assessment analysis |
 | Database | Neon Postgres (@neondatabase/serverless) |
 | Email | Make.com webhook → Gmail |
 | Analytics | Vercel Analytics + Google Analytics |
