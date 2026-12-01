@@ -311,14 +311,16 @@ async function assessWithClaude(articles, existingIndicators) {
         'anthropic-version': '2023-06-01',
       },
       body: JSON.stringify({
-        model: 'claude-sonnet-4-5-20250929',
-        max_tokens: 2000,
+        model: 'claude-sonnet-5-5',
+        max_tokens: 8000,
+        output_config: { effort: 'low' },
         messages: [{ role: 'user', content: prompt }],
       }),
     });
 
     const data = await res.json();
-    const text = data.content && data.content[0] && data.content[0].text;
+    const textBlock = Array.isArray(data.content) && data.content.find(function (b) { return b.type === 'text'; });
+    const text = textBlock && textBlock.text;
 
     if (!text) {
       log('WARNING: No response from Claude.');
