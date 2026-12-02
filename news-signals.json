@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-01",
-  "next_check": "2026-12-01",
+  "last_updated": "2026-12-02",
+  "next_check": "2026-12-02",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
     "Virginia Business (virginiabusiness.com)",
@@ -11,14 +11,14 @@
   ],
   "signals": [
     {
-      "title": "Mahoney: This was our plan. Wood Haven is Roanoke County’s long-range economic development strategy at work.",
-      "url": "https://cardinalnews.org/2026/11/30/mahoney-this-was-our-plan-wood-haven-is-roanoke-countys-long-range-economic-development-strategy-at-work/",
-      "source": "Cardinal News",
-      "published": "2026-11-30",
-      "region": "Southwest",
-      "scenario": "The Widening Gap",
-      "signal_reading": "Roanoke County is pursuing a Google data center at Wood Haven mainly for tax revenue, citing Mecklenburg's data center funding a quarter of its budget. This is infrastructure hosting, not capability building. It could bring money into a non-metro region, but without workforce or local AI-use pathways it leaves Virginia on the shallow, concentrated track, where rural areas host compute that others use.",
-      "fetched": "2026-12-01"
+      "title": "Amazon bows to local backlash over AI data centers, scraps plans to build four new facilities in Northern Virginia — site to be repurposed for mixed-use and residential development. - Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQZ0hQcEROcWpKZWVteHU0c295TVh6amcyUDQ2UlMyS2N6WTl3TTBwNERUZlE1LUpZUWxMRVMwUFZ3Y1lwV0MybjZPQ29tS3NmV1U0aFhJQXZ2MFkyNnhKdEtlZjVGdl9meFgxRU1NcEstdWpCS0ozY3JXaV9Wb05wdV85Q0RERjZDdU1KSHBLZlUtOGZOQUtzaDFHLWQtMlN3cklCcVp2WnNReVZlc2N0TnR5cnVVeHQtTHFmR3RWM0FPOEVXczR4R2haR1NxNTc2aXZaUGo3aGhqb1pZMm9tMDRWTmJUeTdwUUcxejFvWkNPbGJvSG53bzBULXJ2RTFiZ2ZweXNTUUh0ejcwRlJNM1o3cTlHNW5KWlRtZ2NDUDZjWTgwYW5Qc1lna2tIOEZPVjIyZGt2RTRLTlk1WW4zNE15Y3AxbFV6S0V6YVhWT0pNUjg?oc=5",
+      "source": "Tom's Hardware",
+      "published": "2026-10-23",
+      "region": "Northern Virginia",
+      "scenario": "Build It Yourself",
+      "signal_reading": "Amazon scrapping four planned NoVA data centers after local backlash shows communities can constrain where AI infrastructure concentrates. If community pushback shifts siting and benefits outward, it weakens the metro-hub gravity well that Pockets of Excellence assumes. It is a weak signal, though, because the capacity may simply relocate rather than spread capability.",
+      "fetched": "2026-12-02"
     },
     {
       "title": "AI Ready Roanoke evaluates use for new technology in Roanoke Valley - Roanoke Times",
@@ -27,18 +27,8 @@
       "published": "2026-10-04",
       "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "AI Ready Roanoke is a local effort to evaluate and apply AI across the Roanoke Valley, a region outside the NoVA/Richmond core. If it moves from evaluation to hands-on adoption through peer networks, it is the kind of distributed, deeper fluency that Build It Yourself depends on. It is still early-stage, so depth is unproven.",
-      "fetched": "2026-12-01"
-    },
-    {
-      "title": "Second Major Virginia Data Center Project Dies, Raising AI Site Selection Stakes - Data Center Knowledge",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWjYtVTRqWFpoTUgwcGpwOHJMbVkwcl8yRDZHVTVHZFJ0S0tIRTdGa2RQcHJNTGtaSlFsSE1hRzZXVXg4aGhfM0FTYlV2TEpqYmNpSktBVEFBMUZnWkxhd2pJNlFGVFBaQ3VnRFY4aGdsejVmeHpJbnhabDFsRlpwWGNiTkNzdXg1MVJuUWFvWS1NS0REQ1hjWW5kT09vM1FhVFBqSzJnSmRfWi1vWE9haHBPQXBncU9mOE8zMTBUbl9QSWdhdW1MTGtQNm92SFZOTDlUUHpZWTE1Zw?oc=5",
-      "source": "Data Center Knowledge",
-      "published": "2026-07-08",
-      "region": "Northern Virginia",
-      "scenario": "Pockets of Excellence",
-      "signal_reading": "A second major Virginia data center project has died, which shows that NoVA's compute dominance is meeting community and power limits. This pressure may push siting toward other regions, but it also shows how heavily Virginia's AI capacity is concentrated in one metro hub. Whether it disperses or just stalls will determine whether concentration eases or deepens.",
-      "fetched": "2026-12-01"
+      "signal_reading": "A locally convened AI Ready Roanoke effort to evaluate AI use across the Valley is the kind of peer-network, community-led exploration that Build It Yourself depends on. Its depth is still unproven, since evaluation is not yet applied fluency. The test is whether it produces hands-on practice beyond Virginia Tech's orbit.",
+      "fetched": "2026-12-02"
     },
     {
       "title": "ODU, CHKD want to map hotspots of childhood asthma in Hampton Roads with AI - WHRO",
@@ -47,18 +37,28 @@
       "published": "2026-11-11",
       "region": "Hampton Roads",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "ODU and CHKD applying AI to map childhood asthma hotspots is a deep, domain-specific use of AI that pairs a research university with a hospital to address a local public-health problem. It shows real capability in Hampton Roads beyond NoVA, but it sits within institutional partnerships rather than spreading broadly to residents or small organizations, so it fits Pockets of Excellence.",
-      "fetched": "2026-12-01"
+      "signal_reading": "ODU and CHKD using AI to map childhood asthma hotspots is deep, domain-specific capability built by anchor institutions outside NoVA. It shows excellence forming in a second regional hub, supporting a multi-hub version of Pockets of Excellence. Capability remains concentrated in universities and hospitals rather than spreading to community-level users.",
+      "fetched": "2026-12-02"
     },
     {
-      "title": "Virginia governor orders statewide plan to address AI cyberattacks - StateScoop",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZmRvLUFpSV9sRTYzeXNCMkozSDNPVEZ6eTdZaVE3c0p3VnlXU0lKdXNuZWU5SE1wdGNPUlVFSFprZnFpQTN3dG5PZTdFSDRFbVItR1BzVUxraExvWW94MmRxV2w3MHkwUXUteEZoOGg0dW9IbHA3TzlRNmplNXV4a0l4U1JCdnhPTWRJcEd1YTRtN1pj?oc=5",
-      "source": "StateScoop",
-      "published": "2026-10-23",
-      "region": "Statewide",
+      "title": "Cornett says he&#8217;ll introduce a bill to pass proceeds of the state&#8217;s data center consumption tax on to residential utility customers",
+      "url": "https://cardinalnews.org/2026/12/01/cornett-says-hell-introduce-a-bill-to-pass-proceeds-of-the-states-data-center-consumption-tax-onto-ratepayers/",
+      "source": "Cardinal News",
+      "published": "2026-12-01",
+      "region": "Southside",
+      "scenario": "The Widening Gap",
+      "signal_reading": "Cornett's proposal to pass data center consumption tax revenue to residential ratepayers, which leadership says is unlikely to pass, highlights a pattern where AI infrastructure burdens (power costs) are widely shared while the revenue and capability stay concentrated. Without mechanisms that return value to Southwest and Southside, those regions host the infrastructure but gain no AI skills, which is the Widening Gap dynamic.",
+      "fetched": "2026-12-02"
+    },
+    {
+      "title": "Career Corner: Greater Roanoke Workforce Development Board Receives $500K State Grant - WDBJ7",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcUtxWjhQcUJpOEg4eWhSRnZIczFBbEtKVHZYbC1rQ3ViQUpyYXROUW1EU3pFTXlEZF9fSjlIVUdpV0JYMDVYSmp3TTlaT1lzSktkRl9FQnlDQm16aFVTN1FWUmVXSGdJalpiUDgzNE9pT0NzSkZfYnlvX1ZENU13NjEwaFZ4eGtNUkNCMko5UzhMOHpNbTJ4S0V0Z0JrZDF1TDZtUkcxa0EweWY3VFZqcjhzdUo1U2xMdXpaVUpiR2k?oc=5",
+      "source": "WDBJ7",
+      "published": "2026-11-25",
+      "region": "Roanoke / New River Valley",
       "scenario": "Software Does It For You",
-      "signal_reading": "The governor's order for a statewide plan on AI-enabled cyberattacks treats AI mainly as a risk to be managed through top-down policy and standardized tools. This is a statewide, distributed approach, but it relies on centrally delivered protections rather than local skill-building. That matches the broad-but-shallow pattern of Software Does It For You.",
-      "fetched": "2026-12-01"
+      "signal_reading": "A $500K state grant to the Greater Roanoke Workforce Development Board is a modest, broadly distributed investment in workforce readiness. Unless it funds deep AI skill-building rather than tool onboarding, it points toward broad but shallow adoption, where regions access platform-delivered AI without building their own fluency.",
+      "fetched": "2026-12-02"
     }
   ]
 }
