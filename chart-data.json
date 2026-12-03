@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-10-28",
+  "last_updated": "2026-12-03",
   "next_update": "2026-06-15",
   "note": "All quantitative data verified against source. Anthropic Economic Index data from published reports (Feb 2025, Sep 2025, Jan 2026). BLS data from public API (LAUS county-level, aggregated to Weldon Cooper regions). BuildFirst observations are qualitative.",
   "regional_unemployment": {
@@ -30,7 +30,7 @@
           3.6,
           3.5,
           3.4,
-          3.2
+          3.3
         ],
         "color": "#2D6B3F"
       },
@@ -45,7 +45,7 @@
           3.8,
           3.7,
           3.8,
-          3.7
+          3.8
         ],
         "color": "#4A8B5E"
       },

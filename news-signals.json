@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-02",
-  "next_check": "2026-12-02",
+  "last_updated": "2026-12-03",
+  "next_check": "2026-12-04",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
     "Virginia Business (virginiabusiness.com)",
@@ -11,54 +11,54 @@
   ],
   "signals": [
     {
-      "title": "Amazon bows to local backlash over AI data centers, scraps plans to build four new facilities in Northern Virginia — site to be repurposed for mixed-use and residential development. - Tom's Hardware",
-      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQZ0hQcEROcWpKZWVteHU0c295TVh6amcyUDQ2UlMyS2N6WTl3TTBwNERUZlE1LUpZUWxMRVMwUFZ3Y1lwV0MybjZPQ29tS3NmV1U0aFhJQXZ2MFkyNnhKdEtlZjVGdl9meFgxRU1NcEstdWpCS0ozY3JXaV9Wb05wdV85Q0RERjZDdU1KSHBLZlUtOGZOQUtzaDFHLWQtMlN3cklCcVp2WnNReVZlc2N0TnR5cnVVeHQtTHFmR3RWM0FPOEVXczR4R2haR1NxNTc2aXZaUGo3aGhqb1pZMm9tMDRWTmJUeTdwUUcxejFvWkNPbGJvSG53bzBULXJ2RTFiZ2ZweXNTUUh0ejcwRlJNM1o3cTlHNW5KWlRtZ2NDUDZjWTgwYW5Qc1lna2tIOEZPVjIyZGt2RTRLTlk1WW4zNE15Y3AxbFV6S0V6YVhWT0pNUjg?oc=5",
-      "source": "Tom's Hardware",
-      "published": "2026-10-23",
-      "region": "Northern Virginia",
-      "scenario": "Build It Yourself",
-      "signal_reading": "Amazon scrapping four planned NoVA data centers after local backlash shows communities can constrain where AI infrastructure concentrates. If community pushback shifts siting and benefits outward, it weakens the metro-hub gravity well that Pockets of Excellence assumes. It is a weak signal, though, because the capacity may simply relocate rather than spread capability.",
-      "fetched": "2026-12-02"
-    },
-    {
       "title": "AI Ready Roanoke evaluates use for new technology in Roanoke Valley - Roanoke Times",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakdfc016Q28xNUdVNkxYOG9rNF9WMlpLZktmRFNKTGZQTzdQOWcweWxUMkRSRHBxbkNzTVZocUFab053d0lTek0zUmY5TmF5Um1uY2NEdjFOdE4wenVvTlgxMXctRjlOa3dGTHV6NUUzU3g3cDA2czZ5ZzEtWkZ0aWRvU1BhRmVPU05uek91U3hrNTRuX3FzdDJTcWlXc0lfWVlr?oc=5",
       "source": "Roanoke Times",
       "published": "2026-10-04",
       "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "A locally convened AI Ready Roanoke effort to evaluate AI use across the Valley is the kind of peer-network, community-led exploration that Build It Yourself depends on. Its depth is still unproven, since evaluation is not yet applied fluency. The test is whether it produces hands-on practice beyond Virginia Tech's orbit.",
-      "fetched": "2026-12-02"
+      "signal_reading": "A locally convened 'AI Ready Roanoke' effort to evaluate AI use suggests community-level capability building outside the NoVA/Richmond axis. If it moves from evaluation to hands-on practice shared across employers and institutions, it is the kind of peer-driven depth that Build It Yourself depends on. Until then it remains exploratory and may stall at the awareness stage.",
+      "fetched": "2026-12-03"
     },
     {
-      "title": "ODU, CHKD want to map hotspots of childhood asthma in Hampton Roads with AI - WHRO",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSUVpSVZHWTFYN214bERPSnE3SThCdzI5am9UOGMxUHBtd1Nmc2ZWT2JuckJLVTNhMUI3UjVydWU4am1Gc29uQnBZaVlrazBfRlVsc1Uwd091ZE0tdWJQYTRMa2pWbERab3RZVFJwWWRGUUxYRzZvTTk5LXlVRGhvUUdOQzRJUDRXREZLRU1HTmNnN2VIQTVFZlVrYVdvTVFKLUN2R3g5S19ReWZRckxqQ3VWaw?oc=5",
-      "source": "WHRO",
-      "published": "2026-11-11",
+      "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTThVY1JRdlZMQzQ1UWx1ZERBakpGQmhVazcwak1EOV91U01SaTVzZ25wX3hSOXRwQi1yaVRPa1JpVnBjZ2lyYmZkZlBKc25tNDVQOUNGNlluQmMwbmc?oc=5",
+      "source": "City of Norfolk (.gov)",
+      "published": "2026-10-05",
       "region": "Hampton Roads",
-      "scenario": "Pockets of Excellence",
-      "signal_reading": "ODU and CHKD using AI to map childhood asthma hotspots is deep, domain-specific capability built by anchor institutions outside NoVA. It shows excellence forming in a second regional hub, supporting a multi-hub version of Pockets of Excellence. Capability remains concentrated in universities and hospitals rather than spreading to community-level users.",
-      "fetched": "2026-12-02"
-    },
-    {
-      "title": "Cornett says he&#8217;ll introduce a bill to pass proceeds of the state&#8217;s data center consumption tax on to residential utility customers",
-      "url": "https://cardinalnews.org/2026/12/01/cornett-says-hell-introduce-a-bill-to-pass-proceeds-of-the-states-data-center-consumption-tax-onto-ratepayers/",
-      "source": "Cardinal News",
-      "published": "2026-12-01",
-      "region": "Southside",
-      "scenario": "The Widening Gap",
-      "signal_reading": "Cornett's proposal to pass data center consumption tax revenue to residential ratepayers, which leadership says is unlikely to pass, highlights a pattern where AI infrastructure burdens (power costs) are widely shared while the revenue and capability stay concentrated. Without mechanisms that return value to Southwest and Southside, those regions host the infrastructure but gain no AI skills, which is the Widening Gap dynamic.",
-      "fetched": "2026-12-02"
-    },
-    {
-      "title": "Career Corner: Greater Roanoke Workforce Development Board Receives $500K State Grant - WDBJ7",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcUtxWjhQcUJpOEg4eWhSRnZIczFBbEtKVHZYbC1rQ3ViQUpyYXROUW1EU3pFTXlEZF9fSjlIVUdpV0JYMDVYSmp3TTlaT1lzSktkRl9FQnlDQm16aFVTN1FWUmVXSGdJalpiUDgzNE9pT0NzSkZfYnlvX1ZENU13NjEwaFZ4eGtNUkNCMko5UzhMOHpNbTJ4S0V0Z0JrZDF1TDZtUkcxa0EweWY3VFZqcjhzdUo1U2xMdXpaVUpiR2k?oc=5",
-      "source": "WDBJ7",
-      "published": "2026-11-25",
-      "region": "Roanoke / New River Valley",
       "scenario": "Software Does It For You",
-      "signal_reading": "A $500K state grant to the Greater Roanoke Workforce Development Board is a modest, broadly distributed investment in workforce readiness. Unless it funds deep AI skill-building rather than tool onboarding, it points toward broad but shallow adoption, where regions access platform-delivered AI without building their own fluency.",
-      "fetched": "2026-12-02"
+      "signal_reading": "Norfolk's E911 non-emergency lines now run on a deployed AI system, so a municipal government is adopting AI outside the tech hubs. It is an off-the-shelf, vendor-delivered tool that staff operate rather than understand, which means broad but shallow adoption. It shows distribution without a matching gain in local AI skill.",
+      "fetched": "2026-12-03"
+    },
+    {
+      "title": "AI pressure grows on Richmond's young workforce - Axios",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOGQybFFFLXBfQ0t1QXE3OGJ6M1JoVnJZakloMEJNRmJSOGo5MEM3cmF5VUpDbUNGWVZsWWRoRkZjU1ZNWl9pdC16WDB4VEZOSmlrOW12Sy1WelE5aHhNYzRhbERMNEJUNjI5cF9NZ3lCZUZ6X1BtT3NkWmtPYTNLZlNfWmlHajBPeGpnd3N5dlNsS3pOWjF3TFdjbFhkN3pKd3hqQ1NoRWI2SE5NanhtSnUtNm11OVdBWTY1VQ?oc=5",
+      "source": "Axios",
+      "published": "2026-04-02",
+      "region": "Richmond Metro",
+      "scenario": "Pockets of Excellence",
+      "signal_reading": "AI pressure on Richmond's young workers points to metro labor markets already reshaping entry-level roles around AI skills. Those who get access to training gain depth, while those without it fall behind. This reinforces concentration in the metro unless upskilling reaches beyond the capital region.",
+      "fetched": "2026-12-03"
+    },
+    {
+      "title": "Griffith Announces $2 Million ARC Grant for Regional Workforce Development - Congressman Morgan Griffith (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY2NLM2JZV0lIdXZ1SjdlTDZtM19ZSmx0MEJZVVJLNUgxOHA4c3NtaTBwR0VNZGl5RlN4dGRFN1doT0E0RmtNTFM3NlVCdWZyYnNCOWJfSktWamYxQXQ0QzFzNnh1UGk4eHVuOHZ4Z1p0QUo0VXE1MDRfTnJ1b2hhMw?oc=5",
+      "source": "Congressman Morgan Griffith (.gov)",
+      "published": "2026-11-05",
+      "region": "Southwest",
+      "scenario": "The Widening Gap",
+      "signal_reading": "A $2M ARC grant for regional workforce development is real investment in Southwest Virginia, but it is generic workforce funding with no explicit AI-skills component. Without AI-specific training and broadband, such money risks leaving the region shallow and peripheral while metro hubs pull ahead. It is a modest lever that could support distribution if AI content is added.",
+      "fetched": "2026-12-03"
+    },
+    {
+      "title": "One fallen power line exposed a growing AI data center problem — here’s how to fix it - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWVNpalhOWExiSDVoSXlvbGZCc0dkZXFTaXEteGVKSWxaTnpfVG1LVUNCMFl0M0ZKN1ZIWkFTaUxwVEUzQlRoVFlHUTF4VnR0QnI0VXEyYkxaZmkwaUZPUFpDRC1odlVQRDZHLWhIaU5UU1gxR0h5OW9idzNJbUotOEtyS1BjVUMzekR2VEFjb05CbGtodktxcHBadWRUYWZiU3U1UThwY0F4UUxHdERrek9rQUZadU12?oc=5",
+      "source": "TechCrunch",
+      "published": "2026-07-25",
+      "region": "Northern Virginia",
+      "scenario": "Pockets of Excellence",
+      "signal_reading": "The fragility of NoVA's AI data center cluster, exposed by a single power-line failure, shows how infrastructure and capital for AI are concentrated in one corridor. That concentration brings grid risk and ratepayer tension, but it also confirms NoVA as the center of deep capability. Benefits and resilience planning stay metro-centered unless they are deliberately spread.",
+      "fetched": "2026-12-03"
     }
   ]
 }
