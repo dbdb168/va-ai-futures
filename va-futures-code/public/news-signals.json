@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "next_check": "2026-12-04",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
@@ -11,54 +11,54 @@
   ],
   "signals": [
     {
+      "title": "State study finds that most Virginia schools let students use AI, but many don&#8217;t have clear policies around its place in the classroom",
+      "url": "https://cardinalnews.org/2026/12/04/state-study-finds-that-most-virginia-schools-let-students-use-ai-but-many-dont-have-clear-policies-around-its-place-in-the-classroom/",
+      "source": "Cardinal News",
+      "published": "2026-12-04",
+      "region": "Southwest",
+      "scenario": "The Widening Gap",
+      "signal_reading": "Most Virginia schools allow student AI use, yet many lack clear policies and teachers get little training while using AI for lesson plans and feedback. That is broad but ungoverned, shallow adoption, which risks becoming a widening gap where under-resourced Southwest and Southside districts cannot turn access into real fluency.",
+      "fetched": "2026-12-04"
+    },
+    {
       "title": "AI Ready Roanoke evaluates use for new technology in Roanoke Valley - Roanoke Times",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakdfc016Q28xNUdVNkxYOG9rNF9WMlpLZktmRFNKTGZQTzdQOWcweWxUMkRSRHBxbkNzTVZocUFab053d0lTek0zUmY5TmF5Um1uY2NEdjFOdE4wenVvTlgxMXctRjlOa3dGTHV6NUUzU3g3cDA2czZ5ZzEtWkZ0aWRvU1BhRmVPU05uek91U3hrNTRuX3FzdDJTcWlXc0lfWVlr?oc=5",
       "source": "Roanoke Times",
       "published": "2026-10-04",
       "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "A locally convened 'AI Ready Roanoke' effort to evaluate AI use suggests community-level capability building outside the NoVA/Richmond axis. If it moves from evaluation to hands-on practice shared across employers and institutions, it is the kind of peer-driven depth that Build It Yourself depends on. Until then it remains exploratory and may stall at the awareness stage.",
-      "fetched": "2026-12-03"
+      "signal_reading": "A local initiative like AI Ready Roanoke, which evaluates AI use for the Roanoke Valley, suggests community-level capability building outside the NoVA/Richmond core. If it moves from evaluation to peer learning and shared practice, it is an early sign of distributed, deeper fluency, but it is still at the assessment stage.",
+      "fetched": "2026-12-04"
     },
     {
-      "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTThVY1JRdlZMQzQ1UWx1ZERBakpGQmhVazcwak1EOV91U01SaTVzZ25wX3hSOXRwQi1yaVRPa1JpVnBjZ2lyYmZkZlBKc25tNDVQOUNGNlluQmMwbmc?oc=5",
-      "source": "City of Norfolk (.gov)",
-      "published": "2026-10-05",
+      "title": "Roanoke wants a 2-year moratorium on data centers. If that happens, should rural localities unable to cash in be compensated?",
+      "url": "https://cardinalnews.org/2026/12/04/roanoke-wants-a-2-year-moratorium-on-data-centers-if-that-happens-should-rural-localities-unable-to-cash-in-be-compensated/",
+      "source": "Cardinal News",
+      "published": "2026-12-04",
+      "region": "Southside",
+      "scenario": "Pockets of Excellence",
+      "signal_reading": "A Roanoke data center moratorium would deny revenue to some of Virginia's poorest rural localities, which cannot capture AI infrastructure gains. AI physical infrastructure and its fiscal benefits stay concentrated in a few jurisdictions, widening the metro-rural divide unless compensation mechanisms spread the value.",
+      "fetched": "2026-12-04"
+    },
+    {
+      "title": "ODU, CHKD want to map hotspots of childhood asthma in Hampton Roads with AI - WHRO",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSUVpSVZHWTFYN214bERPSnE3SThCdzI5am9UOGMxUHBtd1Nmc2ZWT2JuckJLVTNhMUI3UjVydWU4am1Gc29uQnBZaVlrazBfRlVsc1Uwd091ZE0tdWJQYTRMa2pWbERab3RZVFJwWWRGUUxYRzZvTTk5LXlVRGhvUUdOQzRJUDRXREZLRU1HTmNnN2VIQTVFZlVrYVdvTVFKLUN2R3g5S19ReWZRckxqQ3VWaw?oc=5",
+      "source": "WHRO",
+      "published": "2026-11-11",
       "region": "Hampton Roads",
-      "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk's E911 non-emergency lines now run on a deployed AI system, so a municipal government is adopting AI outside the tech hubs. It is an off-the-shelf, vendor-delivered tool that staff operate rather than understand, which means broad but shallow adoption. It shows distribution without a matching gain in local AI skill.",
-      "fetched": "2026-12-03"
-    },
-    {
-      "title": "AI pressure grows on Richmond's young workforce - Axios",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOGQybFFFLXBfQ0t1QXE3OGJ6M1JoVnJZakloMEJNRmJSOGo5MEM3cmF5VUpDbUNGWVZsWWRoRkZjU1ZNWl9pdC16WDB4VEZOSmlrOW12Sy1WelE5aHhNYzRhbERMNEJUNjI5cF9NZ3lCZUZ6X1BtT3NkWmtPYTNLZlNfWmlHajBPeGpnd3N5dlNsS3pOWjF3TFdjbFhkN3pKd3hqQ1NoRWI2SE5NanhtSnUtNm11OVdBWTY1VQ?oc=5",
-      "source": "Axios",
-      "published": "2026-04-02",
-      "region": "Richmond Metro",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "AI pressure on Richmond's young workers points to metro labor markets already reshaping entry-level roles around AI skills. Those who get access to training gain depth, while those without it fall behind. This reinforces concentration in the metro unless upskilling reaches beyond the capital region.",
-      "fetched": "2026-12-03"
+      "signal_reading": "ODU and CHKD applying AI to map childhood asthma hotspots is deep, domain-specific use that pairs university research with a health system. It shows real capability in Hampton Roads, but it is institution-led and concentrated in research anchors rather than diffusing through peer networks.",
+      "fetched": "2026-12-04"
     },
     {
-      "title": "Griffith Announces $2 Million ARC Grant for Regional Workforce Development - Congressman Morgan Griffith (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY2NLM2JZV0lIdXZ1SjdlTDZtM19ZSmx0MEJZVVJLNUgxOHA4c3NtaTBwR0VNZGl5RlN4dGRFN1doT0E0RmtNTFM3NlVCdWZyYnNCOWJfSktWamYxQXQ0QzFzNnh1UGk4eHVuOHZ4Z1p0QUo0VXE1MDRfTnJ1b2hhMw?oc=5",
-      "source": "Congressman Morgan Griffith (.gov)",
-      "published": "2026-11-05",
-      "region": "Southwest",
-      "scenario": "The Widening Gap",
-      "signal_reading": "A $2M ARC grant for regional workforce development is real investment in Southwest Virginia, but it is generic workforce funding with no explicit AI-skills component. Without AI-specific training and broadband, such money risks leaving the region shallow and peripheral while metro hubs pull ahead. It is a modest lever that could support distribution if AI content is added.",
-      "fetched": "2026-12-03"
-    },
-    {
-      "title": "One fallen power line exposed a growing AI data center problem — here’s how to fix it - TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWVNpalhOWExiSDVoSXlvbGZCc0dkZXFTaXEteGVKSWxaTnpfVG1LVUNCMFl0M0ZKN1ZIWkFTaUxwVEUzQlRoVFlHUTF4VnR0QnI0VXEyYkxaZmkwaUZPUFpDRC1odlVQRDZHLWhIaU5UU1gxR0h5OW9idzNJbUotOEtyS1BjVUMzekR2VEFjb05CbGtodktxcHBadWRUYWZiU3U1UThwY0F4UUxHdERrek9rQUZadU12?oc=5",
-      "source": "TechCrunch",
-      "published": "2026-07-25",
-      "region": "Northern Virginia",
-      "scenario": "Pockets of Excellence",
-      "signal_reading": "The fragility of NoVA's AI data center cluster, exposed by a single power-line failure, shows how infrastructure and capital for AI are concentrated in one corridor. That concentration brings grid risk and ratepayer tension, but it also confirms NoVA as the center of deep capability. Benefits and resilience planning stay metro-centered unless they are deliberately spread.",
-      "fetched": "2026-12-03"
+      "title": "Learn to use AI in project management at the Roanoke Center - Virginia Tech News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VNGNaMmZkY2Z1Y2xHbDRKMFVlLVlndXNWb2pGcFZOM3d3LWczZ0hFdEVia28tS0tUY01LQTlfU2FDRzF2ZEZJRk9oSktMMzYxaTFDMVRrT1M1eE9pUmhDMjFrTU1oeUxMT2pFZFNmSE44TEw0SnpyZTdn?oc=5",
+      "source": "Virginia Tech News",
+      "published": "2026-11-30",
+      "region": "Roanoke / New River Valley",
+      "scenario": "Build It Yourself",
+      "signal_reading": "Virginia Tech's Roanoke Center offering AI-in-project-management training gives working professionals outside NoVA applied, skills-based AI education. This is a pathway toward deeper, distributed fluency, though a single course is only a small step toward broad peer-network spread.",
+      "fetched": "2026-12-04"
     }
   ]
 }
