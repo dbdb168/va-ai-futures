@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-05",
-  "next_check": "2026-12-05",
+  "next_check": "2026-12-06",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
     "Virginia Business (virginiabusiness.com)",
@@ -17,7 +17,7 @@
       "published": "2026-12-04",
       "region": "Southwest",
       "scenario": "Software Does It For You",
-      "signal_reading": "Most Virginia schools permit student AI use and teachers are already using it for lesson plans and feedback, yet policies are unclear and training is thin. That is broad, distributed adoption without depth, the signature of platform-driven shallow diffusion. Whether it shifts toward Build It Yourself depends on whether peer-learning and training infrastructure catches up in rural divisions.",
+      "signal_reading": "Most Virginia schools allow student AI use and teachers are already drafting lessons and feedback with it, yet policies are unclear and training is minimal. That is broad, tool-driven adoption without depth, the shallow-and-distributed pattern. It could shift toward Build It Yourself only if peer learning and training catch up with usage.",
       "fetched": "2026-12-05"
     },
     {
@@ -27,37 +27,37 @@
       "published": "2026-12-04",
       "region": "Southside",
       "scenario": "The Widening Gap",
-      "signal_reading": "A Roanoke data center moratorium could leave Virginia's poorest rural localities without the revenue that data centers bring. AI infrastructure gains would stay concentrated in a few jurisdictions while statewide protections shut out places that never cashed in. This is a concentration dynamic in which neither capability nor capital reaches Southside and Southwest.",
+      "signal_reading": "A Roanoke data center moratorium could cut off revenue for Virginia's poorest rural localities, which would lose the infrastructure and fiscal base that AI capability depends on. Capacity would stay concentrated in places that already host it, so neither depth nor distribution takes hold in the regions that need it most.",
       "fetched": "2026-12-05"
     },
     {
-      "title": "Roanoke College launches WorkAI Lab to prepare leaders for new era of technology - Roanoke College",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fY1NPdEVaSnNtaWRSMWk0Q3hEamFyelRSZnR5NmEtYnc0THhfVDRabi0tSDFEaXpjTG5yNUZCaEtGaEttSzNwQ3p6TThJLXlzLTVHSE5tNGxEcWREMm5wZVR3?oc=5",
-      "source": "Roanoke College",
-      "published": "2026-06-17",
+      "title": "Virginia's AI challenge isn't data centers. It's small-business adoption | Guest column - Richmond Times-Dispatch",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQXFCakJfVTdCU0JORDYxTmpxU016cFVjU1kxREtudzdNR2VDMDl3NElZTzNXYjdEeGdlRXdJYjRsMXJNNzRjT3JXM0VNampTazFCdVpxTU1Ic0Z5S0wwX3d2Rm5kOXFOZU1WWVBIQzVsZnMzcDZlTmN5M3RiczkxYWVFejlvUjQ0Rm5zaGtB?oc=5",
+      "source": "Richmond Times-Dispatch",
+      "published": "2026-07-27",
+      "region": "Richmond Metro",
+      "scenario": "Software Does It For You",
+      "signal_reading": "The column argues that Virginia's real AI bottleneck is small-business adoption rather than data center buildout. Small firms that rely on off-the-shelf tools get broad but shallow uptake. Without peer networks and skill-building, capability stays concentrated in large firms and infrastructure hubs.",
+      "fetched": "2026-12-05"
+    },
+    {
+      "title": "AI Ready Roanoke evaluates use for new technology in Roanoke Valley - Roanoke Times",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakdfc016Q28xNUdVNkxYOG9rNF9WMlpLZktmRFNKTGZQTzdQOWcweWxUMkRSRHBxbkNzTVZocUFab053d0lTek0zUmY5TmF5Um1uY2NEdjFOdE4wenVvTlgxMXctRjlOa3dGTHV6NUUzU3g3cDA2czZ5ZzEtWkZ0aWRvU1BhRmVPU05uek91U3hrNTRuX3FzdDJTcWlXc0lfWVlr?oc=5",
+      "source": "Roanoke Times",
+      "published": "2026-10-04",
       "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "Roanoke College's WorkAI Lab trains regional leaders in applied AI outside the NoVA/Richmond corridor. Local institutions building workplace AI fluency is the kind of deep, distributed capacity that could spread through peer networks. Its impact depends on whether the training reaches small employers rather than staying within the campus.",
+      "signal_reading": "AI Ready Roanoke, a community-level effort to evaluate AI use across the Roanoke Valley, is the kind of locally organized, peer-driven capacity building that Build It Yourself depends on. It shows a non-NoVA region building its own fluency rather than waiting for platforms or metro spillover. Its depth and scale are still unproven.",
       "fetched": "2026-12-05"
     },
     {
-      "title": "Warner, Anthropic launch AI pilot to help Hampton Roads military families find local resources - The Legacy Newspaper",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWlR3Z1daMjE3Rzl5aWx3aDNycnp3Z193emZCYzVLMTRZc2NTQnltZXEwQUE0OU0xQUdUT2I5eVk4RmM0WUJUd2ZlTHQyZmYxT2VkMjRuX2xjemxPU0lBbXNCQUdDQk5qZGQ5OVFaYTJFdVJ1OHRLdmlraFI3TmFuaWlKd3N1R0t6anpVQXBhYW16bnVOMjJSUEFabW9OZlFtY3Y4Wkc3Vnl4WEQxbUZaWGQweFZXeDRmM1hXcDJmQW1kY3hK?oc=5",
-      "source": "The Legacy Newspaper",
-      "published": "2026-11-14",
-      "region": "Hampton Roads",
-      "scenario": "Pockets of Excellence",
-      "signal_reading": "The Warner-Anthropic pilot applies a frontier AI lab's capabilities to a concrete local need, connecting military families to resources. It shows deep capability reaching Hampton Roads through a federal and corporate partnership rather than organic local skill-building. That makes it a hub-style pocket of excellence, and the question is whether the model is replicated elsewhere or remains a one-off.",
-      "fetched": "2026-12-05"
-    },
-    {
-      "title": "AI pressure grows on Richmond's young workforce - Axios",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOGQybFFFLXBfQ0t1QXE3OGJ6M1JoVnJZakloMEJNRmJSOGo5MEM3cmF5VUpDbUNGWVZsWWRoRkZjU1ZNWl9pdC16WDB4VEZOSmlrOW12Sy1WelE5aHhNYzRhbERMNEJUNjI5cF9NZ3lCZUZ6X1BtT3NkWmtPYTNLZlNfWmlHajBPeGpnd3N5dlNsS3pOWjF3TFdjbFhkN3pKd3hqQ1NoRWI2SE5NanhtSnUtNm11OVdBWTY1VQ?oc=5",
-      "source": "Axios",
-      "published": "2026-04-02",
+      "title": "VCU partners with the Better Business Bureau to bring AI support to Central Virginia businesses - VCU News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRlZmMVoyS0pKWEVnWXBLS1BXS2h4TEZzLW1HWDM1bGlsUHFORWZyRWdrd1hDR0tqTTRlRUFQdXlJV0tSOWo5b1FTWnIwbTNlcVFYUWdqOXByTTBRZFJzWGJMa3JhVFNoXzl2UXdRNkpFcUQxaHpNLUxuX2s3TWN3VDdtZ1NTTnR3dVY1OHZvTXh6cnZSd1c3ZmhxS0NQMi1ISVBPQkk4VVdoWVpSNzhqRmMzT1lwNzF3bzJma0Y1QUV3UQ?oc=5",
+      "source": "VCU News",
+      "published": "2026-11-18",
       "region": "Richmond Metro",
-      "scenario": "The Widening Gap",
-      "signal_reading": "Mounting AI pressure on Richmond's young workforce signals that displacement risk is arriving before widespread skill depth. If entry-level workers are squeezed without accessible upskilling, capability concentrates among those already advantaged, pushing Richmond toward a widening gap instead of a deep-skills hub.",
+      "scenario": "Pockets of Excellence",
+      "signal_reading": "VCU's partnership with the Better Business Bureau brings university-grade AI expertise to Central Virginia businesses, a knowledge-transfer channel that could deepen skills beyond tool use. Because the program is anchored in a Richmond institution, it also reinforces metro-centered capability unless it reaches outlying regions.",
       "fetched": "2026-12-05"
     }
   ]
