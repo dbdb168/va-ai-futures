@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-06",
-  "next_check": "2026-12-06",
+  "next_check": "2026-12-07",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
     "Virginia Business (virginiabusiness.com)",
@@ -16,8 +16,8 @@
       "source": "Cardinal News",
       "published": "2026-12-04",
       "region": "Southwest",
-      "scenario": "Software Does It For You",
-      "signal_reading": "AI is already widespread in Virginia classrooms, with students and teachers using it for lesson plans and feedback, yet policies and training lag behind. That is broad but shallow adoption driven by tool availability rather than fluency, which is the Software Does It For You pattern. Without peer-learning structures, rural districts risk a drift toward the Widening Gap.",
+      "scenario": "The Widening Gap",
+      "signal_reading": "Teachers and students are using AI widely, but without clear policies or training, so adoption is broad but unguided. Rural and under-resourced divisions are the least able to fill that gap on their own, which points toward shallow use and a widening capability divide rather than real fluency.",
       "fetched": "2026-12-06"
     },
     {
@@ -27,17 +27,7 @@
       "published": "2026-10-04",
       "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "A community-led AI Ready Roanoke effort that assesses how local organizations can use AI outside the NoVA/Richmond corridor is an early sign of peer-network capability building. If it turns evaluation into hands-on practice and shared learning, it could be a seed of Build It Yourself. If it stays at the assessment stage, it remains aspirational.",
-      "fetched": "2026-12-06"
-    },
-    {
-      "title": "Virginia's AI challenge isn't data centers. It's small-business adoption | Guest column - Richmond Times-Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQXFCakJfVTdCU0JORDYxTmpxU016cFVjU1kxREtudzdNR2VDMDl3NElZTzNXYjdEeGdlRXdJYjRsMXJNNzRjT3JXM0VNampTazFCdVpxTU1Ic0Z5S0wwX3d2Rm5kOXFOZU1WWVBIQzVsZnMzcDZlTmN5M3RiczkxYWVFejlvUjQ0Rm5zaGtB?oc=5",
-      "source": "Richmond Times-Dispatch",
-      "published": "2026-07-27",
-      "region": "Richmond Metro",
-      "scenario": "Pockets of Excellence",
-      "signal_reading": "The column argues that Virginia's constraint is small-business AI adoption rather than data center capacity. This points to infrastructure and capital concentrating in a few places while the broad base of firms lacks deep capability. It describes the core Pockets of Excellence risk, where hubs advance and the wider economy does not absorb AI, unless adoption support spreads statewide.",
+      "signal_reading": "A community-level AI Ready effort in the Roanoke Valley, outside the NoVA/Richmond core, suggests regional peer networks are starting to build local AI fluency. This is an early Build It Yourself signal, but its depth depends on whether it moves from evaluation to hands-on practice.",
       "fetched": "2026-12-06"
     },
     {
@@ -46,18 +36,28 @@
       "source": "Cardinal News",
       "published": "2026-12-04",
       "region": "Southside",
-      "scenario": "The Widening Gap",
-      "signal_reading": "A Roanoke data center moratorium would leave poorer rural localities without the revenue that data centers bring. The infrastructure-driven AI economy therefore benefits only some places, and the places that miss out lose the fiscal base for digital capability. Neither depth nor distribution is gained, which reinforces the Widening Gap unless compensation or alternative investment is provided.",
+      "scenario": "Pockets of Excellence",
+      "signal_reading": "A Roanoke moratorium on data centers could leave poor rural localities without the revenue and infrastructure that AI buildout brings. That would leave capability and capital concentrated in a few hubs, and the compensation debate shows how the benefits and burdens of AI are unevenly distributed.",
       "fetched": "2026-12-06"
     },
     {
-      "title": "Spanberger: Economic development must span regions",
-      "url": "https://virginiabusiness.com/spanberger-economic-development-plan-virginia-chamber/",
-      "source": "Virginia Business",
+      "title": "Northern Virginia data center disconnect, events and stocks - Mugglehead Investment Magazine",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sN0RhaDhHZl9XUFZmdF9zRkZDRV9maWlINGs2aTZ4MnlQbi01MTc5c01hT3R3enZlSGxOVVI3Wjh1SUJ2QTVjUWw5V1hZN3Vsb1B2ZXlkclpabUdBQjJuYWUzTzVidnE0azJqRXFTUFR1dw?oc=5",
+      "source": "Mugglehead Investment Magazine",
       "published": "2026-12-04",
-      "region": "Southwest",
+      "region": "Northern Virginia",
+      "scenario": "Pockets of Excellence",
+      "signal_reading": "Data center buildout and its related events and capital keep clustering in NoVA, reinforcing the region's infrastructure gravity well. The 'disconnect' framing points to a gap between that physical concentration and the broader community's ability to benefit from it, so the depth stays in the hub.",
+      "fetched": "2026-12-06"
+    },
+    {
+      "title": "Roanoke College launches WorkAI Lab to prepare leaders for new era of technology - Roanoke College",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fY1NPdEVaSnNtaWRSMWk0Q3hEamFyelRSZnR5NmEtYnc0THhfVDRabi0tSDFEaXpjTG5yNUZCaEtGaEttSzNwQ3p6TThJLXlzLTVHSE5tNGxEcWREMm5wZVR3?oc=5",
+      "source": "Roanoke College",
+      "published": "2026-06-17",
+      "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "Spanberger's call for economic development to span all regions, along with a small-business plan to help rural areas hire development staff, shows policy-level intent to distribute capacity. Whether this produces deep, locally owned AI capability, rather than just spreading platform access, will determine if Virginia moves toward Build It Yourself or stays concentrated. This is a distribution signal, but the depth remains unproven.",
+      "signal_reading": "Roanoke College's WorkAI Lab trains regional leaders and employers in applied AI, creating a non-metro node of deep, practice-oriented capability. If its methods spread through local employer and peer networks, it could pull Virginia toward distributed depth; if it stays an isolated institutional program, it will remain a small pocket.",
       "fetched": "2026-12-06"
     }
   ]
