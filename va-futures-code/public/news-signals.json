@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "next_check": "2026-12-06",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
@@ -17,28 +17,8 @@
       "published": "2026-12-04",
       "region": "Southwest",
       "scenario": "Software Does It For You",
-      "signal_reading": "Most Virginia schools allow student AI use and teachers are already drafting lessons and feedback with it, yet policies are unclear and training is minimal. That is broad, tool-driven adoption without depth, the shallow-and-distributed pattern. It could shift toward Build It Yourself only if peer learning and training catch up with usage.",
-      "fetched": "2026-12-05"
-    },
-    {
-      "title": "Roanoke wants a 2-year moratorium on data centers. If that happens, should rural localities unable to cash in be compensated?",
-      "url": "https://cardinalnews.org/2026/12/04/roanoke-wants-a-2-year-moratorium-on-data-centers-if-that-happens-should-rural-localities-unable-to-cash-in-be-compensated/",
-      "source": "Cardinal News",
-      "published": "2026-12-04",
-      "region": "Southside",
-      "scenario": "The Widening Gap",
-      "signal_reading": "A Roanoke data center moratorium could cut off revenue for Virginia's poorest rural localities, which would lose the infrastructure and fiscal base that AI capability depends on. Capacity would stay concentrated in places that already host it, so neither depth nor distribution takes hold in the regions that need it most.",
-      "fetched": "2026-12-05"
-    },
-    {
-      "title": "Virginia's AI challenge isn't data centers. It's small-business adoption | Guest column - Richmond Times-Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQXFCakJfVTdCU0JORDYxTmpxU016cFVjU1kxREtudzdNR2VDMDl3NElZTzNXYjdEeGdlRXdJYjRsMXJNNzRjT3JXM0VNampTazFCdVpxTU1Ic0Z5S0wwX3d2Rm5kOXFOZU1WWVBIQzVsZnMzcDZlTmN5M3RiczkxYWVFejlvUjQ0Rm5zaGtB?oc=5",
-      "source": "Richmond Times-Dispatch",
-      "published": "2026-07-27",
-      "region": "Richmond Metro",
-      "scenario": "Software Does It For You",
-      "signal_reading": "The column argues that Virginia's real AI bottleneck is small-business adoption rather than data center buildout. Small firms that rely on off-the-shelf tools get broad but shallow uptake. Without peer networks and skill-building, capability stays concentrated in large firms and infrastructure hubs.",
-      "fetched": "2026-12-05"
+      "signal_reading": "AI is already widespread in Virginia classrooms, with students and teachers using it for lesson plans and feedback, yet policies and training lag behind. That is broad but shallow adoption driven by tool availability rather than fluency, which is the Software Does It For You pattern. Without peer-learning structures, rural districts risk a drift toward the Widening Gap.",
+      "fetched": "2026-12-06"
     },
     {
       "title": "AI Ready Roanoke evaluates use for new technology in Roanoke Valley - Roanoke Times",
@@ -47,18 +27,38 @@
       "published": "2026-10-04",
       "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "AI Ready Roanoke, a community-level effort to evaluate AI use across the Roanoke Valley, is the kind of locally organized, peer-driven capacity building that Build It Yourself depends on. It shows a non-NoVA region building its own fluency rather than waiting for platforms or metro spillover. Its depth and scale are still unproven.",
-      "fetched": "2026-12-05"
+      "signal_reading": "A community-led AI Ready Roanoke effort that assesses how local organizations can use AI outside the NoVA/Richmond corridor is an early sign of peer-network capability building. If it turns evaluation into hands-on practice and shared learning, it could be a seed of Build It Yourself. If it stays at the assessment stage, it remains aspirational.",
+      "fetched": "2026-12-06"
     },
     {
-      "title": "VCU partners with the Better Business Bureau to bring AI support to Central Virginia businesses - VCU News",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRlZmMVoyS0pKWEVnWXBLS1BXS2h4TEZzLW1HWDM1bGlsUHFORWZyRWdrd1hDR0tqTTRlRUFQdXlJV0tSOWo5b1FTWnIwbTNlcVFYUWdqOXByTTBRZFJzWGJMa3JhVFNoXzl2UXdRNkpFcUQxaHpNLUxuX2s3TWN3VDdtZ1NTTnR3dVY1OHZvTXh6cnZSd1c3ZmhxS0NQMi1ISVBPQkk4VVdoWVpSNzhqRmMzT1lwNzF3bzJma0Y1QUV3UQ?oc=5",
-      "source": "VCU News",
-      "published": "2026-11-18",
+      "title": "Virginia's AI challenge isn't data centers. It's small-business adoption | Guest column - Richmond Times-Dispatch",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQXFCakJfVTdCU0JORDYxTmpxU016cFVjU1kxREtudzdNR2VDMDl3NElZTzNXYjdEeGdlRXdJYjRsMXJNNzRjT3JXM0VNampTazFCdVpxTU1Ic0Z5S0wwX3d2Rm5kOXFOZU1WWVBIQzVsZnMzcDZlTmN5M3RiczkxYWVFejlvUjQ0Rm5zaGtB?oc=5",
+      "source": "Richmond Times-Dispatch",
+      "published": "2026-07-27",
       "region": "Richmond Metro",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "VCU's partnership with the Better Business Bureau brings university-grade AI expertise to Central Virginia businesses, a knowledge-transfer channel that could deepen skills beyond tool use. Because the program is anchored in a Richmond institution, it also reinforces metro-centered capability unless it reaches outlying regions.",
-      "fetched": "2026-12-05"
+      "signal_reading": "The column argues that Virginia's constraint is small-business AI adoption rather than data center capacity. This points to infrastructure and capital concentrating in a few places while the broad base of firms lacks deep capability. It describes the core Pockets of Excellence risk, where hubs advance and the wider economy does not absorb AI, unless adoption support spreads statewide.",
+      "fetched": "2026-12-06"
+    },
+    {
+      "title": "Roanoke wants a 2-year moratorium on data centers. If that happens, should rural localities unable to cash in be compensated?",
+      "url": "https://cardinalnews.org/2026/12/04/roanoke-wants-a-2-year-moratorium-on-data-centers-if-that-happens-should-rural-localities-unable-to-cash-in-be-compensated/",
+      "source": "Cardinal News",
+      "published": "2026-12-04",
+      "region": "Southside",
+      "scenario": "The Widening Gap",
+      "signal_reading": "A Roanoke data center moratorium would leave poorer rural localities without the revenue that data centers bring. The infrastructure-driven AI economy therefore benefits only some places, and the places that miss out lose the fiscal base for digital capability. Neither depth nor distribution is gained, which reinforces the Widening Gap unless compensation or alternative investment is provided.",
+      "fetched": "2026-12-06"
+    },
+    {
+      "title": "Spanberger: Economic development must span regions",
+      "url": "https://virginiabusiness.com/spanberger-economic-development-plan-virginia-chamber/",
+      "source": "Virginia Business",
+      "published": "2026-12-04",
+      "region": "Southwest",
+      "scenario": "Build It Yourself",
+      "signal_reading": "Spanberger's call for economic development to span all regions, along with a small-business plan to help rural areas hire development staff, shows policy-level intent to distribute capacity. Whether this produces deep, locally owned AI capability, rather than just spreading platform access, will determine if Virginia moves toward Build It Yourself or stays concentrated. This is a distribution signal, but the depth remains unproven.",
+      "fetched": "2026-12-06"
     }
   ]
 }
