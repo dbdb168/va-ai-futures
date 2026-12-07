@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "next_check": "2026-12-07",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
@@ -16,9 +16,9 @@
       "source": "Cardinal News",
       "published": "2026-12-04",
       "region": "Southwest",
-      "scenario": "The Widening Gap",
-      "signal_reading": "Teachers and students are using AI widely, but without clear policies or training, so adoption is broad but unguided. Rural and under-resourced divisions are the least able to fill that gap on their own, which points toward shallow use and a widening capability divide rather than real fluency.",
-      "fetched": "2026-12-06"
+      "scenario": "Software Does It For You",
+      "signal_reading": "Most schools allow student AI use and teachers are using it for lesson plans and feedback with little training or clear policy. That is broad but shallow adoption, spreading through tools rather than skills. Rural Southwest and Southside divisions are exposed to it, and without training investment it will not become deep fluency.",
+      "fetched": "2026-12-07"
     },
     {
       "title": "AI Ready Roanoke evaluates use for new technology in Roanoke Valley - Roanoke Times",
@@ -27,8 +27,8 @@
       "published": "2026-10-04",
       "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "A community-level AI Ready effort in the Roanoke Valley, outside the NoVA/Richmond core, suggests regional peer networks are starting to build local AI fluency. This is an early Build It Yourself signal, but its depth depends on whether it moves from evaluation to hands-on practice.",
-      "fetched": "2026-12-06"
+      "signal_reading": "AI Ready Roanoke is a locally organized effort to evaluate AI use in a mid-sized, non-NoVA region, which suggests community-driven capability building outside the metro hubs. Whether it leads to Build It Yourself depends on whether it produces hands-on practice and peer learning rather than just assessment.",
+      "fetched": "2026-12-07"
     },
     {
       "title": "Roanoke wants a 2-year moratorium on data centers. If that happens, should rural localities unable to cash in be compensated?",
@@ -36,29 +36,29 @@
       "source": "Cardinal News",
       "published": "2026-12-04",
       "region": "Southside",
-      "scenario": "Pockets of Excellence",
-      "signal_reading": "A Roanoke moratorium on data centers could leave poor rural localities without the revenue and infrastructure that AI buildout brings. That would leave capability and capital concentrated in a few hubs, and the compensation debate shows how the benefits and burdens of AI are unevenly distributed.",
-      "fetched": "2026-12-06"
+      "scenario": "The Widening Gap",
+      "signal_reading": "A Roanoke data center moratorium could deny revenue to some of Virginia's poorest rural localities. AI infrastructure gains would then stay with a few jurisdictions, and the places least able to capture them would bear the costs. This is the concentration dynamic: the physical base of AI is unevenly shared, and shallow local capability follows.",
+      "fetched": "2026-12-07"
     },
     {
-      "title": "Northern Virginia data center disconnect, events and stocks - Mugglehead Investment Magazine",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sN0RhaDhHZl9XUFZmdF9zRkZDRV9maWlINGs2aTZ4MnlQbi01MTc5c01hT3R3enZlSGxOVVI3Wjh1SUJ2QTVjUWw5V1hZN3Vsb1B2ZXlkclpabUdBQjJuYWUzTzVidnE0azJqRXFTUFR1dw?oc=5",
-      "source": "Mugglehead Investment Magazine",
-      "published": "2026-12-04",
+      "title": "AI pressure grows on Richmond's young workforce - Axios",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOGQybFFFLXBfQ0t1QXE3OGJ6M1JoVnJZakloMEJNRmJSOGo5MEM3cmF5VUpDbUNGWVZsWWRoRkZjU1ZNWl9pdC16WDB4VEZOSmlrOW12Sy1WelE5aHhNYzRhbERMNEJUNjI5cF9NZ3lCZUZ6X1BtT3NkWmtPYTNLZlNfWmlHajBPeGpnd3N5dlNsS3pOWjF3TFdjbFhkN3pKd3hqQ1NoRWI2SE5NanhtSnUtNm11OVdBWTY1VQ?oc=5",
+      "source": "Axios",
+      "published": "2026-04-02",
+      "region": "Richmond Metro",
+      "scenario": "Pockets of Excellence",
+      "signal_reading": "AI pressure on Richmond's young workforce shows a metro labor market reshaping around AI skills, with entry-level workers needing to upskill quickly. That favors depth in hub regions, where employers, universities and training pipelines are concentrated, and widens the gap with regions lacking those resources.",
+      "fetched": "2026-12-07"
+    },
+    {
+      "title": "Virginia Data Centers: 558 Facilities Across 43 Counties - Electric Choice",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBNDNMc01DVFRnNnh4R2ZYZ2I0LTliV25hQzA3bWZTLXF4V0d0amxDeGY4WjFJS05tQmpfSHBac3l6clpWRFJtdzhMaUNXcFdDUV9tVEhJN1hrbUVlZUNzSEtn?oc=5",
+      "source": "Electric Choice",
+      "published": "2026-12-06",
       "region": "Northern Virginia",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "Data center buildout and its related events and capital keep clustering in NoVA, reinforcing the region's infrastructure gravity well. The 'disconnect' framing points to a gap between that physical concentration and the broader community's ability to benefit from it, so the depth stays in the hub.",
-      "fetched": "2026-12-06"
-    },
-    {
-      "title": "Roanoke College launches WorkAI Lab to prepare leaders for new era of technology - Roanoke College",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fY1NPdEVaSnNtaWRSMWk0Q3hEamFyelRSZnR5NmEtYnc0THhfVDRabi0tSDFEaXpjTG5yNUZCaEtGaEttSzNwQ3p6TThJLXlzLTVHSE5tNGxEcWREMm5wZVR3?oc=5",
-      "source": "Roanoke College",
-      "published": "2026-06-17",
-      "region": "Roanoke / New River Valley",
-      "scenario": "Build It Yourself",
-      "signal_reading": "Roanoke College's WorkAI Lab trains regional leaders and employers in applied AI, creating a non-metro node of deep, practice-oriented capability. If its methods spread through local employer and peer networks, it could pull Virginia toward distributed depth; if it stays an isolated institutional program, it will remain a small pocket.",
-      "fetched": "2026-12-06"
+      "signal_reading": "558 data centers across 43 counties show that AI infrastructure is spreading geographically, but the capacity, capital and expertise remain heavily clustered in NoVA. Physical presence elsewhere does not mean local AI capability, so this is concentration of depth in the hub with only thin distribution of benefits.",
+      "fetched": "2026-12-07"
     }
   ]
 }
