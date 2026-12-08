@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-07",
-  "next_check": "2026-12-07",
+  "last_updated": "2026-12-08",
+  "next_check": "2026-12-08",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
     "Virginia Business (virginiabusiness.com)",
@@ -11,54 +11,54 @@
   ],
   "signals": [
     {
-      "title": "State study finds that most Virginia schools let students use AI, but many don&#8217;t have clear policies around its place in the classroom",
-      "url": "https://cardinalnews.org/2026/12/04/state-study-finds-that-most-virginia-schools-let-students-use-ai-but-many-dont-have-clear-policies-around-its-place-in-the-classroom/",
-      "source": "Cardinal News",
-      "published": "2026-12-04",
-      "region": "Southwest",
+      "title": "Nearly all Virginia school divisions allow teachers, students to use AI, survey shows - The Daily Progress",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVm8yUVNSQzRPbmRSS1BVZnlEdjltbmtSeUxGMHVyQ09RU0czSHV1dW04cEJfWFptQ01ZczliWHN4dHNuMmhPc2YwNV9SRFNjTmVrUWhnN0tIcmRLVGo4cjNkUHVsVnBocXZBclBITzN3ZjJQRFNXVnM5ZHBmWU5acXFCUExfWkNRak5jakkwbzhhRWI3blU3dDNpamVXOGdlY0NUZUF5eko?oc=5",
+      "source": "The Daily Progress",
+      "published": "2026-12-07",
+      "region": "Statewide",
       "scenario": "Software Does It For You",
-      "signal_reading": "Most schools allow student AI use and teachers are using it for lesson plans and feedback with little training or clear policy. That is broad but shallow adoption, spreading through tools rather than skills. Rural Southwest and Southside divisions are exposed to it, and without training investment it will not become deep fluency.",
-      "fetched": "2026-12-07"
+      "signal_reading": "Nearly universal permission for teachers and students to use AI shows access is spreading across every region, including rural divisions. But the same coverage points to uneven readiness and policy-led rather than skills-led adoption, which is the broad-but-shallow pattern of platform-delivered AI. Distribution is real, depth is not yet.",
+      "fetched": "2026-12-08"
     },
     {
-      "title": "AI Ready Roanoke evaluates use for new technology in Roanoke Valley - Roanoke Times",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakdfc016Q28xNUdVNkxYOG9rNF9WMlpLZktmRFNKTGZQTzdQOWcweWxUMkRSRHBxbkNzTVZocUFab053d0lTek0zUmY5TmF5Um1uY2NEdjFOdE4wenVvTlgxMXctRjlOa3dGTHV6NUUzU3g3cDA2czZ5ZzEtWkZ0aWRvU1BhRmVPU05uek91U3hrNTRuX3FzdDJTcWlXc0lfWVlr?oc=5",
-      "source": "Roanoke Times",
-      "published": "2026-10-04",
-      "region": "Roanoke / New River Valley",
-      "scenario": "Build It Yourself",
-      "signal_reading": "AI Ready Roanoke is a locally organized effort to evaluate AI use in a mid-sized, non-NoVA region, which suggests community-driven capability building outside the metro hubs. Whether it leads to Build It Yourself depends on whether it produces hands-on practice and peer learning rather than just assessment.",
-      "fetched": "2026-12-07"
-    },
-    {
-      "title": "Roanoke wants a 2-year moratorium on data centers. If that happens, should rural localities unable to cash in be compensated?",
-      "url": "https://cardinalnews.org/2026/12/04/roanoke-wants-a-2-year-moratorium-on-data-centers-if-that-happens-should-rural-localities-unable-to-cash-in-be-compensated/",
-      "source": "Cardinal News",
+      "title": "Statewide survey finds gaps in Virginia schools’ readiness for AI - WVIR",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOEJpS1hXTnRtaGdVU1ltZmNWT2ozUmI1WG9mZXNmb3ZHT1dfN0tqOHR1S0Z0eURTeEw5ZVVWNThlMFpObEh4Z0xTWkJSYmFJY3R4aW9waXE1bGlMR1Jlb0NZakhmcnlsbkduN0hWSDVlWXhqZEl0UzQyQjVicGI2Q1hXM0NGc0duLXZKbENoYVV3Zjk2NTlv0gGrAUFVX3lxTE54WEs0Uk1xdUxDZGd2ZEVMVGZQYUg2SklIQ05HSF83UHNyNUhnQVZOcmF5NDg3bVN5ZTB1ZWhlMWNRUVNxSktCMWRxSVhSUDFJWHVIYkVKbTcwSXo4eDhQMkZKOGpOX1VNN3Q2Y0N0S2IxQmw5SndYR1lScTAwSzhHeGYzaXh0WXo0SkhnZEJzVzVMcDVxdDN3NVRPUUMtZy1fa3BrVGtmVXJUaw?oc=5",
+      "source": "WVIR",
       "published": "2026-12-04",
       "region": "Southside",
       "scenario": "The Widening Gap",
-      "signal_reading": "A Roanoke data center moratorium could deny revenue to some of Virginia's poorest rural localities. AI infrastructure gains would then stay with a few jurisdictions, and the places least able to capture them would bear the costs. This is the concentration dynamic: the physical base of AI is unevenly shared, and shallow local capability follows.",
-      "fetched": "2026-12-07"
+      "signal_reading": "The survey's readiness gaps suggest that under-resourced divisions, disproportionately in Southside and Southwest, lack the training, infrastructure and guidance to turn AI permission into capability. If these gaps persist, well-resourced metro districts pull ahead while others adopt shallowly or not at all.",
+      "fetched": "2026-12-08"
     },
     {
-      "title": "AI pressure grows on Richmond's young workforce - Axios",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOGQybFFFLXBfQ0t1QXE3OGJ6M1JoVnJZakloMEJNRmJSOGo5MEM3cmF5VUpDbUNGWVZsWWRoRkZjU1ZNWl9pdC16WDB4VEZOSmlrOW12Sy1WelE5aHhNYzRhbERMNEJUNjI5cF9NZ3lCZUZ6X1BtT3NkWmtPYTNLZlNfWmlHajBPeGpnd3N5dlNsS3pOWjF3TFdjbFhkN3pKd3hqQ1NoRWI2SE5NanhtSnUtNm11OVdBWTY1VQ?oc=5",
-      "source": "Axios",
-      "published": "2026-04-02",
-      "region": "Richmond Metro",
-      "scenario": "Pockets of Excellence",
-      "signal_reading": "AI pressure on Richmond's young workforce shows a metro labor market reshaping around AI skills, with entry-level workers needing to upskill quickly. That favors depth in hub regions, where employers, universities and training pipelines are concentrated, and widens the gap with regions lacking those resources.",
-      "fetched": "2026-12-07"
+      "title": "Google tells judge it should continue work at Botetourt data center site, despite his ruling against it",
+      "url": "https://cardinalnews.org/2026/12/07/google-tells-judge-it-should-continue-work-at-botetourt-data-center-site-despite-his-ruling-against-it/",
+      "source": "Cardinal News",
+      "published": "2026-12-07",
+      "region": "Southwest",
+      "scenario": "The Widening Gap",
+      "signal_reading": "Google pressing ahead at the Botetourt data center despite a ruling that the county broke open-meetings and records law shows AI infrastructure being sited in rural communities with weak local voice. The physical footprint is distributed, but the capability and decision power stay with outside firms, so rural places host AI without building skills or benefiting from it.",
+      "fetched": "2026-12-08"
     },
     {
-      "title": "Virginia Data Centers: 558 Facilities Across 43 Counties - Electric Choice",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBNDNMc01DVFRnNnh4R2ZYZ2I0LTliV25hQzA3bWZTLXF4V0d0amxDeGY4WjFJS05tQmpfSHBac3l6clpWRFJtdzhMaUNXcFdDUV9tVEhJN1hrbUVlZUNzSEtn?oc=5",
-      "source": "Electric Choice",
-      "published": "2026-12-06",
-      "region": "Northern Virginia",
-      "scenario": "Pockets of Excellence",
-      "signal_reading": "558 data centers across 43 counties show that AI infrastructure is spreading geographically, but the capacity, capital and expertise remain heavily clustered in NoVA. Physical presence elsewhere does not mean local AI capability, so this is concentration of depth in the hub with only thin distribution of benefits.",
-      "fetched": "2026-12-07"
+      "title": "Roanoke College launches WorkAI Lab to prepare leaders for new era of technology - Roanoke College",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fY1NPdEVaSnNtaWRSMWk0Q3hEamFyelRSZnR5NmEtYnc0THhfVDRabi0tSDFEaXpjTG5yNUZCaEtGaEttSzNwQ3p6TThJLXlzLTVHSE5tNGxEcWREMm5wZVR3?oc=5",
+      "source": "Roanoke College",
+      "published": "2026-06-17",
+      "region": "Roanoke / New River Valley",
+      "scenario": "Build It Yourself",
+      "signal_reading": "Roanoke College's WorkAI Lab, together with the AI Ready Roanoke effort, is a regional institution building applied AI fluency for local leaders and employers outside NoVA. This is the kind of peer-network and community-anchored capacity that could produce deep, distributed skill, though it is early and small in scale.",
+      "fetched": "2026-12-08"
+    },
+    {
+      "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTThVY1JRdlZMQzQ1UWx1ZERBakpGQmhVazcwak1EOV91U01SaTVzZ25wX3hSOXRwQi1yaVRPa1JpVnBjZ2lyYmZkZlBKc25tNDVQOUNGNlluQmMwbmc?oc=5",
+      "source": "City of Norfolk (.gov)",
+      "published": "2026-10-05",
+      "region": "Hampton Roads",
+      "scenario": "Software Does It For You",
+      "signal_reading": "Norfolk's E911 non-emergency AI line is a vendor-delivered tool adopted by a public agency outside the NoVA core. It extends AI use into a mid-sized metro, but the staff are operating a packaged system rather than developing AI skills, which fits shallow-but-distributed adoption.",
+      "fetched": "2026-12-08"
     }
   ]
 }
