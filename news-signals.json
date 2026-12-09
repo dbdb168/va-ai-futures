@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "next_check": "2026-12-09",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
@@ -11,44 +11,24 @@
   ],
   "signals": [
     {
-      "title": "AI Ready Roanoke evaluates use for new technology in Roanoke Valley - Roanoke Times",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakdfc016Q28xNUdVNkxYOG9rNF9WMlpLZktmRFNKTGZQTzdQOWcweWxUMkRSRHBxbkNzTVZocUFab053d0lTek0zUmY5TmF5Um1uY2NEdjFOdE4wenVvTlgxMXctRjlOa3dGTHV6NUUzU3g3cDA2czZ5ZzEtWkZ0aWRvU1BhRmVPU05uek91U3hrNTRuX3FzdDJTcWlXc0lfWVlr?oc=5",
-      "source": "Roanoke Times",
-      "published": "2026-10-04",
-      "region": "Roanoke / New River Valley",
-      "scenario": "Build It Yourself",
-      "signal_reading": "A local initiative, AI Ready Roanoke, is evaluating how AI fits the Roanoke Valley instead of waiting for platforms or Richmond and NoVA to deliver it. This kind of community-level experimentation is the seed of peer-network fluency outside the metro hubs. Whether it becomes Build It Yourself depends on whether it produces hands-on skills rather than just assessment.",
-      "fetched": "2026-12-08"
-    },
-    {
-      "title": "Learn to use AI in project management at the Roanoke Center - Virginia Tech News",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VNGNaMmZkY2Z1Y2xHbDRKMFVlLVlndXNWb2pGcFZOM3d3LWczZ0hFdEVia28tS0tUY01LQTlfU2FDRzF2ZEZJRk9oSktMMzYxaTFDMVRrT1M1eE9pUmhDMjFrTU1oeUxMT2pFZFNmSE44TEw0SnpyZTdn?oc=5",
-      "source": "Virginia Tech News",
-      "published": "2026-11-30",
-      "region": "Roanoke / New River Valley",
-      "scenario": "Build It Yourself",
-      "signal_reading": "Virginia Tech is offering applied AI-in-project-management training at its Roanoke Center, taking university capability out of Blacksburg and into a working-professional setting. This is a distributed, skills-oriented pathway toward deeper fluency. It is still a single, fee-based course, so reach and depth remain limited.",
-      "fetched": "2026-12-08"
-    },
-    {
       "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTThVY1JRdlZMQzQ1UWx1ZERBakpGQmhVazcwak1EOV91U01SaTVzZ25wX3hSOXRwQi1yaVRPa1JpVnBjZ2lyYmZkZlBKc25tNDVQOUNGNlluQmMwbmc?oc=5",
       "source": "City of Norfolk (.gov)",
       "published": "2026-10-05",
       "region": "Hampton Roads",
       "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk's E911 division deployed an AI system on non-emergency lines, a vendor-delivered tool that residents and dispatchers use without needing to understand it. Adoption reaches the public sector broadly but shallowly, with capability embedded in the platform rather than in local skills. This is the signature of the platform-delivered scenario.",
-      "fetched": "2026-12-08"
+      "signal_reading": "Norfolk's E911 non-emergency line now runs on an AI system, a vendor-delivered tool that residents and staff use without building any AI skill of their own. Adoption is real and spreads into municipal services, but it is shallow, platform-driven capability, which is the signature of the shallow-and-distributed quadrant.",
+      "fetched": "2026-12-09"
     },
     {
-      "title": "Statewide survey finds gaps in Virginia schools’ readiness for AI - WVIR",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOEJpS1hXTnRtaGdVU1ltZmNWT2ozUmI1WG9mZXNmb3ZHT1dfN0tqOHR1S0Z0eURTeEw5ZVVWNThlMFpObEh4Z0xTWkJSYmFJY3R4aW9waXE1bGlMR1Jlb0NZakhmcnlsbkduN0hWSDVlWXhqZEl0UzQyQjVicGI2Q1hXM0NGc0duLXZKbENoYVV3Zjk2NTlv0gGrAUFVX3lxTE54WEs0Uk1xdUxDZGd2ZEVMVGZQYUg2SklIQ05HSF83UHNyNUhnQVZOcmF5NDg3bVN5ZTB1ZWhlMWNRUVNxSktCMWRxSVhSUDFJWHVIYkVKbTcwSXo4eDhQMkZKOGpOX1VNN3Q2Y0N0S2IxQmw5SndYR1lScTAwSzhHeGYzaXh0WXo0SkhnZEJzVzVMcDVxdDN3NVRPUUMtZy1fa3BrVGtmVXJUaw?oc=5",
-      "source": "WVIR",
-      "published": "2026-12-04",
-      "region": "Southside",
-      "scenario": "The Widening Gap",
-      "signal_reading": "A statewide survey finding gaps in school AI readiness suggests uneven preparation, with under-resourced divisions (Southside and Southwest) likely lagging. Without teacher training and infrastructure, the pipeline for deep AI skills thins outside well-funded districts. This points toward the shallow, concentrated outcome.",
-      "fetched": "2026-12-08"
+      "title": "Roanoke College launches WorkAI Lab to prepare leaders for new era of technology - Roanoke College",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fY1NPdEVaSnNtaWRSMWk0Q3hEamFyelRSZnR5NmEtYnc0THhfVDRabi0tSDFEaXpjTG5yNUZCaEtGaEttSzNwQ3p6TThJLXlzLTVHSE5tNGxEcWREMm5wZVR3?oc=5",
+      "source": "Roanoke College",
+      "published": "2026-06-17",
+      "region": "Roanoke / New River Valley",
+      "scenario": "Build It Yourself",
+      "signal_reading": "Roanoke College's WorkAI Lab trains regional leaders in applied AI outside the NoVA/Richmond core. If it moves from leadership education into hands-on practice among local employers, it could seed the peer-network fluency that deep, distributed adoption requires. Its value depends on whether the skills spread beyond the campus.",
+      "fetched": "2026-12-09"
     },
     {
       "title": "Va. General Assembly embraces flexible approach for AI regulation - Virginia Mercury",
@@ -57,8 +37,28 @@
       "published": "2026-12-07",
       "region": "Northern Virginia",
       "scenario": "Software Does It For You",
-      "signal_reading": "The General Assembly's flexible, light-touch approach to AI regulation favors rapid adoption of off-the-shelf tools over mandated capability building. That helps broad, shallow diffusion and keeps rules from impeding established NoVA firms. It does little to fund the depth or regional distribution of AI skills.",
-      "fetched": "2026-12-08"
+      "signal_reading": "The General Assembly chose a flexible, light-touch approach to AI regulation. That lowers barriers to platform-delivered tools reaching every region, but it sets no depth or capability-building requirements, so adoption stays broad and shallow unless it is paired with skills investment. The legislation was shaped by the NoVA tech and policy ecosystem, yet it applies statewide.",
+      "fetched": "2026-12-09"
+    },
+    {
+      "title": "Statewide survey finds gaps in Virginia schools’ readiness for AI - WVIR",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOEJpS1hXTnRtaGdVU1ltZmNWT2ozUmI1WG9mZXNmb3ZHT1dfN0tqOHR1S0Z0eURTeEw5ZVVWNThlMFpObEh4Z0xTWkJSYmFJY3R4aW9waXE1bGlMR1Jlb0NZakhmcnlsbkduN0hWSDVlWXhqZEl0UzQyQjVicGI2Q1hXM0NGc0duLXZKbENoYVV3Zjk2NTlv0gGrAUFVX3lxTE54WEs0Uk1xdUxDZGd2ZEVMVGZQYUg2SklIQ05HSF83UHNyNUhnQVZOcmF5NDg3bVN5ZTB1ZWhlMWNRUVNxSktCMWRxSVhSUDFJWHVIYkVKbTcwSXo4eDhQMkZKOGpOX1VNN3Q2Y0N0S2IxQmw5SndYR1lScTAwSzhHeGYzaXh0WXo0SkhnZEJzVzVMcDVxdDN3NVRPUUMtZy1fa3BrVGtmVXJUaw?oc=5",
+      "source": "WVIR",
+      "published": "2026-12-04",
+      "region": "Southside",
+      "scenario": "The Widening Gap",
+      "signal_reading": "The statewide survey finds gaps in school readiness for AI. Districts with fewer resources, such as rural Southside and Southwest, are the least likely to close them, so the next generation's AI fluency will track existing resource gaps. Readiness gaps in the education pipeline are an early indicator that neither depth nor distribution will materialize without intervention.",
+      "fetched": "2026-12-09"
+    },
+    {
+      "title": "Google tells judge it should continue work at Botetourt data center site, despite his ruling against it",
+      "url": "https://cardinalnews.org/2026/12/07/google-tells-judge-it-should-continue-work-at-botetourt-data-center-site-despite-his-ruling-against-it/",
+      "source": "Cardinal News",
+      "published": "2026-12-07",
+      "region": "Southwest",
+      "scenario": "Pockets of Excellence",
+      "signal_reading": "Google's push to keep building a Botetourt data center despite a ruling that the county broke open-meetings law shows AI infrastructure being sited in rural-adjacent Virginia without transparent local consent. Compute capacity lands in the region while the skills, decision power and economic benefit stay concentrated elsewhere. That is infrastructure distributed on the map but capability concentrated in a few hands.",
+      "fetched": "2026-12-09"
     }
   ]
 }
