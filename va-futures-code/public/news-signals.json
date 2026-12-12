@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-11",
-  "next_check": "2026-12-11",
+  "last_updated": "2026-12-12",
+  "next_check": "2026-12-12",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
     "Virginia Business (virginiabusiness.com)",
@@ -11,14 +11,34 @@
   ],
   "signals": [
     {
+      "title": "‘Behind our backs’: Tensions boil over data center speculations about government-owned property in Smyth County",
+      "url": "https://cardinalnews.org/2026/12/11/behind-our-backs-tensions-boil-over-data-center-speculations-about-government-owned-property-in-smyth-county/",
+      "source": "Cardinal News",
+      "published": "2026-12-11",
+      "region": "Southwest",
+      "scenario": "The Widening Gap",
+      "signal_reading": "Smyth County residents are protesting a data center proposal that was negotiated without public input on government-owned land. This is extraction-style infrastructure: rural land and power host compute while the capability and benefits are controlled elsewhere. It signals concentration of AI value, with distrust that could block local participation.",
+      "fetched": "2026-12-12"
+    },
+    {
       "title": "AI Ready Roanoke evaluates use for new technology in Roanoke Valley - Roanoke Times",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakdfc016Q28xNUdVNkxYOG9rNF9WMlpLZktmRFNKTGZQTzdQOWcweWxUMkRSRHBxbkNzTVZocUFab053d0lTek0zUmY5TmF5Um1uY2NEdjFOdE4wenVvTlgxMXctRjlOa3dGTHV6NUUzU3g3cDA2czZ5ZzEtWkZ0aWRvU1BhRmVPU05uek91U3hrNTRuX3FzdDJTcWlXc0lfWVlr?oc=5",
       "source": "Roanoke Times",
       "published": "2026-10-04",
       "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "A local AI Ready Roanoke effort to evaluate technology use in the valley is a grassroots, community-level capability-building signal outside the NoVA/Richmond core. If it moves from evaluation to peer learning and hands-on practice, it points toward distributed, deep adoption. If it stays at the assessment stage, it risks becoming only an awareness exercise.",
-      "fetched": "2026-12-11"
+      "signal_reading": "AI Ready Roanoke is a community-level effort to assess where AI fits in the Roanoke Valley, outside the NoVA/Richmond metro core. If it produces peer learning and hands-on local experimentation, it is an early distributed-and-deep signal. Evaluation without sustained skill-building could stall at awareness.",
+      "fetched": "2026-12-12"
+    },
+    {
+      "title": "Gov. Spanberger announces AI agenda at Virginia Tech’s Institute for Advanced Computing in Alexandria - Virginia Tech News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYkMzNkZGVWF0cXRub09wR0J3MHpLR2hXblJxbTd4Y29zNDdWMFhMQndPQlhxMTlLaDJOX2RDUWwzdEhEZjlmdGlTNDlsNXdvY0FDUzQ4aDYtZUlZRnp1R1RuQUtDT2RpN2F5UWYzZjh3ZEJQb2plOHdqYVBEcldFUG9JdGZUaE5uVVRDWjFPd2VjVmMza0xUQ21DVQ?oc=5",
+      "source": "Virginia Tech News",
+      "published": "2026-12-11",
+      "region": "Northern Virginia",
+      "scenario": "Pockets of Excellence",
+      "signal_reading": "The governor launched her AI agenda at Virginia Tech's Institute for Advanced Computing in Alexandria, a NoVA research hub. This places the state's deepest AI capability and policy attention in the DC-adjacent core. Unless the agenda includes mechanisms that reach Southside and Southwest, it reinforces the concentrated-deep pattern.",
+      "fetched": "2026-12-12"
     },
     {
       "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
@@ -27,38 +47,18 @@
       "published": "2026-10-05",
       "region": "Hampton Roads",
       "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk's E911 non-emergency lines now run on an AI system, so AI reaches a frontline public service through a vendor-delivered platform. That is broad exposure with little local skill-building, which is typical of shallow, distributed adoption. Residents benefit, but staff learn to operate a tool rather than to build or adapt AI.",
-      "fetched": "2026-12-11"
+      "signal_reading": "Norfolk's E911 non-emergency lines now use an AI system. This is vendor-delivered AI adopted by a municipal agency with little staff AI fluency required. It spreads AI exposure widely across residents and public services, but the adoption is shallow and platform-dependent rather than a locally built capability.",
+      "fetched": "2026-12-12"
     },
     {
-      "title": "Botetourt resident who sued over Google data center disagrees with the company’s assertion that construction work can continue at the site",
-      "url": "https://cardinalnews.org/2026/12/10/botetourt-resident-who-sued-over-google-data-center-disagrees-with-the-companys-assertion-that-construction-work-can-continue-at-the-site/",
-      "source": "Cardinal News",
-      "published": "2026-12-10",
-      "region": "Southwest",
+      "title": "Only 22% of Richmond Small Businesses Appear in ChatGPT, AI Search Visibility Study Finds - The Columbus Dispatch",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOFdjVGxEOEI4eXdmZ0FZZGFqanE1Sk9wN0toWjdHOGhPZ19rN3pZVWhZN1g0V2YxeERPZVhVRWNKb3VJWXc5dkF6T1QzZkphMl9HX1hBckNHQk1hT1hLUnhpdkdmdGF5U2RVX0ZVSS05NFFhYmVnWVp4UjlSRFV1TXFNdTc2ZFNQalhyZGwzZXFIU01HVzl5Wk9kbmU2X0NCUmJTLWNTTG5zYWpwd0l0cS15cjlGS0x5X2RsVlZ1aVBuNWhVNVYzeGtvWVNuZExRZlN2Vmhkbw?oc=5",
+      "source": "The Columbus Dispatch",
+      "published": "2026-12-11",
+      "region": "Richmond Metro",
       "scenario": "The Widening Gap",
-      "signal_reading": "The Botetourt litigation, in which a judge rescinded the county's Google data center agreement over open-government violations, shows AI infrastructure arriving in rural Virginia through opaque deals. Hosting the facilities does not build local capability and breeds distrust, so rural areas bear the land and power costs while skills and value stay concentrated elsewhere.",
-      "fetched": "2026-12-11"
-    },
-    {
-      "title": "Energy policy researcher: What Smyth County residents should know about a possible data center",
-      "url": "https://cardinalnews.org/2026/12/10/energy-policy-researcher-what-smyth-county-residents-should-know-about-a-possible-data-center/",
-      "source": "Cardinal News",
-      "published": "2026-12-10",
-      "region": "Southwest",
-      "scenario": "The Widening Gap",
-      "signal_reading": "Smyth County residents are weighing a possible data center and are being told to learn their rights and demand a say. That points to extractive infrastructure moving into Southwest Virginia ahead of workforce or AI-literacy investment. Without community-benefit terms, compute is distributed geographically while capability stays concentrated in metro hubs.",
-      "fetched": "2026-12-11"
-    },
-    {
-      "title": "Spanberger unveils AI enforcement agenda, including $1M daily fine on companies",
-      "url": "https://virginiabusiness.com/spanberger-unveils-ai-enforcement-agenda-including-1m-daily-fine-on-companies/",
-      "source": "Virginia Business",
-      "published": "2026-12-10",
-      "region": "Northern Virginia",
-      "scenario": "Pockets of Excellence",
-      "signal_reading": "Spanberger's AI enforcement package, with a $1M daily fine and powers to restrict dangerous models, is built around frontier-model and large-compute risk, which is concentrated in NoVA and the metro hubs. Heavy compliance burdens could favor well-resourced firms and deepen metro excellence, while rural and small-business adopters get little capability support. It sets guardrails but does not address AI fluency outside the hubs.",
-      "fetched": "2026-12-11"
+      "signal_reading": "Only 22% of Richmond small businesses appear in ChatGPT answers. Even in a growing metro, most small firms are not positioned for AI-mediated discovery, so benefits accrue to the few that are. This signals shallow, concentrated adoption, and the gap would likely be wider in less-resourced regions.",
+      "fetched": "2026-12-12"
     }
   ]
 }
