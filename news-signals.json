@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12",
-  "next_check": "2026-12-12",
+  "last_updated": "2026-12-13",
+  "next_check": "2026-12-13",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
     "Virginia Business (virginiabusiness.com)",
@@ -17,8 +17,8 @@
       "published": "2026-12-11",
       "region": "Southwest",
       "scenario": "The Widening Gap",
-      "signal_reading": "Smyth County residents are protesting a data center proposal that was negotiated without public input on government-owned land. This is extraction-style infrastructure: rural land and power host compute while the capability and benefits are controlled elsewhere. It signals concentration of AI value, with distrust that could block local participation.",
-      "fetched": "2026-12-12"
+      "signal_reading": "Marion's economic development authority is weighing a data center on public land while residents say they were left out of the process. Infrastructure is being sited in rural Southwest Virginia without local buy-in or any visible plan for local AI skills, so the region hosts compute without gaining capability. That is the concentration-without-depth dynamic of The Widening Gap.",
+      "fetched": "2026-12-13"
     },
     {
       "title": "AI Ready Roanoke evaluates use for new technology in Roanoke Valley - Roanoke Times",
@@ -27,18 +27,8 @@
       "published": "2026-10-04",
       "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "AI Ready Roanoke is a community-level effort to assess where AI fits in the Roanoke Valley, outside the NoVA/Richmond metro core. If it produces peer learning and hands-on local experimentation, it is an early distributed-and-deep signal. Evaluation without sustained skill-building could stall at awareness.",
-      "fetched": "2026-12-12"
-    },
-    {
-      "title": "Gov. Spanberger announces AI agenda at Virginia Tech’s Institute for Advanced Computing in Alexandria - Virginia Tech News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYkMzNkZGVWF0cXRub09wR0J3MHpLR2hXblJxbTd4Y29zNDdWMFhMQndPQlhxMTlLaDJOX2RDUWwzdEhEZjlmdGlTNDlsNXdvY0FDUzQ4aDYtZUlZRnp1R1RuQUtDT2RpN2F5UWYzZjh3ZEJQb2plOHdqYVBEcldFUG9JdGZUaE5uVVRDWjFPd2VjVmMza0xUQ21DVQ?oc=5",
-      "source": "Virginia Tech News",
-      "published": "2026-12-11",
-      "region": "Northern Virginia",
-      "scenario": "Pockets of Excellence",
-      "signal_reading": "The governor launched her AI agenda at Virginia Tech's Institute for Advanced Computing in Alexandria, a NoVA research hub. This places the state's deepest AI capability and policy attention in the DC-adjacent core. Unless the agenda includes mechanisms that reach Southside and Southwest, it reinforces the concentrated-deep pattern.",
-      "fetched": "2026-12-12"
+      "signal_reading": "AI Ready Roanoke is a local, community-level effort to assess how AI can be used across the Roanoke Valley. It shows a non-metro region building its own fluency instead of waiting for platforms or NoVA to deliver it. Whether it becomes Build It Yourself depends on whether it leads to hands-on peer learning rather than only an evaluation.",
+      "fetched": "2026-12-13"
     },
     {
       "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
@@ -47,18 +37,28 @@
       "published": "2026-10-05",
       "region": "Hampton Roads",
       "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk's E911 non-emergency lines now use an AI system. This is vendor-delivered AI adopted by a municipal agency with little staff AI fluency required. It spreads AI exposure widely across residents and public services, but the adoption is shallow and platform-dependent rather than a locally built capability.",
-      "fetched": "2026-12-12"
+      "signal_reading": "Norfolk police deploying an AI system on non-emergency lines is vendor-delivered AI that serves residents without building much internal skill. It shows real adoption in a mid-sized metro outside NoVA, but the shallow, platform-driven kind typical of Software Does It For You.",
+      "fetched": "2026-12-13"
     },
     {
-      "title": "Only 22% of Richmond Small Businesses Appear in ChatGPT, AI Search Visibility Study Finds - The Columbus Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOFdjVGxEOEI4eXdmZ0FZZGFqanE1Sk9wN0toWjdHOGhPZ19rN3pZVWhZN1g0V2YxeERPZVhVRWNKb3VJWXc5dkF6T1QzZkphMl9HX1hBckNHQk1hT1hLUnhpdkdmdGF5U2RVX0ZVSS05NFFhYmVnWVp4UjlSRFV1TXFNdTc2ZFNQalhyZGwzZXFIU01HVzl5Wk9kbmU2X0NCUmJTLWNTTG5zYWpwd0l0cS15cjlGS0x5X2RsVlZ1aVBuNWhVNVYzeGtvWVNuZExRZlN2Vmhkbw?oc=5",
-      "source": "The Columbus Dispatch",
+      "title": "Gov. Spanberger proposes sweeping AI regulations, including limits on dangerous models and new penalties - 13newsnow.com",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQaS1hd0dIVU5SdlZzX29UYW1ZVXpGSEVOT2M3QkZ2Sl9nZ0tweVRqUkUtSEo1UjBkMHdnWTE5M25wTVMzVU16eG5haFB5bmp0dEFPNUJxZ01BQmw5NElmZlkxdWZqdFJkX1YxeExQOWJfNmhGMHNaMU12bE45ZDZJYTJKN2lGVkZodTZ1WWdIWWJQdnlhVERsRXJRcEZZTnJCaEFud3hYcmFsS0xiVV9Bd2dXWEwwWEx4WkY2SzRtS0lrMFNIT2kzSXNCTmVMVVh0aWlNLUxoYUxKdTRaaGZsSWNmVUk1REZRRXZ3OVhraU9EeTBkNEJxUDM3UnJ6SVN6T0wydHZSVVNjMUNBb0lR?oc=5",
+      "source": "13newsnow.com",
+      "published": "2026-12-10",
+      "region": "Northern Virginia",
+      "scenario": "Pockets of Excellence",
+      "signal_reading": "Gov. Spanberger's proposals include limits on dangerous models and on computing power, plus emergency powers. Frontier-model oversight is a concern that mainly matters where the capability and compute are concentrated, chiefly NoVA's data center and federal-contractor cluster. If the rules are flexible, they could protect deep metro expertise. If they are heavy, they could slow diffusion to smaller regions that lack compliance capacity.",
+      "fetched": "2026-12-13"
+    },
+    {
+      "title": "Only 22% of Richmond Small Businesses Appear in ChatGPT, AI Search Visibility Study Finds - Detroit Free Press",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOFU4ZjU3eU14UU5kZllIcmkwN3o3RFk1NTU3LXFTRWs2NlJfampZRzVKclUxRWxaQlJHZkNEWHdRSnI1S3JLcFVwY0hoUnBRSzFIMmVlQXpkZ1hON0lBSTFqNUQ2QU9wWUFTLXZuNU9ILUF2NmpQV0JJOUJGaTBxY0g4V1FaNUtHeU0weDFaS0tyRmJSS2ktVWl6RktVM2cwMW40VnNJS1M2Wll6bE5kcllKR2dEdGtnZVZRbjJObS1UWTV2alNQTDBmTEpyMVJ4Q1Rv?oc=5",
+      "source": "Detroit Free Press",
       "published": "2026-12-11",
       "region": "Richmond Metro",
       "scenario": "The Widening Gap",
-      "signal_reading": "Only 22% of Richmond small businesses appear in ChatGPT answers. Even in a growing metro, most small firms are not positioned for AI-mediated discovery, so benefits accrue to the few that are. This signals shallow, concentrated adoption, and the gap would likely be wider in less-resourced regions.",
-      "fetched": "2026-12-12"
+      "signal_reading": "Only 22% of Richmond small businesses show up in ChatGPT search results. Even in a growing metro, most small firms are not yet visible to or using AI, so adoption is shallow and uneven. Without intervention, AI-driven discovery will favor the few firms that are ready and widen the gap with everyone else.",
+      "fetched": "2026-12-13"
     }
   ]
 }
