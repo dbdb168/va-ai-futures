@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-14",
-  "next_check": "2026-12-14",
+  "last_updated": "2026-12-15",
+  "next_check": "2026-12-15",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
     "Virginia Business (virginiabusiness.com)",
@@ -11,24 +11,34 @@
   ],
   "signals": [
     {
-      "title": "‘Behind our backs’: Tensions boil over data center speculations about government-owned property in Smyth County",
-      "url": "https://cardinalnews.org/2026/12/11/behind-our-backs-tensions-boil-over-data-center-speculations-about-government-owned-property-in-smyth-county/",
-      "source": "Cardinal News",
-      "published": "2026-12-11",
-      "region": "Southwest",
-      "scenario": "The Widening Gap",
-      "signal_reading": "Smyth County's fight over a possible data center on publicly owned land shows that AI infrastructure is arriving in rural Southwest Virginia without local buy-in or transparency. The region hosts the physical footprint of AI but not the capability, so extraction runs one way and the concentration of skills and benefits stays elsewhere.",
-      "fetched": "2026-12-14"
-    },
-    {
       "title": "AI Ready Roanoke evaluates use for new technology in Roanoke Valley - Roanoke Times",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakdfc016Q28xNUdVNkxYOG9rNF9WMlpLZktmRFNKTGZQTzdQOWcweWxUMkRSRHBxbkNzTVZocUFab053d0lTek0zUmY5TmF5Um1uY2NEdjFOdE4wenVvTlgxMXctRjlOa3dGTHV6NUUzU3g3cDA2czZ5ZzEtWkZ0aWRvU1BhRmVPU05uek91U3hrNTRuX3FzdDJTcWlXc0lfWVlr?oc=5",
       "source": "Roanoke Times",
       "published": "2026-10-04",
       "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "AI Ready Roanoke is a locally organized effort to evaluate and apply AI across the Roanoke Valley, outside the NoVA/Richmond core. It is an early sign of community-driven, peer-network fluency. Whether it reaches real depth or stays at the evaluation stage will determine if it moves toward Build It Yourself or stalls.",
-      "fetched": "2026-12-14"
+      "signal_reading": "A locally convened 'AI Ready Roanoke' effort to evaluate AI use suggests a regional ecosystem building its own fluency through community networks rather than waiting for metro spillover. Whether it produces hands-on depth or stays at the evaluation stage will determine if it is a distributed-and-deep signal.",
+      "fetched": "2026-12-15"
+    },
+    {
+      "title": "Roanoke College launches WorkAI Lab to prepare leaders for new era of technology - Roanoke College",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fY1NPdEVaSnNtaWRSMWk0Q3hEamFyelRSZnR5NmEtYnc0THhfVDRabi0tSDFEaXpjTG5yNUZCaEtGaEttSzNwQ3p6TThJLXlzLTVHSE5tNGxEcWREMm5wZVR3?oc=5",
+      "source": "Roanoke College",
+      "published": "2026-06-17",
+      "region": "Roanoke / New River Valley",
+      "scenario": "Build It Yourself",
+      "signal_reading": "Roanoke College's WorkAI Lab places applied AI leadership training outside the NoVA/Richmond corridor, creating a local node for deep skill-building that can spread through regional employer and peer networks. It is a small institutional anchor, so the depth is promising but the reach is still unproven.",
+      "fetched": "2026-12-15"
+    },
+    {
+      "title": "More data center developers are looking toward Southwest and Southside for their next projects",
+      "url": "https://cardinalnews.org/2026/12/14/more-data-center-developers-are-looking-toward-southwest-and-southside-for-their-next-projects/",
+      "source": "Cardinal News",
+      "published": "2026-12-14",
+      "region": "Southside",
+      "scenario": "The Widening Gap",
+      "signal_reading": "Data center developers are targeting Southwest and Southside for their land and power, but local residents vehemently oppose the projects. The region hosts AI infrastructure without gaining AI capability, so the physical footprint is distributed while skills, jobs and decision power stay concentrated elsewhere.",
+      "fetched": "2026-12-15"
     },
     {
       "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
@@ -37,28 +47,18 @@
       "published": "2026-10-05",
       "region": "Hampton Roads",
       "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk's E911 division is using an AI system on non-emergency lines, a platform-delivered tool that reaches residents without requiring them or most staff to build AI skills. It spreads adoption widely but shallowly, a typical Software Does It For You pattern in which government gains efficiency while local capability stays thin.",
-      "fetched": "2026-12-14"
+      "signal_reading": "Norfolk's E911 non-emergency lines now use a vendor-delivered AI system, a typical case of platform-delivered AI reaching a mid-sized city's public services. It widens adoption but adds little local AI skill, because staff become users of a packaged tool rather than builders.",
+      "fetched": "2026-12-15"
     },
     {
-      "title": "Virginia governor proposes sweeping AI regulations, including limits on computing power - StateScoop",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbDloT2RPMTFJUXFrT1U4OG1Wdlktb0JYOTltS29BSUl0UTUzZlRhaE5ka3Zob3Fkc1JQNWs2UUZMZjZQZUV4Slo5NmE4OFJoLTZ6cy1xN2RNU0xoLS1vTENBd2lGTmhQZ1V2ZkVuX1ZFYnA2Y1N0cm1JaEtjUFI3ZmFHbjdpWHNfbnQ4bmNQMnlTTkg1Z3hVN3JKX3RxOTV3b2xqY1kxalJQYm5KOUhF?oc=5",
-      "source": "StateScoop",
+      "title": "Virginia Gov. Abigail Spanberger announces plan to regulate artificial intelligence - WUSA9",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbFd1TGlEeGRNRHhhZ1VJN0hSMjlfUDl4emZzWm5qM2liZnh2TFdTM3k0ZS0yd1I5c0F6aTJBMk1YS1FOUjVFRUN2SUppb1Z3SlBSYm5nTDFhVVdjbmd3aEJWSXNQUU1hUEJ2STliYWFvaGJDdHZTUEdST2tydThCTHUzRlFfa0hnTndZNC0zTm11NHZGVzVBdWRZZHdXRE04ZXZpWDZiOUZ5eGtDNmRSa1NSNHVoU0xVUmd5UEFHQTBJZHN6akd5eEItdzkxTzBvZWg5SzJVUDhzc2xYQjlnV3pweGJnM0RGUVZSdXFiQ29hU1NMWkRJ?oc=5",
+      "source": "WUSA9",
       "published": "2026-12-10",
       "region": "Northern Virginia",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "Spanberger's proposed AI rules, announced at Virginia Tech's Alexandria institute and including limits on computing power and emergency powers over dangerous models, are shaped by the NoVA frontier-AI and policy ecosystem. Strong governance and deep expertise in a metro hub support Pockets of Excellence, and they risk a compliance burden that rural and small-business adopters are poorly equipped to absorb.",
-      "fetched": "2026-12-14"
-    },
-    {
-      "title": "Only 22% of Richmond Small Businesses Appear in ChatGPT, AI Search Visibility Study Finds - The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSWtXN2ZRZndoamJFNTJ4MWNoY1hBRjNJUm1FWTFWSEs2M05sOC1QczFsMnljSy1mODhyaDExdF9JU0llSS1UYWM4WTN1UXh2RGpKWXZScU12WjlnaW94ZXljdnJNaG5DUjRYVk9EM3BxTGo1LWlmSG1ETVRPWjNONURPNkJNYkNTM0lFUXhGLTRaV2tkeEJLUTh2S2NXaldZMzNxTFBudXRlWVNLdVZMVG5nZWZ1QQ?oc=5",
-      "source": "The National Law Review",
-      "published": "2026-12-11",
-      "region": "Richmond Metro",
-      "scenario": "The Widening Gap",
-      "signal_reading": "Only 22% of Richmond small businesses appear in ChatGPT search results, so even in a metro with growing tech, most small firms are not yet visible to or fluent in AI-mediated discovery. This points to shallow adoption and a widening divide between AI-savvy firms and the rest, which is the Widening Gap dynamic.",
-      "fetched": "2026-12-14"
+      "signal_reading": "Governor Spanberger's AI regulation plan, which includes steep daily fines, creates compliance burdens that large, well-resourced NoVA firms and hubs can absorb more easily than small or rural adopters. Unless it comes with support for distributed capability-building, it could push deep AI capacity further into the metro pockets that already have legal and technical depth.",
+      "fetched": "2026-12-15"
     }
   ]
 }
