@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "next_check": "2026-12-17",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
@@ -11,14 +11,14 @@
   ],
   "signals": [
     {
-      "title": "AI Ready Roanoke evaluates use for new technology in Roanoke Valley - Roanoke Times",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakdfc016Q28xNUdVNkxYOG9rNF9WMlpLZktmRFNKTGZQTzdQOWcweWxUMkRSRHBxbkNzTVZocUFab053d0lTek0zUmY5TmF5Um1uY2NEdjFOdE4wenVvTlgxMXctRjlOa3dGTHV6NUUzU3g3cDA2czZ5ZzEtWkZ0aWRvU1BhRmVPU05uek91U3hrNTRuX3FzdDJTcWlXc0lfWVlr?oc=5",
-      "source": "Roanoke Times",
-      "published": "2026-10-04",
-      "region": "Roanoke / New River Valley",
-      "scenario": "Build It Yourself",
-      "signal_reading": "A local 'AI Ready Roanoke' effort to evaluate and adopt AI outside the NoVA/Richmond core suggests community-driven, peer-based capability building. It is an early distributed-and-deep signal, but its depth depends on whether evaluation turns into hands-on practice rather than awareness.",
-      "fetched": "2026-12-16"
+      "title": "AI Exposure Could Reshape 1.5 Million Virginia Jobs as Workforce Disruption Grows - The Legacy Newspaper",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNEk5alhURTQtS3dvb25FalVIeGszZFpPRVdYR0VxZ2Vyc2U2UjRqMF9iQmNvVi15VzkwcDBMOUd6VlAxN3VFX01CTUVyU0VOYW0wTmdBRXVleVB3QVJrN2pWaTd0R1ZMZVpzUHUwWGcyMmxPN0xCUWtRR0Jab2FFb211emd2UURsZURLcVAtdkt4ckdCMGU3T2Qzbmg0VHBmd2NsT2h2WUVnajhiYlV1eU11S3k?oc=5",
+      "source": "The Legacy Newspaper",
+      "published": "2026-12-16",
+      "region": "Northern Virginia",
+      "scenario": "The Widening Gap",
+      "signal_reading": "The 1.5 million jobs exposed to AI show the disruption is statewide, but the articles give no sign of matching statewide capacity to adapt. Exposure that is broad while training and fluency stay thin or metro-centered is the core Widening Gap risk, and rural and Southside workers are likely to have the least buffer.",
+      "fetched": "2026-12-17"
     },
     {
       "title": "$2 million ARC grant to expand workforce training across Southwest Virginia - Patriot Publishing LLC",
@@ -27,28 +27,28 @@
       "published": "2026-12-16",
       "region": "Southwest",
       "scenario": "Build It Yourself",
-      "signal_reading": "A $2M ARC grant for workforce training in Southwest Virginia puts capability-building resources into a region with broadband and coal-transition challenges, which counters metro concentration. Whether it yields deep AI fluency or generic credentialing depends on curriculum content, so it is a conditional distributed signal.",
-      "fetched": "2026-12-16"
+      "signal_reading": "A $2M ARC grant for workforce training in Southwest Virginia is a distributed investment in a region with broadband and economic-transition barriers. It points toward Build It Yourself only if the training teaches real AI fluency rather than generic job skills, and the grant's size suggests a modest, early-stage effort.",
+      "fetched": "2026-12-17"
     },
     {
-      "title": "Seven things to know about the nondisclosure agreements your local governments are signing for data centers and other projects",
-      "url": "https://cardinalnews.org/2026/12/16/seven-things-to-know-about-the-nondisclosure-agreements-your-local-governments-are-signing-for-data-center-and-other-projects/",
-      "source": "Cardinal News",
-      "published": "2026-12-16",
-      "region": "Southside",
-      "scenario": "The Widening Gap",
-      "signal_reading": "Local governments in Southwest and Southside are signing NDAs for data centers without knowing who the counterparty is. Rural communities are hosting AI infrastructure while holding little information, bargaining power, or capability, so they bear the costs and capture little of the AI skill. This is the concentrated-and-shallow pattern: physical footprint is distributed, but capability stays elsewhere.",
-      "fetched": "2026-12-16"
+      "title": "AI Ready Roanoke evaluates use for new technology in Roanoke Valley - Roanoke Times",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakdfc016Q28xNUdVNkxYOG9rNF9WMlpLZktmRFNKTGZQTzdQOWcweWxUMkRSRHBxbkNzTVZocUFab053d0lTek0zUmY5TmF5Um1uY2NEdjFOdE4wenVvTlgxMXctRjlOa3dGTHV6NUUzU3g3cDA2czZ5ZzEtWkZ0aWRvU1BhRmVPU05uek91U3hrNTRuX3FzdDJTcWlXc0lfWVlr?oc=5",
+      "source": "Roanoke Times",
+      "published": "2026-10-04",
+      "region": "Roanoke / New River Valley",
+      "scenario": "Build It Yourself",
+      "signal_reading": "AI Ready Roanoke is a local, community-led effort to evaluate AI use outside the NoVA/Richmond corridor. That kind of peer and civic experimentation is how deep, distributed fluency starts, but it is still at the evaluation stage and has not yet produced adoption.",
+      "fetched": "2026-12-17"
     },
     {
-      "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTThVY1JRdlZMQzQ1UWx1ZERBakpGQmhVazcwak1EOV91U01SaTVzZ25wX3hSOXRwQi1yaVRPa1JpVnBjZ2lyYmZkZlBKc25tNDVQOUNGNlluQmMwbmc?oc=5",
-      "source": "City of Norfolk (.gov)",
+      "title": "Norfolk Police Department E911 Division implements AI system for non-emergency calls - 13newsnow.com",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSUJpZC0tZ3dVMDhMRVJxZUtYaGpsVmlvVS0xLXl1NVNMeU5PWmVHSlhjNHNvTGNvMC16ckNVR01sOFBSSXc1X0lLWEh0dUtaa1IwbmRHa0NnZ0tmMFl5NVhSOUpJVnRPd0R5WWNSaTFGZ1lEVi03M2o5LVpoREZfUTBfRElwVzB0UmJoV05zczllVGpwS3V1ZGRFV3ZsdmZRSXFXLUFWQ3cxRHlkNjRNdU1YU3p2NGIzSHA3RThCc0FtSHNxdzhqSmJMODItMElrUzA0Rmx3MTFjenNYRjNjRFJYRWVyVUFhZkNFVEt2MW5MbVlvOF9WdUZhQS1tUWs?oc=5",
+      "source": "13newsnow.com",
       "published": "2026-10-05",
       "region": "Hampton Roads",
       "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk's E911 non-emergency lines now run on a packaged AI system, which is platform-delivered adoption by a public agency. It spreads AI use into everyday services but builds little in-house depth, since staff become operators of a vendor tool rather than builders.",
-      "fetched": "2026-12-16"
+      "signal_reading": "Norfolk's E911 non-emergency AI line is vendor-delivered AI that a city agency adopted without building internal AI capability. It shows AI spreading beyond metro tech hubs, but as shallow, platform-driven adoption typical of Software Does It For You.",
+      "fetched": "2026-12-17"
     },
     {
       "title": "Only 22% of Richmond Small Businesses Appear in ChatGPT, AI Search Visibility Study Finds - Ventura County Star",
@@ -57,8 +57,8 @@
       "published": "2026-12-11",
       "region": "Richmond Metro",
       "scenario": "The Widening Gap",
-      "signal_reading": "Only 22% of Richmond small businesses show up in ChatGPT results, so even in a metro with a growing tech sector most small firms are not AI-visible and have not adapted. Shallow adoption among small businesses, with AI benefits accruing to a few larger or savvier players, points toward a widening gap rather than broad fluency.",
-      "fetched": "2026-12-16"
+      "signal_reading": "Only 22% of Richmond small businesses appear in ChatGPT search results, so even in a metro with growing tech most small firms are not yet positioned for AI-mediated discovery. The visibility gap between AI-savvy and AI-absent businesses suggests shallow, uneven adoption that favors larger, better-resourced firms.",
+      "fetched": "2026-12-17"
     }
   ]
 }
