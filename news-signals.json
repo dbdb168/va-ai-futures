@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-17",
-  "next_check": "2026-12-17",
+  "next_check": "2026-12-18",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
     "Virginia Business (virginiabusiness.com)",
@@ -17,7 +17,7 @@
       "published": "2026-12-16",
       "region": "Northern Virginia",
       "scenario": "The Widening Gap",
-      "signal_reading": "The 1.5 million jobs exposed to AI show the disruption is statewide, but the articles give no sign of matching statewide capacity to adapt. Exposure that is broad while training and fluency stay thin or metro-centered is the core Widening Gap risk, and rural and Southside workers are likely to have the least buffer.",
+      "signal_reading": "Exposure of 1.5 million jobs is a statewide risk, but the capacity to respond (reskilling, AI-fluent employers, capital) clusters in metro areas. If workers in less-resourced regions face the disruption without matching depth-building, the result is shallow, concentrated capability, which is the Widening Gap dynamic.",
       "fetched": "2026-12-17"
     },
     {
@@ -27,7 +27,7 @@
       "published": "2026-12-16",
       "region": "Southwest",
       "scenario": "Build It Yourself",
-      "signal_reading": "A $2M ARC grant for workforce training in Southwest Virginia is a distributed investment in a region with broadband and economic-transition barriers. It points toward Build It Yourself only if the training teaches real AI fluency rather than generic job skills, and the grant's size suggests a modest, early-stage effort.",
+      "signal_reading": "A $2M ARC grant for workforce training in Southwest Virginia is a distributed investment in local skill-building outside the metro hubs. It supports Build It Yourself only if the curricula go beyond generic training to AI-relevant fluency. Otherwise it is a modest hedge against concentration.",
       "fetched": "2026-12-17"
     },
     {
@@ -37,27 +37,27 @@
       "published": "2026-10-04",
       "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "AI Ready Roanoke is a local, community-led effort to evaluate AI use outside the NoVA/Richmond corridor. That kind of peer and civic experimentation is how deep, distributed fluency starts, but it is still at the evaluation stage and has not yet produced adoption.",
+      "signal_reading": "A local 'AI Ready Roanoke' effort to evaluate AI use across the Roanoke Valley is the kind of community-level, peer-driven exploration that can spread AI fluency through regional networks. It is early-stage, so depth is unproven, but it is a real distributed-and-deep seed outside NoVA and Richmond.",
       "fetched": "2026-12-17"
     },
     {
-      "title": "Norfolk Police Department E911 Division implements AI system for non-emergency calls - 13newsnow.com",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSUJpZC0tZ3dVMDhMRVJxZUtYaGpsVmlvVS0xLXl1NVNMeU5PWmVHSlhjNHNvTGNvMC16ckNVR01sOFBSSXc1X0lLWEh0dUtaa1IwbmRHa0NnZ0tmMFl5NVhSOUpJVnRPd0R5WWNSaTFGZ1lEVi03M2o5LVpoREZfUTBfRElwVzB0UmJoV05zczllVGpwS3V1ZGRFV3ZsdmZRSXFXLUFWQ3cxRHlkNjRNdU1YU3p2NGIzSHA3RThCc0FtSHNxdzhqSmJMODItMElrUzA0Rmx3MTFjenNYRjNjRFJYRWVyVUFhZkNFVEt2MW5MbVlvOF9WdUZhQS1tUWs?oc=5",
-      "source": "13newsnow.com",
+      "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTThVY1JRdlZMQzQ1UWx1ZERBakpGQmhVazcwak1EOV91U01SaTVzZ25wX3hSOXRwQi1yaVRPa1JpVnBjZ2lyYmZkZlBKc25tNDVQOUNGNlluQmMwbmc?oc=5",
+      "source": "City of Norfolk (.gov)",
       "published": "2026-10-05",
       "region": "Hampton Roads",
       "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk's E911 non-emergency AI line is vendor-delivered AI that a city agency adopted without building internal AI capability. It shows AI spreading beyond metro tech hubs, but as shallow, platform-driven adoption typical of Software Does It For You.",
+      "signal_reading": "Norfolk's E911 non-emergency lines now use a vendor-delivered AI system. This is broad public-sector adoption through platform deployment, with no sign that local staff are building deeper AI capability. It fits the shallow-but-distributed pattern.",
       "fetched": "2026-12-17"
     },
     {
-      "title": "Only 22% of Richmond Small Businesses Appear in ChatGPT, AI Search Visibility Study Finds - Ventura County Star",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWWRJOFFhMVR5X2U4LXJSMHBldDJaMFdjUU1TbkdyVEVPdFViS1diX05YMGt5SUtDNGRvNEJrajNqREZleTE1cmNSa1hvdzhOVExpWDZWU3dWRjBGdDdWSHg4QnJ1Tkkxci0weXdBYlN4YXN3bGQ3T0J6OWNlX1ZldGwwWDVRWEtJNHdrYUlVQ2VoVmdhRW1PMjNwTG1UX3Y4QXZLVmZ3M0xDRnVUZmdRMzQ4ZzlJS2JzQWt5MEhic2FVdFJ3SUpJSU1IZkVheTBTQWJZQw?oc=5",
-      "source": "Ventura County Star",
-      "published": "2026-12-11",
-      "region": "Richmond Metro",
+      "title": "Wythe County supervisors nix zoning effort that some saw as a way to rein in data centers",
+      "url": "https://cardinalnews.org/2026/12/17/wythe-county-supervisors-nix-zoning-effort-after-some-residents-express-concerns-over-property-rights/",
+      "source": "Cardinal News",
+      "published": "2026-12-17",
+      "region": "Southwest",
       "scenario": "The Widening Gap",
-      "signal_reading": "Only 22% of Richmond small businesses appear in ChatGPT search results, so even in a metro with growing tech most small firms are not yet positioned for AI-mediated discovery. The visibility gap between AI-savvy and AI-absent businesses suggests shallow, uneven adoption that favors larger, better-resourced firms.",
+      "signal_reading": "Wythe County's rejection of zoning that could have constrained data centers shows rural communities absorbing AI infrastructure with limited local governance leverage. Physical AI buildout can arrive in Southwest and Southside Virginia without matching local skills or benefits, which points to concentrated capability and shallow local gains.",
       "fetched": "2026-12-17"
     }
   ]
