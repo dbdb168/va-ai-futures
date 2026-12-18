@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-18",
-  "next_check": "2026-12-18",
+  "next_check": "2026-12-19",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
     "Virginia Business (virginiabusiness.com)",
@@ -17,7 +17,7 @@
       "published": "2026-10-04",
       "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "A locally convened AI Ready Roanoke effort that evaluates real uses of AI in the Valley points to community-driven, peer-based capability building outside the NoVA/Richmond core. If it moves from evaluation to hands-on practice, it is an early marker of deep, distributed fluency. If it stays a study group, it risks drifting toward shallow adoption.",
+      "signal_reading": "A locally organized 'AI Ready Roanoke' effort to evaluate practical uses suggests regional peer-driven capacity building outside the NoVA/Richmond core. It points toward distributed, deep fluency only if it moves beyond evaluation into hands-on skill building across the valley's employers.",
       "fetched": "2026-12-18"
     },
     {
@@ -26,8 +26,18 @@
       "source": "Patriot Publishing LLC",
       "published": "2026-12-16",
       "region": "Southwest",
-      "scenario": "Build It Yourself",
-      "signal_reading": "A $2M ARC grant for workforce training in Southwest Virginia puts skill-building money into a region with broadband and coal-transition challenges, which is the distribution lever the framework needs. Whether it produces depth (applied AI fluency) or only generic credentials will decide whether it supports Build It Yourself or a shallow, platform-dependent outcome.",
+      "scenario": "The Widening Gap",
+      "signal_reading": "A $2M ARC grant for workforce training expands access in a broadband-challenged, coal-transition region, but it is general retraining rather than AI-specific depth. Without AI-specific curricula and connectivity, it risks leaving Southwest behind the metro hubs and reinforcing shallow, concentrated capability.",
+      "fetched": "2026-12-18"
+    },
+    {
+      "title": "Smyth County’s administrator was terminated on Thursday amid county financial woes and a project many believe is a data center",
+      "url": "https://cardinalnews.org/2026/12/17/smyth-countys-administrator-was-terminated-on-thursday-amid-county-financial-woes-and-a-project-many-believe-is-a-data-center/",
+      "source": "Cardinal News",
+      "published": "2026-12-18",
+      "region": "Southwest",
+      "scenario": "The Widening Gap",
+      "signal_reading": "Smyth County's financial turmoil and administrator firing over a suspected data center show rural localities hosting AI infrastructure without the governance capacity or transparency to benefit from it. Compute lands in rural places while the capability and returns stay elsewhere, which is concentration of value despite a distributed physical footprint.",
       "fetched": "2026-12-18"
     },
     {
@@ -37,27 +47,17 @@
       "published": "2026-10-05",
       "region": "Hampton Roads",
       "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk's E911 division deploying an AI system on non-emergency lines is platform-delivered AI that reaches a public service without staff building deep capability. It is distributed in reach but shallow in depth, the signature of Software Does It For You, and it shows adoption spreading beyond tech hubs through procured tools.",
+      "signal_reading": "Norfolk's E911 non-emergency lines now use a vendor-delivered AI system, a typical case of platform-delivered adoption in local government. It broadens AI exposure across public services, but staff are users of a black box rather than builders, which is shallow and distributed.",
       "fetched": "2026-12-18"
     },
     {
-      "title": "Wythe County supervisors nix zoning effort that some saw as a way to rein in data centers",
-      "url": "https://cardinalnews.org/2026/12/17/wythe-county-supervisors-nix-zoning-effort-after-some-residents-express-concerns-over-property-rights/",
-      "source": "Cardinal News",
-      "published": "2026-12-17",
-      "region": "Southwest",
-      "scenario": "The Widening Gap",
-      "signal_reading": "Wythe County supervisors rejecting a zoning effort tied to data centers shows rural localities are being offered AI infrastructure (land, power, siting fights) rather than AI capability. Value and skills accrue elsewhere while rural areas bear the footprint, which reinforces a concentrated, shallow pattern for these communities.",
-      "fetched": "2026-12-18"
-    },
-    {
-      "title": "Cutting power to data centers may be only way to prevent rolling outages in summer, grid agency says",
-      "url": "https://wtop.com/national/2026/12/cutting-power-to-data-centers-may-be-only-way-to-prevent-rolling-outages-in-summer-grid-agency-says/",
-      "source": "WTOP Virginia",
-      "published": "2026-12-17",
+      "title": "Virginia Gov. Abigail Spanberger announces plan to regulate artificial intelligence - WUSA9",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbFd1TGlEeGRNRHhhZ1VJN0hSMjlfUDl4emZzWm5qM2liZnh2TFdTM3k0ZS0yd1I5c0F6aTJBMk1YS1FOUjVFRUN2SUppb1Z3SlBSYm5nTDFhVVdjbmd3aEJWSXNQUU1hUEJ2STliYWFvaGJDdHZTUEdST2tydThCTHUzRlFfa0hnTndZNC0zTm11NHZGVzVBdWRZZHdXRE04ZXZpWDZiOUZ5eGtDNmRSa1NSNHVoU0xVUmd5UEFHQTBJZHN6akd5eEItdzkxTzBvZWg5SzJVUDhzc2xYQjlnV3pweGJnM0RGUVZSdXFiQ29hU1NMWkRJ?oc=5",
+      "source": "WUSA9",
+      "published": "2026-12-10",
       "region": "Northern Virginia",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "Grid agency warnings that data centers may need power cuts to prevent summer outages show how heavily compute capacity is concentrated in NoVA and how it strains shared infrastructure. Depth stays clustered in the metro hub, and energy constraints become the limiting factor on whether that concentration can keep growing or spill into other regions.",
+      "signal_reading": "Gov. Spanberger's AI regulation plan, including steep proposed fines, would set statewide rules, but compliance capacity sits mostly in NoVA's legal and tech ecosystem. Heavy rules could favor well-resourced metro firms and slow grassroots experimentation in smaller regions, tilting toward concentrated depth.",
       "fetched": "2026-12-18"
     }
   ]
