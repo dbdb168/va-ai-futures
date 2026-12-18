@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "next_check": "2026-12-18",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
@@ -11,14 +11,14 @@
   ],
   "signals": [
     {
-      "title": "AI Exposure Could Reshape 1.5 Million Virginia Jobs as Workforce Disruption Grows - The Legacy Newspaper",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNEk5alhURTQtS3dvb25FalVIeGszZFpPRVdYR0VxZ2Vyc2U2UjRqMF9iQmNvVi15VzkwcDBMOUd6VlAxN3VFX01CTUVyU0VOYW0wTmdBRXVleVB3QVJrN2pWaTd0R1ZMZVpzUHUwWGcyMmxPN0xCUWtRR0Jab2FFb211emd2UURsZURLcVAtdkt4ckdCMGU3T2Qzbmg0VHBmd2NsT2h2WUVnajhiYlV1eU11S3k?oc=5",
-      "source": "The Legacy Newspaper",
-      "published": "2026-12-16",
-      "region": "Northern Virginia",
-      "scenario": "The Widening Gap",
-      "signal_reading": "Exposure of 1.5 million jobs is a statewide risk, but the capacity to respond (reskilling, AI-fluent employers, capital) clusters in metro areas. If workers in less-resourced regions face the disruption without matching depth-building, the result is shallow, concentrated capability, which is the Widening Gap dynamic.",
-      "fetched": "2026-12-17"
+      "title": "AI Ready Roanoke evaluates use for new technology in Roanoke Valley - Roanoke Times",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakdfc016Q28xNUdVNkxYOG9rNF9WMlpLZktmRFNKTGZQTzdQOWcweWxUMkRSRHBxbkNzTVZocUFab053d0lTek0zUmY5TmF5Um1uY2NEdjFOdE4wenVvTlgxMXctRjlOa3dGTHV6NUUzU3g3cDA2czZ5ZzEtWkZ0aWRvU1BhRmVPU05uek91U3hrNTRuX3FzdDJTcWlXc0lfWVlr?oc=5",
+      "source": "Roanoke Times",
+      "published": "2026-10-04",
+      "region": "Roanoke / New River Valley",
+      "scenario": "Build It Yourself",
+      "signal_reading": "A locally convened AI Ready Roanoke effort that evaluates real uses of AI in the Valley points to community-driven, peer-based capability building outside the NoVA/Richmond core. If it moves from evaluation to hands-on practice, it is an early marker of deep, distributed fluency. If it stays a study group, it risks drifting toward shallow adoption.",
+      "fetched": "2026-12-18"
     },
     {
       "title": "$2 million ARC grant to expand workforce training across Southwest Virginia - Patriot Publishing LLC",
@@ -27,18 +27,8 @@
       "published": "2026-12-16",
       "region": "Southwest",
       "scenario": "Build It Yourself",
-      "signal_reading": "A $2M ARC grant for workforce training in Southwest Virginia is a distributed investment in local skill-building outside the metro hubs. It supports Build It Yourself only if the curricula go beyond generic training to AI-relevant fluency. Otherwise it is a modest hedge against concentration.",
-      "fetched": "2026-12-17"
-    },
-    {
-      "title": "AI Ready Roanoke evaluates use for new technology in Roanoke Valley - Roanoke Times",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakdfc016Q28xNUdVNkxYOG9rNF9WMlpLZktmRFNKTGZQTzdQOWcweWxUMkRSRHBxbkNzTVZocUFab053d0lTek0zUmY5TmF5Um1uY2NEdjFOdE4wenVvTlgxMXctRjlOa3dGTHV6NUUzU3g3cDA2czZ5ZzEtWkZ0aWRvU1BhRmVPU05uek91U3hrNTRuX3FzdDJTcWlXc0lfWVlr?oc=5",
-      "source": "Roanoke Times",
-      "published": "2026-10-04",
-      "region": "Roanoke / New River Valley",
-      "scenario": "Build It Yourself",
-      "signal_reading": "A local 'AI Ready Roanoke' effort to evaluate AI use across the Roanoke Valley is the kind of community-level, peer-driven exploration that can spread AI fluency through regional networks. It is early-stage, so depth is unproven, but it is a real distributed-and-deep seed outside NoVA and Richmond.",
-      "fetched": "2026-12-17"
+      "signal_reading": "A $2M ARC grant for workforce training in Southwest Virginia puts skill-building money into a region with broadband and coal-transition challenges, which is the distribution lever the framework needs. Whether it produces depth (applied AI fluency) or only generic credentials will decide whether it supports Build It Yourself or a shallow, platform-dependent outcome.",
+      "fetched": "2026-12-18"
     },
     {
       "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
@@ -47,8 +37,8 @@
       "published": "2026-10-05",
       "region": "Hampton Roads",
       "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk's E911 non-emergency lines now use a vendor-delivered AI system. This is broad public-sector adoption through platform deployment, with no sign that local staff are building deeper AI capability. It fits the shallow-but-distributed pattern.",
-      "fetched": "2026-12-17"
+      "signal_reading": "Norfolk's E911 division deploying an AI system on non-emergency lines is platform-delivered AI that reaches a public service without staff building deep capability. It is distributed in reach but shallow in depth, the signature of Software Does It For You, and it shows adoption spreading beyond tech hubs through procured tools.",
+      "fetched": "2026-12-18"
     },
     {
       "title": "Wythe County supervisors nix zoning effort that some saw as a way to rein in data centers",
@@ -57,8 +47,18 @@
       "published": "2026-12-17",
       "region": "Southwest",
       "scenario": "The Widening Gap",
-      "signal_reading": "Wythe County's rejection of zoning that could have constrained data centers shows rural communities absorbing AI infrastructure with limited local governance leverage. Physical AI buildout can arrive in Southwest and Southside Virginia without matching local skills or benefits, which points to concentrated capability and shallow local gains.",
-      "fetched": "2026-12-17"
+      "signal_reading": "Wythe County supervisors rejecting a zoning effort tied to data centers shows rural localities are being offered AI infrastructure (land, power, siting fights) rather than AI capability. Value and skills accrue elsewhere while rural areas bear the footprint, which reinforces a concentrated, shallow pattern for these communities.",
+      "fetched": "2026-12-18"
+    },
+    {
+      "title": "Cutting power to data centers may be only way to prevent rolling outages in summer, grid agency says",
+      "url": "https://wtop.com/national/2026/12/cutting-power-to-data-centers-may-be-only-way-to-prevent-rolling-outages-in-summer-grid-agency-says/",
+      "source": "WTOP Virginia",
+      "published": "2026-12-17",
+      "region": "Northern Virginia",
+      "scenario": "Pockets of Excellence",
+      "signal_reading": "Grid agency warnings that data centers may need power cuts to prevent summer outages show how heavily compute capacity is concentrated in NoVA and how it strains shared infrastructure. Depth stays clustered in the metro hub, and energy constraints become the limiting factor on whether that concentration can keep growing or spill into other regions.",
+      "fetched": "2026-12-18"
     }
   ]
 }
