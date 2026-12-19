@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-19",
-  "next_check": "2026-12-19",
+  "next_check": "2026-12-20",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
     "Virginia Business (virginiabusiness.com)",
@@ -17,7 +17,27 @@
       "published": "2026-10-04",
       "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "A local 'AI Ready Roanoke' effort to evaluate AI use across the Valley suggests community-driven capability building outside the NoVA/Richmond core. Whether it produces deep, peer-spread fluency or stays a one-off assessment will determine if it supports distributed, deep adoption.",
+      "signal_reading": "A local 'AI Ready Roanoke' effort to evaluate AI use across the Roanoke Valley is the kind of community-level, peer-driven capability building that could produce deep, distributed fluency outside the NoVA core. Whether it moves from evaluation to hands-on practice will determine if it leads to Build It Yourself or stalls at awareness.",
+      "fetched": "2026-12-19"
+    },
+    {
+      "title": "Google data center agreement in Roanoke County approved once again by authority, along with property value protection program",
+      "url": "https://cardinalnews.org/2026/12/18/google-data-center-agreement-in-roanoke-county-approved-once-again-by-authority-along-with-property-value-protection-program/",
+      "source": "Cardinal News",
+      "published": "2026-12-18",
+      "region": "Southwest",
+      "scenario": "The Widening Gap",
+      "signal_reading": "Google's Roanoke County data center is approved alongside a property value protection program, while Botetourt County faces a court ruling on open-records violations. Rural Virginia is hosting AI infrastructure and absorbing its costs, but the deals say nothing about local skills or capability, so the region supplies land and power while the benefits concentrate elsewhere.",
+      "fetched": "2026-12-19"
+    },
+    {
+      "title": "Virginia lawmakers aim to join a nationwide push to limit or ban NDAs for data centers",
+      "url": "https://cardinalnews.org/2026/12/18/virginia-lawmakers-aim-to-join-a-nationwide-push-to-limit-or-ban-ndas-for-data-centers/",
+      "source": "Cardinal News",
+      "published": "2026-12-18",
+      "region": "Southside",
+      "scenario": "The Widening Gap",
+      "signal_reading": "Data center NDAs let rural localities court AI infrastructure without public scrutiny, and the push to limit them shows how little bargaining power Southside and Southwest communities have. Without transparency, communities cannot negotiate for workforce training or technology transfer, which entrenches shallow, concentrated gains.",
       "fetched": "2026-12-19"
     },
     {
@@ -27,37 +47,17 @@
       "published": "2026-10-05",
       "region": "Hampton Roads",
       "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk's E911 non-emergency lines now run on an AI system, which looks like vendor-delivered, platform-style adoption. It spreads AI into public services in a mid-sized metro, but staff gain little transferable AI skill, so adoption is broad and shallow.",
+      "signal_reading": "Norfolk's E911 division deploying an AI system on non-emergency lines is platform-delivered AI adopted by a municipal service. It widens adoption in Hampton Roads, but the capability sits in the vendor's product rather than in local staff skills, which is broad but shallow.",
       "fetched": "2026-12-19"
     },
     {
-      "title": "Regional authority reaffirms Roanoke County site sale deal with Google",
-      "url": "https://virginiabusiness.com/authority-reaffirms-google-agreement-roanoke-county/",
-      "source": "Virginia Business",
-      "published": "2026-12-18",
-      "region": "Roanoke / New River Valley",
-      "scenario": "The Widening Gap",
-      "signal_reading": "Google's $1B data center on a $10.34M Wood Haven land deal brings AI infrastructure to the region, but the capital and compute are controlled by an outside firm. Rural and regional Virginia hosts the physical footprint while the skills, high-value jobs and decision-making stay elsewhere, which is a concentration pattern. Local benefit depends on whether workforce and knowledge-transfer commitments follow.",
-      "fetched": "2026-12-19"
-    },
-    {
-      "title": "Smyth County’s administrator was terminated on Thursday amid county financial woes and a project many believe is a data center",
-      "url": "https://cardinalnews.org/2026/12/17/smyth-countys-administrator-was-terminated-on-thursday-amid-county-financial-woes-and-a-project-many-believe-is-a-data-center/",
-      "source": "Cardinal News",
-      "published": "2026-12-18",
-      "region": "Southwest",
-      "scenario": "The Widening Gap",
-      "signal_reading": "Smyth County fired its administrator amid financial strain and an apparent data center project that is not fully public. Rural localities are absorbing the risks of AI infrastructure without transparency or capacity to negotiate, so they gain little capability, which matches The Widening Gap.",
-      "fetched": "2026-12-19"
-    },
-    {
-      "title": "Only 22% of Richmond Small Businesses Appear in ChatGPT, AI Search Visibility Study Finds - Ventura County Star",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWWRJOFFhMVR5X2U4LXJSMHBldDJaMFdjUU1TbkdyVEVPdFViS1diX05YMGt5SUtDNGRvNEJrajNqREZleTE1cmNSa1hvdzhOVExpWDZWU3dWRjBGdDdWSHg4QnJ1Tkkxci0weXdBYlN4YXN3bGQ3T0J6OWNlX1ZldGwwWDVRWEtJNHdrYUlVQ2VoVmdhRW1PMjNwTG1UX3Y4QXZLVmZ3M0xDRnVUZmdRMzQ4ZzlJS2JzQWt5MEhic2FVdFJ3SUpJSU1IZkVheTBTQWJZQw?oc=5",
-      "source": "Ventura County Star",
+      "title": "Only 22% of Richmond Small Businesses Appear in ChatGPT, AI Search Visibility Study Finds - Kitsap Sun",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcFRfZkF4LWk2NU1qX0hKSThrWkZOU20xcVhNZi1pMlk1Qkpjd0lva0ozUldDMG9JVTRjOEVNMkZsLWVCS3lkZEw3TFd0UlBCQ3JMLUExWEFTR2FCR3RnVjYwU3NjajMydVpSZE8yVTVFWmJrZ1JlNzV5VjREcExHU0IxX2Z1RHJveUZkRHdySkotVnY2MUlDdkNxYWlIMkdTaDFDUmJoM2Joel9CSV90b3MxQ1lNV2xGdGh5RDZTQ2tQdFQ4SVkwT0V5d0o1SEZnYTRZN1h3eUo?oc=5",
+      "source": "Kitsap Sun",
       "published": "2026-12-11",
       "region": "Richmond Metro",
-      "scenario": "Pockets of Excellence",
-      "signal_reading": "Only 22% of Richmond small businesses appear in ChatGPT search results, so even in a growing metro most small firms lack AI-era visibility and fluency. Capability is concentrating in a few digitally savvy firms rather than spreading, which points to pockets of excellence with a long tail of lagging businesses.",
+      "scenario": "Software Does It For You",
+      "signal_reading": "Only 22% of Richmond small businesses appear in ChatGPT search results, so most local firms are not yet engaging with AI-mediated discovery. Where small businesses do participate, they will likely rely on platform defaults rather than build deep expertise, which points toward shallow adoption even in a metro area.",
       "fetched": "2026-12-19"
     }
   ]
