@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "next_check": "2026-12-19",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
@@ -17,28 +17,8 @@
       "published": "2026-10-04",
       "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "A locally organized 'AI Ready Roanoke' effort to evaluate practical uses suggests regional peer-driven capacity building outside the NoVA/Richmond core. It points toward distributed, deep fluency only if it moves beyond evaluation into hands-on skill building across the valley's employers.",
-      "fetched": "2026-12-18"
-    },
-    {
-      "title": "$2 million ARC grant to expand workforce training across Southwest Virginia - Patriot Publishing LLC",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeGxSNVE5ZXRmcVdkdWpxemNESm53ZFRvVDJaQjFqMDZSa1J2ZTdEWFF6NXJJOS13MXZTenoxZm1ESlZsbHNJRWZjb3ZvVUluUzJyc2RLLVp4V05sdHVHODFxUVlHMXJVRkkwRkkySmNtRXdwX0xBRmxULVNSaHBPZXdQdmxubmZXS1lyazgtekxTZTRveU90ZHJOOXk2UQ?oc=5",
-      "source": "Patriot Publishing LLC",
-      "published": "2026-12-16",
-      "region": "Southwest",
-      "scenario": "The Widening Gap",
-      "signal_reading": "A $2M ARC grant for workforce training expands access in a broadband-challenged, coal-transition region, but it is general retraining rather than AI-specific depth. Without AI-specific curricula and connectivity, it risks leaving Southwest behind the metro hubs and reinforcing shallow, concentrated capability.",
-      "fetched": "2026-12-18"
-    },
-    {
-      "title": "Smyth County’s administrator was terminated on Thursday amid county financial woes and a project many believe is a data center",
-      "url": "https://cardinalnews.org/2026/12/17/smyth-countys-administrator-was-terminated-on-thursday-amid-county-financial-woes-and-a-project-many-believe-is-a-data-center/",
-      "source": "Cardinal News",
-      "published": "2026-12-18",
-      "region": "Southwest",
-      "scenario": "The Widening Gap",
-      "signal_reading": "Smyth County's financial turmoil and administrator firing over a suspected data center show rural localities hosting AI infrastructure without the governance capacity or transparency to benefit from it. Compute lands in rural places while the capability and returns stay elsewhere, which is concentration of value despite a distributed physical footprint.",
-      "fetched": "2026-12-18"
+      "signal_reading": "A local 'AI Ready Roanoke' effort to evaluate AI use across the Valley suggests community-driven capability building outside the NoVA/Richmond core. Whether it produces deep, peer-spread fluency or stays a one-off assessment will determine if it supports distributed, deep adoption.",
+      "fetched": "2026-12-19"
     },
     {
       "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
@@ -47,18 +27,38 @@
       "published": "2026-10-05",
       "region": "Hampton Roads",
       "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk's E911 non-emergency lines now use a vendor-delivered AI system, a typical case of platform-delivered adoption in local government. It broadens AI exposure across public services, but staff are users of a black box rather than builders, which is shallow and distributed.",
-      "fetched": "2026-12-18"
+      "signal_reading": "Norfolk's E911 non-emergency lines now run on an AI system, which looks like vendor-delivered, platform-style adoption. It spreads AI into public services in a mid-sized metro, but staff gain little transferable AI skill, so adoption is broad and shallow.",
+      "fetched": "2026-12-19"
     },
     {
-      "title": "Virginia Gov. Abigail Spanberger announces plan to regulate artificial intelligence - WUSA9",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbFd1TGlEeGRNRHhhZ1VJN0hSMjlfUDl4emZzWm5qM2liZnh2TFdTM3k0ZS0yd1I5c0F6aTJBMk1YS1FOUjVFRUN2SUppb1Z3SlBSYm5nTDFhVVdjbmd3aEJWSXNQUU1hUEJ2STliYWFvaGJDdHZTUEdST2tydThCTHUzRlFfa0hnTndZNC0zTm11NHZGVzVBdWRZZHdXRE04ZXZpWDZiOUZ5eGtDNmRSa1NSNHVoU0xVUmd5UEFHQTBJZHN6akd5eEItdzkxTzBvZWg5SzJVUDhzc2xYQjlnV3pweGJnM0RGUVZSdXFiQ29hU1NMWkRJ?oc=5",
-      "source": "WUSA9",
-      "published": "2026-12-10",
-      "region": "Northern Virginia",
+      "title": "Regional authority reaffirms Roanoke County site sale deal with Google",
+      "url": "https://virginiabusiness.com/authority-reaffirms-google-agreement-roanoke-county/",
+      "source": "Virginia Business",
+      "published": "2026-12-18",
+      "region": "Roanoke / New River Valley",
+      "scenario": "The Widening Gap",
+      "signal_reading": "Google's $1B data center on a $10.34M Wood Haven land deal brings AI infrastructure to the region, but the capital and compute are controlled by an outside firm. Rural and regional Virginia hosts the physical footprint while the skills, high-value jobs and decision-making stay elsewhere, which is a concentration pattern. Local benefit depends on whether workforce and knowledge-transfer commitments follow.",
+      "fetched": "2026-12-19"
+    },
+    {
+      "title": "Smyth County’s administrator was terminated on Thursday amid county financial woes and a project many believe is a data center",
+      "url": "https://cardinalnews.org/2026/12/17/smyth-countys-administrator-was-terminated-on-thursday-amid-county-financial-woes-and-a-project-many-believe-is-a-data-center/",
+      "source": "Cardinal News",
+      "published": "2026-12-18",
+      "region": "Southwest",
+      "scenario": "The Widening Gap",
+      "signal_reading": "Smyth County fired its administrator amid financial strain and an apparent data center project that is not fully public. Rural localities are absorbing the risks of AI infrastructure without transparency or capacity to negotiate, so they gain little capability, which matches The Widening Gap.",
+      "fetched": "2026-12-19"
+    },
+    {
+      "title": "Only 22% of Richmond Small Businesses Appear in ChatGPT, AI Search Visibility Study Finds - Ventura County Star",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWWRJOFFhMVR5X2U4LXJSMHBldDJaMFdjUU1TbkdyVEVPdFViS1diX05YMGt5SUtDNGRvNEJrajNqREZleTE1cmNSa1hvdzhOVExpWDZWU3dWRjBGdDdWSHg4QnJ1Tkkxci0weXdBYlN4YXN3bGQ3T0J6OWNlX1ZldGwwWDVRWEtJNHdrYUlVQ2VoVmdhRW1PMjNwTG1UX3Y4QXZLVmZ3M0xDRnVUZmdRMzQ4ZzlJS2JzQWt5MEhic2FVdFJ3SUpJSU1IZkVheTBTQWJZQw?oc=5",
+      "source": "Ventura County Star",
+      "published": "2026-12-11",
+      "region": "Richmond Metro",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "Gov. Spanberger's AI regulation plan, including steep proposed fines, would set statewide rules, but compliance capacity sits mostly in NoVA's legal and tech ecosystem. Heavy rules could favor well-resourced metro firms and slow grassroots experimentation in smaller regions, tilting toward concentrated depth.",
-      "fetched": "2026-12-18"
+      "signal_reading": "Only 22% of Richmond small businesses appear in ChatGPT search results, so even in a growing metro most small firms lack AI-era visibility and fluency. Capability is concentrating in a few digitally savvy firms rather than spreading, which points to pockets of excellence with a long tail of lagging businesses.",
+      "fetched": "2026-12-19"
     }
   ]
 }
