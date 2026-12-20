@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-20",
-  "next_check": "2026-12-20",
+  "next_check": "2026-12-21",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
     "Virginia Business (virginiabusiness.com)",
@@ -17,7 +17,7 @@
       "published": "2026-12-18",
       "region": "Roanoke / New River Valley",
       "scenario": "The Widening Gap",
-      "signal_reading": "A $1B Google data center in Roanoke County, paired with a property value protection program and an open-records dispute in neighboring Botetourt, shows that AI infrastructure is reaching western Virginia. But the region hosts the hardware while the capability and value stay with the owner, and the transparency fights suggest the community has little say. That is physical distribution without depth, the Widening Gap pattern.",
+      "signal_reading": "A $1B Google data center in Roanoke County, paired with a property value protection program and a court finding that neighboring Botetourt violated open-records law, shows AI infrastructure arriving in the region without local capability or trust. Compute is being sited in the region, but ownership, skills, and benefits stay with the hyperscaler, which is the shallow and concentrated pattern.",
       "fetched": "2026-12-20"
     },
     {
@@ -27,17 +27,17 @@
       "published": "2026-12-18",
       "region": "Southwest",
       "scenario": "The Widening Gap",
-      "signal_reading": "Lawmakers moving to limit data center NDAs shows that rural Southwest and Southside localities negotiate AI infrastructure deals with little information. Local officials fear that more transparency will cost them competitiveness, which points to a power imbalance in which rural places compete for facilities rather than build their own AI capacity.",
+      "signal_reading": "Lawmakers are moving to limit NDAs on data centers, while local officials warn that losing secrecy tools could hurt their ability to compete for projects. This shows how little leverage rural Southwest and Southside localities have: they bargain from weakness for infrastructure and may not get deep AI capability in return.",
       "fetched": "2026-12-20"
     },
     {
-      "title": "Smyth County’s administrator was terminated on Thursday amid county financial woes and a project many believe is a data center",
-      "url": "https://cardinalnews.org/2026/12/17/smyth-countys-administrator-was-terminated-on-thursday-amid-county-financial-woes-and-a-project-many-believe-is-a-data-center/",
+      "title": "Headlines from across Virginia: Brightspeed files for bankruptcy amid Virginia’s rural broadband buildout; more &#8230;",
+      "url": "https://cardinalnews.org/2026/12/18/headlines-from-across-virginia-brightspeed-files-for-bankruptcy-amid-virginas-rural-broadband-buildout-more/",
       "source": "Cardinal News",
       "published": "2026-12-18",
-      "region": "Southwest",
+      "region": "Southside",
       "scenario": "The Widening Gap",
-      "signal_reading": "Smyth County fired its administrator amid financial strain and a suspected, undisclosed data center project. This shows how thinly resourced rural governments are exposed to opaque AI-infrastructure deals, and how little local AI literacy or institutional capacity they have to evaluate them. That favors shallow, concentrated outcomes.",
+      "signal_reading": "Brightspeed's bankruptcy during Virginia's rural broadband buildout threatens the connectivity floor that any distributed AI adoption depends on. If rural last-mile access stalls, peer-network fluency (Build It Yourself) and even platform-delivered AI (Software Does It For You) cannot reach Southside and Southwest, which pushes the state toward concentration.",
       "fetched": "2026-12-20"
     },
     {
@@ -47,17 +47,17 @@
       "published": "2026-12-10",
       "region": "Northern Virginia",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "Governor Spanberger's proposal to regulate AI, including limits on computing power, is aimed at frontier-scale capability, which sits mostly in NoVA's data center and tech cluster. Compute thresholds could shape where deep capability may concentrate, and compliance burdens could favor well-resourced metro players over smaller regional adopters.",
+      "signal_reading": "Proposed rules including limits on computing power and large daily fines would apply mainly to frontier developers and infrastructure clustered in NoVA. They could shape whether deep capability keeps concentrating in metro hubs or spreads under guardrails, and heavy compliance burdens may favor large incumbents over distributed small builders.",
       "fetched": "2026-12-20"
     },
     {
-      "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTThVY1JRdlZMQzQ1UWx1ZERBakpGQmhVazcwak1EOV91U01SaTVzZ25wX3hSOXRwQi1yaVRPa1JpVnBjZ2lyYmZkZlBKc25tNDVQOUNGNlluQmMwbmc?oc=5",
-      "source": "City of Norfolk (.gov)",
-      "published": "2026-10-05",
-      "region": "Hampton Roads",
-      "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk police deployed an AI system on non-emergency lines, a vendor-delivered tool in a mid-sized city outside NoVA. It shows broad, practical government adoption, but the staff are users of a packaged platform rather than builders, so the adoption is shallow.",
+      "title": "As driverless car technology hits roadblocks in DC, industry leaders turn focus to Northern Virginia - WUSA9",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVWw3SXZKRzc1SGNoUFM1S2FRSUE2VnpteHdmcUhyVkxhOUp0Y2s0b0tJOUg5cWY1RTdvYk5YMUczY0NmSVJOLW5TTVRHcGZJVk1vRTBtSXg2WDdKUndfRmUwc0RpbGtta2pLWTBuaThyWmJONWVPSDJtdjlzVkVCRXE3QjZDYjlyY0hESU4wUkhMNGRIaUw0R3hxLUFfdGlvQkpxQUlMbkdzdFVtY2xIOHhJOENydEdQcE9XMVdQM3B2eWp1VjdBYWNmMmt3QmR4ZmZuUXgtQ3JXZVpYLVVzalVFb1laY2RtRWpCS3FvdXFWS2x1ZXZXVDZTWGg2al9EaHc?oc=5",
+      "source": "WUSA9",
+      "published": "2026-12-18",
+      "region": "Northern Virginia",
+      "scenario": "Pockets of Excellence",
+      "signal_reading": "Autonomous vehicle companies are shifting from DC to Northern Virginia, which reinforces NoVA as the place where deployed, deep AI capability is tested and scaled. Without mechanisms to transfer this expertise, the metro-versus-rural divide widens, since the learning and talent stay in the hub.",
       "fetched": "2026-12-20"
     }
   ]
