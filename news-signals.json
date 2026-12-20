@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "next_check": "2026-12-20",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
@@ -11,34 +11,44 @@
   ],
   "signals": [
     {
-      "title": "AI Ready Roanoke evaluates use for new technology in Roanoke Valley - Roanoke Times",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakdfc016Q28xNUdVNkxYOG9rNF9WMlpLZktmRFNKTGZQTzdQOWcweWxUMkRSRHBxbkNzTVZocUFab053d0lTek0zUmY5TmF5Um1uY2NEdjFOdE4wenVvTlgxMXctRjlOa3dGTHV6NUUzU3g3cDA2czZ5ZzEtWkZ0aWRvU1BhRmVPU05uek91U3hrNTRuX3FzdDJTcWlXc0lfWVlr?oc=5",
-      "source": "Roanoke Times",
-      "published": "2026-10-04",
-      "region": "Roanoke / New River Valley",
-      "scenario": "Build It Yourself",
-      "signal_reading": "A local 'AI Ready Roanoke' effort to evaluate AI use across the Roanoke Valley is the kind of community-level, peer-driven capability building that could produce deep, distributed fluency outside the NoVA core. Whether it moves from evaluation to hands-on practice will determine if it leads to Build It Yourself or stalls at awareness.",
-      "fetched": "2026-12-19"
-    },
-    {
       "title": "Google data center agreement in Roanoke County approved once again by authority, along with property value protection program",
       "url": "https://cardinalnews.org/2026/12/18/google-data-center-agreement-in-roanoke-county-approved-once-again-by-authority-along-with-property-value-protection-program/",
       "source": "Cardinal News",
       "published": "2026-12-18",
-      "region": "Southwest",
+      "region": "Roanoke / New River Valley",
       "scenario": "The Widening Gap",
-      "signal_reading": "Google's Roanoke County data center is approved alongside a property value protection program, while Botetourt County faces a court ruling on open-records violations. Rural Virginia is hosting AI infrastructure and absorbing its costs, but the deals say nothing about local skills or capability, so the region supplies land and power while the benefits concentrate elsewhere.",
-      "fetched": "2026-12-19"
+      "signal_reading": "A $1B Google data center in Roanoke County, paired with a property value protection program and an open-records dispute in neighboring Botetourt, shows that AI infrastructure is reaching western Virginia. But the region hosts the hardware while the capability and value stay with the owner, and the transparency fights suggest the community has little say. That is physical distribution without depth, the Widening Gap pattern.",
+      "fetched": "2026-12-20"
     },
     {
       "title": "Virginia lawmakers aim to join a nationwide push to limit or ban NDAs for data centers",
       "url": "https://cardinalnews.org/2026/12/18/virginia-lawmakers-aim-to-join-a-nationwide-push-to-limit-or-ban-ndas-for-data-centers/",
       "source": "Cardinal News",
       "published": "2026-12-18",
-      "region": "Southside",
+      "region": "Southwest",
       "scenario": "The Widening Gap",
-      "signal_reading": "Data center NDAs let rural localities court AI infrastructure without public scrutiny, and the push to limit them shows how little bargaining power Southside and Southwest communities have. Without transparency, communities cannot negotiate for workforce training or technology transfer, which entrenches shallow, concentrated gains.",
-      "fetched": "2026-12-19"
+      "signal_reading": "Lawmakers moving to limit data center NDAs shows that rural Southwest and Southside localities negotiate AI infrastructure deals with little information. Local officials fear that more transparency will cost them competitiveness, which points to a power imbalance in which rural places compete for facilities rather than build their own AI capacity.",
+      "fetched": "2026-12-20"
+    },
+    {
+      "title": "Smyth County’s administrator was terminated on Thursday amid county financial woes and a project many believe is a data center",
+      "url": "https://cardinalnews.org/2026/12/17/smyth-countys-administrator-was-terminated-on-thursday-amid-county-financial-woes-and-a-project-many-believe-is-a-data-center/",
+      "source": "Cardinal News",
+      "published": "2026-12-18",
+      "region": "Southwest",
+      "scenario": "The Widening Gap",
+      "signal_reading": "Smyth County fired its administrator amid financial strain and a suspected, undisclosed data center project. This shows how thinly resourced rural governments are exposed to opaque AI-infrastructure deals, and how little local AI literacy or institutional capacity they have to evaluate them. That favors shallow, concentrated outcomes.",
+      "fetched": "2026-12-20"
+    },
+    {
+      "title": "Virginia governor proposes sweeping AI regulations, including limits on computing power - StateScoop",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbDloT2RPMTFJUXFrT1U4OG1Wdlktb0JYOTltS29BSUl0UTUzZlRhaE5ka3Zob3Fkc1JQNWs2UUZMZjZQZUV4Slo5NmE4OFJoLTZ6cy1xN2RNU0xoLS1vTENBd2lGTmhQZ1V2ZkVuX1ZFYnA2Y1N0cm1JaEtjUFI3ZmFHbjdpWHNfbnQ4bmNQMnlTTkg1Z3hVN3JKX3RxOTV3b2xqY1kxalJQYm5KOUhF?oc=5",
+      "source": "StateScoop",
+      "published": "2026-12-10",
+      "region": "Northern Virginia",
+      "scenario": "Pockets of Excellence",
+      "signal_reading": "Governor Spanberger's proposal to regulate AI, including limits on computing power, is aimed at frontier-scale capability, which sits mostly in NoVA's data center and tech cluster. Compute thresholds could shape where deep capability may concentrate, and compliance burdens could favor well-resourced metro players over smaller regional adopters.",
+      "fetched": "2026-12-20"
     },
     {
       "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
@@ -47,18 +57,8 @@
       "published": "2026-10-05",
       "region": "Hampton Roads",
       "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk's E911 division deploying an AI system on non-emergency lines is platform-delivered AI adopted by a municipal service. It widens adoption in Hampton Roads, but the capability sits in the vendor's product rather than in local staff skills, which is broad but shallow.",
-      "fetched": "2026-12-19"
-    },
-    {
-      "title": "Only 22% of Richmond Small Businesses Appear in ChatGPT, AI Search Visibility Study Finds - Kitsap Sun",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcFRfZkF4LWk2NU1qX0hKSThrWkZOU20xcVhNZi1pMlk1Qkpjd0lva0ozUldDMG9JVTRjOEVNMkZsLWVCS3lkZEw3TFd0UlBCQ3JMLUExWEFTR2FCR3RnVjYwU3NjajMydVpSZE8yVTVFWmJrZ1JlNzV5VjREcExHU0IxX2Z1RHJveUZkRHdySkotVnY2MUlDdkNxYWlIMkdTaDFDUmJoM2Joel9CSV90b3MxQ1lNV2xGdGh5RDZTQ2tQdFQ4SVkwT0V5d0o1SEZnYTRZN1h3eUo?oc=5",
-      "source": "Kitsap Sun",
-      "published": "2026-12-11",
-      "region": "Richmond Metro",
-      "scenario": "Software Does It For You",
-      "signal_reading": "Only 22% of Richmond small businesses appear in ChatGPT search results, so most local firms are not yet engaging with AI-mediated discovery. Where small businesses do participate, they will likely rely on platform defaults rather than build deep expertise, which points toward shallow adoption even in a metro area.",
-      "fetched": "2026-12-19"
+      "signal_reading": "Norfolk police deployed an AI system on non-emergency lines, a vendor-delivered tool in a mid-sized city outside NoVA. It shows broad, practical government adoption, but the staff are users of a packaged platform rather than builders, so the adoption is shallow.",
+      "fetched": "2026-12-20"
     }
   ]
 }
