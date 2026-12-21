@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-21",
-  "next_check": "2026-12-21",
+  "next_check": "2026-12-22",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
     "Virginia Business (virginiabusiness.com)",
@@ -11,53 +11,53 @@
   ],
   "signals": [
     {
-      "title": "Google data center agreement in Roanoke County approved once again by authority, along with property value protection program",
-      "url": "https://cardinalnews.org/2026/12/18/google-data-center-agreement-in-roanoke-county-approved-once-again-by-authority-along-with-property-value-protection-program/",
-      "source": "Cardinal News",
-      "published": "2026-12-18",
+      "title": "Roanoke coalition names Texas firm to study AI center plan - Virginia Business",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvYng4OWM4UWNBbzhmTWhzRXdTb2ExeXRUM0VrUTJINW9Pb3R6aTFTMVZHVGVkN2dZamFQMGhXVTVqcWtvUGxGMlJWYmF2ZGZOV2FjZU0ybjZmYjdia2lLM09ZdURwaGM3ZFBFMm9KcDA?oc=5",
+      "source": "Virginia Business",
+      "published": "2026-11-03",
       "region": "Roanoke / New River Valley",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "A $1B Google data center in Roanoke County, backed by a property value protection program, brings physical AI infrastructure to western Virginia. But data centers add capital and compute, not necessarily local AI skills, so this is infrastructure concentration unless training pipelines follow. The open-records dispute in neighboring Botetourt shows how thin community trust and transparency still are.",
+      "signal_reading": "A Roanoke coalition commissioning an out-of-state firm to study an AI center shows the region trying to build its own hub, but it is still at the feasibility stage and relies on outside expertise. Roanoke could become a second-tier pocket of depth, though the plan does not yet show that capability will spread beyond the metro.",
       "fetched": "2026-12-21"
     },
     {
-      "title": "Virginia lawmakers aim to join a nationwide push to limit or ban NDAs for data centers",
-      "url": "https://cardinalnews.org/2026/12/18/virginia-lawmakers-aim-to-join-a-nationwide-push-to-limit-or-ban-ndas-for-data-centers/",
-      "source": "Cardinal News",
+      "title": "Regional authority reaffirms Roanoke County site sale deal with Google",
+      "url": "https://virginiabusiness.com/authority-reaffirms-google-agreement-roanoke-county/",
+      "source": "Virginia Business",
       "published": "2026-12-18",
-      "region": "Southside",
+      "region": "Roanoke / New River Valley",
       "scenario": "The Widening Gap",
-      "signal_reading": "Limiting NDAs on data center deals targets the opacity that lets rural localities absorb the costs of AI infrastructure without bargaining power. Local officials' worry about competitiveness shows rural Virginia is competing for hosting roles rather than building AI capability, which pushes toward concentrated, shallow benefit.",
+      "signal_reading": "Google's $10.34M land deal for a $1B data center brings capital and infrastructure to western Virginia, yet data centers usually add few permanent jobs and little local AI skill. Unless training pipelines come with the facility, this is distributed hardware without distributed capability, which fits the shallow, concentrated pattern.",
       "fetched": "2026-12-21"
     },
     {
-      "title": "AI Exposure Could Reshape 1.5 Million Virginia Jobs as Workforce Disruption Grows - The Legacy Newspaper",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNEk5alhURTQtS3dvb25FalVIeGszZFpPRVdYR0VxZ2Vyc2U2UjRqMF9iQmNvVi15VzkwcDBMOUd6VlAxN3VFX01CTUVyU0VOYW0wTmdBRXVleVB3QVJrN2pWaTd0R1ZMZVpzUHUwWGcyMmxPN0xCUWtRR0Jab2FFb211emd2UURsZURLcVAtdkt4ckdCMGU3T2Qzbmg0VHBmd2NsT2h2WUVnajhiYlV1eU11S3k?oc=5",
-      "source": "The Legacy Newspaper",
-      "published": "2026-12-16",
-      "region": "Statewide",
-      "scenario": "The Widening Gap",
-      "signal_reading": "About 1.5 million Virginia jobs exposed to AI disruption shows that exposure is broad while preparedness is not. Without matching fluency-building, displacement lands hardest on regions and workers with the least access to training, which fits the shallow, concentrated gap outcome.",
-      "fetched": "2026-12-21"
-    },
-    {
-      "title": "Virginia governor proposes sweeping AI regulations, including limits on computing power - StateScoop",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbDloT2RPMTFJUXFrT1U4OG1Wdlktb0JYOTltS29BSUl0UTUzZlRhaE5ka3Zob3Fkc1JQNWs2UUZMZjZQZUV4Slo5NmE4OFJoLTZ6cy1xN2RNU0xoLS1vTENBd2lGTmhQZ1V2ZkVuX1ZFYnA2Y1N0cm1JaEtjUFI3ZmFHbjdpWHNfbnQ4bmNQMnlTTkg1Z3hVN3JKX3RxOTV3b2xqY1kxalJQYm5KOUhF?oc=5",
-      "source": "StateScoop",
-      "published": "2026-12-10",
-      "region": "Northern Virginia",
-      "scenario": "Pockets of Excellence",
-      "signal_reading": "Spanberger's proposal to regulate AI, including limits on computing power, directly targets the compute concentration anchored in NoVA's Data Center Alley. Strict thresholds could slow frontier capability in the metro hub, or push the state toward governed, deliberate capability. It is a key policy lever on whether depth stays concentrated.",
-      "fetched": "2026-12-21"
-    },
-    {
-      "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTThVY1JRdlZMQzQ1UWx1ZERBakpGQmhVazcwak1EOV91U01SaTVzZ25wX3hSOXRwQi1yaVRPa1JpVnBjZ2lyYmZkZlBKc25tNDVQOUNGNlluQmMwbmc?oc=5",
-      "source": "City of Norfolk (.gov)",
-      "published": "2026-10-05",
+      "title": "Norfolk, Newport News police launch AI tool for non-emergency calls - 13newsnow.com",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbTBjRl9xSnlSRENxelktY1g0OEF2OHBuY3lQN3M2c1R3bWgtV3UyajB0c3NQLUpZN01NSy1SRnp3M3dRaDZQZi1rYlBwS3Z0X2o1N2xDdUJ6WU9pdXVrQkY5TUxLb0ZiVHBxVzFDbmFyWWhIM203M2VTWjdCV3NDTVN4ZlF0ZWdMWnpteDk3ZWVGQVJaN0ZpY0wxQVJ4eDFNaF9iTDhNTWFoZmd1RjBsOHU5SXNHSHZYY3BpRzdGLWllNk5SMHNGeDFlREh0aExXanhyRjV3RzhvNUp4TXlfUmVBbjhUQUZFTFhuRjc4bUYweWxTdHN2V1ZUNA?oc=5",
+      "source": "13newsnow.com",
+      "published": "2026-10-14",
       "region": "Hampton Roads",
       "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk police deploying an AI system on non-emergency lines is vendor-delivered AI adopted by a municipal agency outside NoVA. It spreads usage geographically, but it is shallow, plug-in adoption with no sign of in-house skills, which matches the platform-driven, broad-but-shallow pattern.",
+      "signal_reading": "Norfolk and Newport News police are rolling out a vendor-delivered AI tool for non-emergency calls (articles 4 and 19 cover the same deployment). This is platform-delivered AI that reaches residents across two cities without requiring local AI skill, which is broad but shallow adoption.",
+      "fetched": "2026-12-21"
+    },
+    {
+      "title": "Camp Welcomes Hampton Roads Youth to Learn About Cybersecurity and AI - Old Dominion University",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeVp6dWtxTnYxUXlNRmFndUY0VnRlejhGRjFKajVFdEptSEJPZWxQVFJsVml3NGxMY25WSFdsUFJvSS01SWJDUXFycFEwNkhxSkRkeURuOUdiRzNBTzNHMEhmU0lhbmMtNmlpYzhWaG9PaGhkS1JhS2hma3lSZlNHektTZENXUk5mSWl6LUJ3TmtjSkVxaENFY2JFa2w2Zw?oc=5",
+      "source": "Old Dominion University",
+      "published": "2026-08-18",
+      "region": "Hampton Roads",
+      "scenario": "Build It Yourself",
+      "signal_reading": "ODU's cybersecurity and AI camp for regional youth builds hands-on skills early and outside the traditional NoVA pipeline. It is a small-scale example of the grassroots fluency building that Build It Yourself depends on, and its impact depends on whether it scales and retains talent locally.",
+      "fetched": "2026-12-21"
+    },
+    {
+      "title": "Learn to use AI in project management at the Roanoke Center - Virginia Tech News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VNGNaMmZkY2Z1Y2xHbDRKMFVlLVlndXNWb2pGcFZOM3d3LWczZ0hFdEVia28tS0tUY01LQTlfU2FDRzF2ZEZJRk9oSktMMzYxaTFDMVRrT1M1eE9pUmhDMjFrTU1oeUxMT2pFZFNmSE44TEw0SnpyZTdn?oc=5",
+      "source": "Virginia Tech News",
+      "published": "2026-11-30",
+      "region": "Roanoke / New River Valley",
+      "scenario": "Build It Yourself",
+      "signal_reading": "Virginia Tech's course on using AI in project management at the Roanoke Center gives working professionals applied AI skills outside Northern Virginia. This is the kind of practical upskilling that moves AI fluency into everyday jobs, although a single course is limited in reach and depends on who can afford the time and tuition.",
       "fetched": "2026-12-21"
     }
   ]
