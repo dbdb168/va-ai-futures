@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-22",
-  "next_check": "2026-12-22",
+  "next_check": "2026-12-23",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
     "Virginia Business (virginiabusiness.com)",
@@ -17,27 +17,17 @@
       "published": "2026-12-18",
       "region": "Roanoke / New River Valley",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "Google's $1B data center on a $10.34M Roanoke County site shows AI infrastructure spreading beyond NoVA, which looks like distribution. But data centers bring capital, power demand and few high-skill jobs, so physical capacity may arrive without local AI fluency. Whether Western Virginia builds skills around the facility or only hosts it decides if this becomes Build It Yourself or stays concentrated elsewhere.",
+      "signal_reading": "Google's $1B data center on a $10.34M Roanoke County site extends AI infrastructure beyond NoVA, a distribution signal. But data centers bring capital and power demand more than local AI skills, so the region could end up hosting compute it doesn't use unless training and workforce links are built.",
       "fetched": "2026-12-22"
     },
     {
-      "title": "Virginia governor proposes sweeping AI regulations, including limits on computing power - StateScoop",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbDloT2RPMTFJUXFrT1U4OG1Wdlktb0JYOTltS29BSUl0UTUzZlRhaE5ka3Zob3Fkc1JQNWs2UUZMZjZQZUV4Slo5NmE4OFJoLTZ6cy1xN2RNU0xoLS1vTENBd2lGTmhQZ1V2ZkVuX1ZFYnA2Y1N0cm1JaEtjUFI3ZmFHbjdpWHNfbnQ4bmNQMnlTTkg1Z3hVN3JKX3RxOTV3b2xqY1kxalJQYm5KOUhF?oc=5",
-      "source": "StateScoop",
-      "published": "2026-12-10",
+      "title": "Virginia regulatory changes that aim to make data centers 'pay their fair share' begin January 1st - WVTF",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbDBCV3RNLXBscGpjNWo1OTdtYWlXalZpSzZOVno3alUwY0RHRklVb3hxWG9CNDczaTg5cWs2THpINTM2YnNTczZJeGYzQ0NLTGl5ZEdqR0lnN282QkJ3T21DQVROZExDS1JTbVdMUXNqcXJITTU4cFpoQXBudzBzd0FaTld2d2ZVa2FmRkFIeEIzbEpWdXNkZktHMF9BU3NUTUJxNXZmdU4tWS1YR3ZxUnk5T1dScWdFdlllYjVzN25Qd1NLRWQtYnJOay1zZw?oc=5",
+      "source": "WVTF",
+      "published": "2026-12-22",
       "region": "Statewide",
-      "scenario": "The Widening Gap",
-      "signal_reading": "Spanberger's proposal for sweeping AI rules, including limits on computing power, is a state-level framework that could shape who gets to build deep capability. Compute caps and compliance burdens tend to favor well-resourced metro firms and may leave smaller regional players with shallow, platform-mediated access. Unless paired with capacity-building, this leans toward concentration without depth.",
-      "fetched": "2026-12-22"
-    },
-    {
-      "title": "Only 22% of Richmond Small Businesses Appear in ChatGPT, AI Search Visibility Study Finds - Kitsap Sun",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcFRfZkF4LWk2NU1qX0hKSThrWkZOU20xcVhNZi1pMlk1Qkpjd0lva0ozUldDMG9JVTRjOEVNMkZsLWVCS3lkZEw3TFd0UlBCQ3JMLUExWEFTR2FCR3RnVjYwU3NjajMydVpSZE8yVTVFWmJrZ1JlNzV5VjREcExHU0IxX2Z1RHJveUZkRHdySkotVnY2MUlDdkNxYWlIMkdTaDFDUmJoM2Joel9CSV90b3MxQ1lNV2xGdGh5RDZTQ2tQdFQ4SVkwT0V5d0o1SEZnYTRZN1h3eUo?oc=5",
-      "source": "Kitsap Sun",
-      "published": "2026-12-11",
-      "region": "Richmond Metro",
       "scenario": "Software Does It For You",
-      "signal_reading": "Only 22% of Richmond small businesses appear in ChatGPT search results, so even in a growing metro most small firms are passive and invisible to AI discovery layers. Where adoption exists it is platform-dependent and shallow, and the majority gap points toward The Widening Gap, with AI visibility held by a few.",
+      "signal_reading": "New rules making data centers 'pay their fair share' reflect a statewide push to manage the costs of concentrated AI infrastructure and possibly spread its benefits. This is a policy lever, not a capability signal. It shapes whether infrastructure gains reach communities or stay in a few hubs.",
       "fetched": "2026-12-22"
     },
     {
@@ -47,17 +37,27 @@
       "published": "2026-10-05",
       "region": "Hampton Roads",
       "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk's police E911 division deploying an AI system on non-emergency lines is a vendor-delivered, platform-style adoption by a municipal government. It spreads AI into everyday public services (distributed), but staff are operating a packaged tool rather than building fluency, so the depth is shallow.",
+      "signal_reading": "Norfolk's police E911 division deploying an AI system on non-emergency lines is platform-delivered AI adopted by a municipal government outside NoVA. It shows broad but shallow adoption, where a vendor tool improves efficiency without building internal AI skill.",
       "fetched": "2026-12-22"
     },
     {
-      "title": "CAREER CORNER: Greater Roanoke Workforce Development Board receives $500,000 state grant for healthcare training - WDBJ7",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOTRmbmR0M0pVVXowRWlUSXNlcTE0cXJxbnZ2ai1FYXNxUGkwdF9CdW9wTlBVai1ha2RNb0FfTmtqSWtybktROVBsVWROY0Q2aVV1WF9nWVVjNnRUeHpTc3RBY1hWU3lFZ3lYd3c1ckt3YVlONzVPYVpMcC1EVm5BNjRYczFlVzFoMGVoOXdpcjBQX2M4SDVWaVBESTVCZUhUTDM4eE1iQnBGN3R5cFI3YTQ2UGNXaFZJbU95VlRMdzFYX2ZSTnZrd3hTMUxsUnpXZXFRRExB0gHqAUFVX3lxTE9FcDdCMnJIaE9WUTN0cG1STjJRajVESHdLeTN5b1lveVZlbnJhcjNZSUFpWGlEbUZzSkVybzI2X3prNV9IUlY1UEFLUjlMM1BMM3EtQVhuS0pKemlNakZoVUlqeU9xTEdiQlZNeUw5ZXhHS1JhaS1oNW1lLVVBRHAwSUg0ajFIeWRpZi1TM0d5MVVfZld4emdCRllDeTlUeXAwZHFaWEN5VGpoQWZ3cnlkUHI5cGtNajI1cHJnR0o5ZGRzMlBQNzFhMUthZzFVcnAwaXFRRUM2XzJOZmVzZkVTUGhUVUtzQ05LZw?oc=5",
-      "source": "WDBJ7",
-      "published": "2026-11-25",
+      "title": "Only 22% of Richmond Small Businesses Appear in ChatGPT, AI Search Visibility Study Finds - Kitsap Sun",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcFRfZkF4LWk2NU1qX0hKSThrWkZOU20xcVhNZi1pMlk1Qkpjd0lva0ozUldDMG9JVTRjOEVNMkZsLWVCS3lkZEw3TFd0UlBCQ3JMLUExWEFTR2FCR3RnVjYwU3NjajMydVpSZE8yVTVFWmJrZ1JlNzV5VjREcExHU0IxX2Z1RHJveUZkRHdySkotVnY2MUlDdkNxYWlIMkdTaDFDUmJoM2Joel9CSV90b3MxQ1lNV2xGdGh5RDZTQ2tQdFQ4SVkwT0V5d0o1SEZnYTRZN1h3eUo?oc=5",
+      "source": "Kitsap Sun",
+      "published": "2026-12-11",
+      "region": "Richmond Metro",
+      "scenario": "The Widening Gap",
+      "signal_reading": "Only 22% of Richmond small businesses appear in ChatGPT search results, so even in a state capital metro most small firms are not AI-visible. This shows shallow, uneven adoption at the small-business level, a Widening Gap pattern that holds even outside rural areas.",
+      "fetched": "2026-12-22"
+    },
+    {
+      "title": "Tim Sands talks about the challenges of AI and changing demographics — and the joys of working with your hands",
+      "url": "https://cardinalnews.org/2026/12/22/tim-sands-talks-about-the-challenges-of-ai-and-changing-demographics-and-the-joys-of-working-with-your-hands/",
+      "source": "Cardinal News",
+      "published": "2026-12-22",
       "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "A $500K state grant to the Greater Roanoke Workforce Development Board for healthcare training shows regional institutions building skills locally rather than importing them from metro hubs. It is not AI-specific, but it is the kind of workforce infrastructure that peer-driven AI fluency would need. It is a modest, plausible foundation for Build It Yourself if AI content gets integrated into the training.",
+      "signal_reading": "Virginia Tech's outgoing president links AI challenges to the university's need to expand its reach, and to the value of working with your hands. That points to an anchor institution that could spread deep AI skills through regional peer and education networks. Whether it does depends on what the university actually builds.",
       "fetched": "2026-12-22"
     }
   ]
