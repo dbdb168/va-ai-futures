@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "next_check": "2026-12-22",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
@@ -11,54 +11,54 @@
   ],
   "signals": [
     {
-      "title": "Roanoke coalition names Texas firm to study AI center plan - Virginia Business",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvYng4OWM4UWNBbzhmTWhzRXdTb2ExeXRUM0VrUTJINW9Pb3R6aTFTMVZHVGVkN2dZamFQMGhXVTVqcWtvUGxGMlJWYmF2ZGZOV2FjZU0ybjZmYjdia2lLM09ZdURwaGM3ZFBFMm9KcDA?oc=5",
-      "source": "Virginia Business",
-      "published": "2026-11-03",
-      "region": "Roanoke / New River Valley",
-      "scenario": "Pockets of Excellence",
-      "signal_reading": "A Roanoke coalition commissioning an out-of-state firm to study an AI center shows the region trying to build its own hub, but it is still at the feasibility stage and relies on outside expertise. Roanoke could become a second-tier pocket of depth, though the plan does not yet show that capability will spread beyond the metro.",
-      "fetched": "2026-12-21"
-    },
-    {
       "title": "Regional authority reaffirms Roanoke County site sale deal with Google",
       "url": "https://virginiabusiness.com/authority-reaffirms-google-agreement-roanoke-county/",
       "source": "Virginia Business",
       "published": "2026-12-18",
       "region": "Roanoke / New River Valley",
-      "scenario": "The Widening Gap",
-      "signal_reading": "Google's $10.34M land deal for a $1B data center brings capital and infrastructure to western Virginia, yet data centers usually add few permanent jobs and little local AI skill. Unless training pipelines come with the facility, this is distributed hardware without distributed capability, which fits the shallow, concentrated pattern.",
-      "fetched": "2026-12-21"
+      "scenario": "Pockets of Excellence",
+      "signal_reading": "Google's $1B data center on a $10.34M Roanoke County site shows AI infrastructure spreading beyond NoVA, which looks like distribution. But data centers bring capital, power demand and few high-skill jobs, so physical capacity may arrive without local AI fluency. Whether Western Virginia builds skills around the facility or only hosts it decides if this becomes Build It Yourself or stays concentrated elsewhere.",
+      "fetched": "2026-12-22"
     },
     {
-      "title": "Norfolk, Newport News police launch AI tool for non-emergency calls - 13newsnow.com",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbTBjRl9xSnlSRENxelktY1g0OEF2OHBuY3lQN3M2c1R3bWgtV3UyajB0c3NQLUpZN01NSy1SRnp3M3dRaDZQZi1rYlBwS3Z0X2o1N2xDdUJ6WU9pdXVrQkY5TUxLb0ZiVHBxVzFDbmFyWWhIM203M2VTWjdCV3NDTVN4ZlF0ZWdMWnpteDk3ZWVGQVJaN0ZpY0wxQVJ4eDFNaF9iTDhNTWFoZmd1RjBsOHU5SXNHSHZYY3BpRzdGLWllNk5SMHNGeDFlREh0aExXanhyRjV3RzhvNUp4TXlfUmVBbjhUQUZFTFhuRjc4bUYweWxTdHN2V1ZUNA?oc=5",
-      "source": "13newsnow.com",
-      "published": "2026-10-14",
+      "title": "Virginia governor proposes sweeping AI regulations, including limits on computing power - StateScoop",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbDloT2RPMTFJUXFrT1U4OG1Wdlktb0JYOTltS29BSUl0UTUzZlRhaE5ka3Zob3Fkc1JQNWs2UUZMZjZQZUV4Slo5NmE4OFJoLTZ6cy1xN2RNU0xoLS1vTENBd2lGTmhQZ1V2ZkVuX1ZFYnA2Y1N0cm1JaEtjUFI3ZmFHbjdpWHNfbnQ4bmNQMnlTTkg1Z3hVN3JKX3RxOTV3b2xqY1kxalJQYm5KOUhF?oc=5",
+      "source": "StateScoop",
+      "published": "2026-12-10",
+      "region": "Statewide",
+      "scenario": "The Widening Gap",
+      "signal_reading": "Spanberger's proposal for sweeping AI rules, including limits on computing power, is a state-level framework that could shape who gets to build deep capability. Compute caps and compliance burdens tend to favor well-resourced metro firms and may leave smaller regional players with shallow, platform-mediated access. Unless paired with capacity-building, this leans toward concentration without depth.",
+      "fetched": "2026-12-22"
+    },
+    {
+      "title": "Only 22% of Richmond Small Businesses Appear in ChatGPT, AI Search Visibility Study Finds - Kitsap Sun",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcFRfZkF4LWk2NU1qX0hKSThrWkZOU20xcVhNZi1pMlk1Qkpjd0lva0ozUldDMG9JVTRjOEVNMkZsLWVCS3lkZEw3TFd0UlBCQ3JMLUExWEFTR2FCR3RnVjYwU3NjajMydVpSZE8yVTVFWmJrZ1JlNzV5VjREcExHU0IxX2Z1RHJveUZkRHdySkotVnY2MUlDdkNxYWlIMkdTaDFDUmJoM2Joel9CSV90b3MxQ1lNV2xGdGh5RDZTQ2tQdFQ4SVkwT0V5d0o1SEZnYTRZN1h3eUo?oc=5",
+      "source": "Kitsap Sun",
+      "published": "2026-12-11",
+      "region": "Richmond Metro",
+      "scenario": "Software Does It For You",
+      "signal_reading": "Only 22% of Richmond small businesses appear in ChatGPT search results, so even in a growing metro most small firms are passive and invisible to AI discovery layers. Where adoption exists it is platform-dependent and shallow, and the majority gap points toward The Widening Gap, with AI visibility held by a few.",
+      "fetched": "2026-12-22"
+    },
+    {
+      "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTThVY1JRdlZMQzQ1UWx1ZERBakpGQmhVazcwak1EOV91U01SaTVzZ25wX3hSOXRwQi1yaVRPa1JpVnBjZ2lyYmZkZlBKc25tNDVQOUNGNlluQmMwbmc?oc=5",
+      "source": "City of Norfolk (.gov)",
+      "published": "2026-10-05",
       "region": "Hampton Roads",
       "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk and Newport News police are rolling out a vendor-delivered AI tool for non-emergency calls (articles 4 and 19 cover the same deployment). This is platform-delivered AI that reaches residents across two cities without requiring local AI skill, which is broad but shallow adoption.",
-      "fetched": "2026-12-21"
+      "signal_reading": "Norfolk's police E911 division deploying an AI system on non-emergency lines is a vendor-delivered, platform-style adoption by a municipal government. It spreads AI into everyday public services (distributed), but staff are operating a packaged tool rather than building fluency, so the depth is shallow.",
+      "fetched": "2026-12-22"
     },
     {
-      "title": "Camp Welcomes Hampton Roads Youth to Learn About Cybersecurity and AI - Old Dominion University",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeVp6dWtxTnYxUXlNRmFndUY0VnRlejhGRjFKajVFdEptSEJPZWxQVFJsVml3NGxMY25WSFdsUFJvSS01SWJDUXFycFEwNkhxSkRkeURuOUdiRzNBTzNHMEhmU0lhbmMtNmlpYzhWaG9PaGhkS1JhS2hma3lSZlNHektTZENXUk5mSWl6LUJ3TmtjSkVxaENFY2JFa2w2Zw?oc=5",
-      "source": "Old Dominion University",
-      "published": "2026-08-18",
-      "region": "Hampton Roads",
-      "scenario": "Build It Yourself",
-      "signal_reading": "ODU's cybersecurity and AI camp for regional youth builds hands-on skills early and outside the traditional NoVA pipeline. It is a small-scale example of the grassroots fluency building that Build It Yourself depends on, and its impact depends on whether it scales and retains talent locally.",
-      "fetched": "2026-12-21"
-    },
-    {
-      "title": "Learn to use AI in project management at the Roanoke Center - Virginia Tech News",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VNGNaMmZkY2Z1Y2xHbDRKMFVlLVlndXNWb2pGcFZOM3d3LWczZ0hFdEVia28tS0tUY01LQTlfU2FDRzF2ZEZJRk9oSktMMzYxaTFDMVRrT1M1eE9pUmhDMjFrTU1oeUxMT2pFZFNmSE44TEw0SnpyZTdn?oc=5",
-      "source": "Virginia Tech News",
-      "published": "2026-11-30",
+      "title": "CAREER CORNER: Greater Roanoke Workforce Development Board receives $500,000 state grant for healthcare training - WDBJ7",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOTRmbmR0M0pVVXowRWlUSXNlcTE0cXJxbnZ2ai1FYXNxUGkwdF9CdW9wTlBVai1ha2RNb0FfTmtqSWtybktROVBsVWROY0Q2aVV1WF9nWVVjNnRUeHpTc3RBY1hWU3lFZ3lYd3c1ckt3YVlONzVPYVpMcC1EVm5BNjRYczFlVzFoMGVoOXdpcjBQX2M4SDVWaVBESTVCZUhUTDM4eE1iQnBGN3R5cFI3YTQ2UGNXaFZJbU95VlRMdzFYX2ZSTnZrd3hTMUxsUnpXZXFRRExB0gHqAUFVX3lxTE9FcDdCMnJIaE9WUTN0cG1STjJRajVESHdLeTN5b1lveVZlbnJhcjNZSUFpWGlEbUZzSkVybzI2X3prNV9IUlY1UEFLUjlMM1BMM3EtQVhuS0pKemlNakZoVUlqeU9xTEdiQlZNeUw5ZXhHS1JhaS1oNW1lLVVBRHAwSUg0ajFIeWRpZi1TM0d5MVVfZld4emdCRllDeTlUeXAwZHFaWEN5VGpoQWZ3cnlkUHI5cGtNajI1cHJnR0o5ZGRzMlBQNzFhMUthZzFVcnAwaXFRRUM2XzJOZmVzZkVTUGhUVUtzQ05LZw?oc=5",
+      "source": "WDBJ7",
+      "published": "2026-11-25",
       "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "Virginia Tech's course on using AI in project management at the Roanoke Center gives working professionals applied AI skills outside Northern Virginia. This is the kind of practical upskilling that moves AI fluency into everyday jobs, although a single course is limited in reach and depends on who can afford the time and tuition.",
-      "fetched": "2026-12-21"
+      "signal_reading": "A $500K state grant to the Greater Roanoke Workforce Development Board for healthcare training shows regional institutions building skills locally rather than importing them from metro hubs. It is not AI-specific, but it is the kind of workforce infrastructure that peer-driven AI fluency would need. It is a modest, plausible foundation for Build It Yourself if AI content gets integrated into the training.",
+      "fetched": "2026-12-22"
     }
   ]
 }
