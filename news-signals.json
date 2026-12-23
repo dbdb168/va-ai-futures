@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "next_check": "2026-12-23",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
@@ -11,34 +11,34 @@
   ],
   "signals": [
     {
-      "title": "Regional authority reaffirms Roanoke County site sale deal with Google",
-      "url": "https://virginiabusiness.com/authority-reaffirms-google-agreement-roanoke-county/",
-      "source": "Virginia Business",
-      "published": "2026-12-18",
-      "region": "Roanoke / New River Valley",
+      "title": "Northern Virginia Could Become China's AI Computing Hub, Warns Architect Of Biden Chip Rules - Foreign Policy Journal",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUlEwUGd4ZkF5cDZsRHBtZTVGeXlKbnh3VTNiOWM3SmV6cWt3X1dFVnYya040ckdPWjc5dndwQUlJSHd3blZoZ2YtSlNPME9QOU03a3c4MWNaQTJvRGdzaGRSdkFNNmRiMkJxWFBYWDVTTHItM0NMWHkyMFZyR3JBZWFrLV9kVEQ0aHB6YTh1OXQ5eUpPZnA3NFRBd3JvZFdBUW1lM08xU210Qjc3RXdpTUpWTV9XYmxpNW1Cd0g2Q09ab19LNUdfTUtOOTV1NlB4MTk2WUNB?oc=5",
+      "source": "Foreign Policy Journal",
+      "published": "2026-12-22",
+      "region": "Northern Virginia",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "Google's $1B data center on a $10.34M Roanoke County site extends AI infrastructure beyond NoVA, a distribution signal. But data centers bring capital and power demand more than local AI skills, so the region could end up hosting compute it doesn't use unless training and workforce links are built.",
-      "fetched": "2026-12-22"
+      "signal_reading": "The warning that NoVA could become a hub for Chinese AI computing shows how strongly compute capacity clusters in one corridor. That capacity is a geopolitical asset and a liability, and it adds to the concentration of infrastructure and capability without any sign it spreads to other regions.",
+      "fetched": "2026-12-23"
     },
     {
-      "title": "Virginia regulatory changes that aim to make data centers 'pay their fair share' begin January 1st - WVTF",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbDBCV3RNLXBscGpjNWo1OTdtYWlXalZpSzZOVno3alUwY0RHRklVb3hxWG9CNDczaTg5cWs2THpINTM2YnNTczZJeGYzQ0NLTGl5ZEdqR0lnN282QkJ3T21DQVROZExDS1JTbVdMUXNqcXJITTU4cFpoQXBudzBzd0FaTld2d2ZVa2FmRkFIeEIzbEpWdXNkZktHMF9BU3NUTUJxNXZmdU4tWS1YR3ZxUnk5T1dScWdFdlllYjVzN25Qd1NLRWQtYnJOay1zZw?oc=5",
-      "source": "WVTF",
+      "title": "Economist: Virginia doesn&#8217;t need a data center moratorium. It needs economic discipline in AI infrastructure.",
+      "url": "https://cardinalnews.org/2026/12/22/economist-virginia-doesnt-need-a-data-center-moratorium-it-needs-economic-discipline-in-ai-infrastructure/",
+      "source": "Cardinal News",
       "published": "2026-12-22",
+      "region": "Southside",
+      "scenario": "The Widening Gap",
+      "signal_reading": "The economist argues for conditions on data center approvals instead of a moratorium, which puts the question of who benefits at the center of the debate. If new capacity lands in Southside and Southwest without local skills, supply-chain ties, or workforce pipelines, those regions host the infrastructure while the capability stays elsewhere. That is the Widening Gap pattern. Well-designed conditions could instead pull in local depth.",
+      "fetched": "2026-12-23"
+    },
+    {
+      "title": "Virginia governor proposes sweeping AI regulations, including limits on computing power - StateScoop",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbDloT2RPMTFJUXFrT1U4OG1Wdlktb0JYOTltS29BSUl0UTUzZlRhaE5ka3Zob3Fkc1JQNWs2UUZMZjZQZUV4Slo5NmE4OFJoLTZ6cy1xN2RNU0xoLS1vTENBd2lGTmhQZ1V2ZkVuX1ZFYnA2Y1N0cm1JaEtjUFI3ZmFHbjdpWHNfbnQ4bmNQMnlTTkg1Z3hVN3JKX3RxOTV3b2xqY1kxalJQYm5KOUhF?oc=5",
+      "source": "StateScoop",
+      "published": "2026-12-10",
       "region": "Statewide",
       "scenario": "Software Does It For You",
-      "signal_reading": "New rules making data centers 'pay their fair share' reflect a statewide push to manage the costs of concentrated AI infrastructure and possibly spread its benefits. This is a policy lever, not a capability signal. It shapes whether infrastructure gains reach communities or stay in a few hubs.",
-      "fetched": "2026-12-22"
-    },
-    {
-      "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTThVY1JRdlZMQzQ1UWx1ZERBakpGQmhVazcwak1EOV91U01SaTVzZ25wX3hSOXRwQi1yaVRPa1JpVnBjZ2lyYmZkZlBKc25tNDVQOUNGNlluQmMwbmc?oc=5",
-      "source": "City of Norfolk (.gov)",
-      "published": "2026-10-05",
-      "region": "Hampton Roads",
-      "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk's police E911 division deploying an AI system on non-emergency lines is platform-delivered AI adopted by a municipal government outside NoVA. It shows broad but shallow adoption, where a vendor tool improves efficiency without building internal AI skill.",
-      "fetched": "2026-12-22"
+      "signal_reading": "Spanberger's proposals include limits on computing power and emergency powers to restrict dangerous models. This puts guardrails on how AI is delivered statewide, but it does not build skills. Regulation of platform-delivered AI favors broad, shallow adoption through vendors, and heavy compliance burdens could push smaller regional players toward off-the-shelf tools rather than building their own capability.",
+      "fetched": "2026-12-23"
     },
     {
       "title": "Only 22% of Richmond Small Businesses Appear in ChatGPT, AI Search Visibility Study Finds - Kitsap Sun",
@@ -47,18 +47,18 @@
       "published": "2026-12-11",
       "region": "Richmond Metro",
       "scenario": "The Widening Gap",
-      "signal_reading": "Only 22% of Richmond small businesses appear in ChatGPT search results, so even in a state capital metro most small firms are not AI-visible. This shows shallow, uneven adoption at the small-business level, a Widening Gap pattern that holds even outside rural areas.",
-      "fetched": "2026-12-22"
+      "signal_reading": "Only 22% of Richmond small businesses appear in ChatGPT search results. That suggests even in a state capital metro, most small firms have not engaged with AI at any depth. Adoption is thin outside large organizations, which is evidence for shallow, concentrated uptake.",
+      "fetched": "2026-12-23"
     },
     {
-      "title": "Tim Sands talks about the challenges of AI and changing demographics — and the joys of working with your hands",
-      "url": "https://cardinalnews.org/2026/12/22/tim-sands-talks-about-the-challenges-of-ai-and-changing-demographics-and-the-joys-of-working-with-your-hands/",
-      "source": "Cardinal News",
-      "published": "2026-12-22",
-      "region": "Roanoke / New River Valley",
+      "title": "Apprenticeship summit explores Southwest Virginia workforce growth - McDowell News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0aEU4ZnhDU0xjT2VLclJ6YndLU2xoX2lWekRMUmdqckZycnFLX1h0QWVwY0V4N0c0NzAtbFZnTDFST3ptVmVYeWRVLVNVMFhpbmc1YmotYkx5MXZBR21kU3UtcmJOaHNmdXlzYmdOa1dHUXotZnd5MC0xTE5aRkU?oc=5",
+      "source": "McDowell News",
+      "published": "2026-12-10",
+      "region": "Southwest",
       "scenario": "Build It Yourself",
-      "signal_reading": "Virginia Tech's outgoing president links AI challenges to the university's need to expand its reach, and to the value of working with your hands. That points to an anchor institution that could spread deep AI skills through regional peer and education networks. Whether it does depends on what the university actually builds.",
-      "fetched": "2026-12-22"
+      "signal_reading": "An apprenticeship summit on Southwest Virginia workforce growth points to peer-driven, hands-on skill building in a region with broadband and legacy-economy challenges. Apprenticeships and career-center investments, like the Roanoke County CTC gift, are the kind of local pathways that could spread deep AI fluency outside metro hubs. This is only an early signal, since the coverage doesn't mention AI content in the programs.",
+      "fetched": "2026-12-23"
     }
   ]
 }
