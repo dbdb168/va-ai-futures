@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "next_check": "2026-12-24",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
@@ -11,14 +11,24 @@
   ],
   "signals": [
     {
-      "title": "Virginia Data Centers: 558 Facilities Across 43 Counties - Electric Choice",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBNDNMc01DVFRnNnh4R2ZYZ2I0LTliV25hQzA3bWZTLXF4V0d0amxDeGY4WjFJS05tQmpfSHBac3l6clpWRFJtdzhMaUNXcFdDUV9tVEhJN1hrbUVlZUNzSEtn?oc=5",
-      "source": "Electric Choice",
-      "published": "2026-12-18",
+      "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTThVY1JRdlZMQzQ1UWx1ZERBakpGQmhVazcwak1EOV91U01SaTVzZ25wX3hSOXRwQi1yaVRPa1JpVnBjZ2lyYmZkZlBKc25tNDVQOUNGNlluQmMwbmc?oc=5",
+      "source": "City of Norfolk (.gov)",
+      "published": "2026-10-05",
+      "region": "Hampton Roads",
+      "scenario": "Software Does It For You",
+      "signal_reading": "Norfolk's E911 division deploying an AI system on non-emergency lines is vendor-delivered automation adopted by a mid-sized city. It widens AI exposure beyond the NoVA/Richmond hubs but builds little in-house skill, which fits broad-but-shallow adoption.",
+      "fetched": "2026-12-24"
+    },
+    {
+      "title": "Virginia governor proposes new artificial intelligence regulations - SC Media",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPREJ1RzFJZ0JCdllRYk1qNmE3RENrOHV1d0FpTTVPZHYzRUwzZUplWl84MFpKaGNJdnVZd1VWTmJpVlhWYW53SE9MdkNYU1VQNklEV2dBY3JBci1JaUVRdGdvVVBfLU1NeExyZ0ptci1qcmVwT3RPd3lJaHlvZTZobUw0WWRmUEdvNUdNaWdjMzZ0bmN3UmJrdjRVWW0?oc=5",
+      "source": "SC Media",
+      "published": "2026-12-11",
       "region": "Northern Virginia",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "558 data centers across 43 counties show that AI's physical infrastructure is geographically wide, but it is anchored in NoVA's dense cluster. Hosting compute is not the same as building capability. Unless local skills and ownership follow the buildings, this is concentration of benefit with distribution of burden, the Pockets of Excellence pattern.",
-      "fetched": "2026-12-23"
+      "signal_reading": "A governor proposing AI regulation, including limits on computing power, is a policy move aimed at the compute and data-center concentration centered in NoVA. Flexible, risk-based rules could keep deep capability in metro hubs, or they could set guardrails that let smaller regions adopt AI with confidence. The outcome depends on whether the rules cover diffusion as well as risk.",
+      "fetched": "2026-12-24"
     },
     {
       "title": "Then &#038; Now: Data center consumption tax nets Virginia $153 million in its first 3 months",
@@ -27,18 +37,8 @@
       "published": "2026-12-23",
       "region": "Southside",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "The data center consumption tax raised $153M in three months, creating a fiscal channel from the metro-centered AI buildout to the whole state. Whether Southside and Southwest see any of it as AI training, broadband, or education investment will decide if this pushes toward distributed depth or just funds the general budget while capability stays in the hubs.",
-      "fetched": "2026-12-23"
-    },
-    {
-      "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTThVY1JRdlZMQzQ1UWx1ZERBakpGQmhVazcwak1EOV91U01SaTVzZ25wX3hSOXRwQi1yaVRPa1JpVnBjZ2lyYmZkZlBKc25tNDVQOUNGNlluQmMwbmc?oc=5",
-      "source": "City of Norfolk (.gov)",
-      "published": "2026-10-05",
-      "region": "Hampton Roads",
-      "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk's E911 non-emergency lines now run on a vendor-supplied AI system. This is broad public-sector adoption delivered through procurement, not built by staff. It improves service but builds little internal AI fluency, which is the shallow-but-distributed pattern.",
-      "fetched": "2026-12-23"
+      "signal_reading": "The data center consumption tax raised $153M in three months, which shows how much AI infrastructure value is concentrated in a few Virginia localities. Whether the revenue reaches Southside and Southwest workforce and broadband programs will decide if infrastructure concentration turns into distributed capability or stays a metro-and-host-county pocket.",
+      "fetched": "2026-12-24"
     },
     {
       "title": "Only 22% of Richmond Small Businesses Appear in ChatGPT, AI Search Visibility Study Finds - Kitsap Sun",
@@ -47,8 +47,8 @@
       "published": "2026-12-11",
       "region": "Richmond Metro",
       "scenario": "The Widening Gap",
-      "signal_reading": "Only 22% of Richmond small businesses appear in ChatGPT answers, so even in a state capital metro most small firms are invisible to AI-mediated discovery. Adoption is shallow and uneven, favoring firms that can optimize for AI search. That points toward the Widening Gap, where neither depth nor breadth materializes for small business.",
-      "fetched": "2026-12-23"
+      "signal_reading": "Only 22% of Richmond small businesses appear in ChatGPT search results, so even in a metro hub most small firms are not yet AI-visible or AI-literate. This is a shallow-and-concentrated signal: capability sits with a few larger or savvier firms while the small-business base lags.",
+      "fetched": "2026-12-24"
     },
     {
       "title": "Apprenticeship summit explores Southwest Virginia workforce growth - McDowell News",
@@ -57,8 +57,8 @@
       "published": "2026-12-10",
       "region": "Southwest",
       "scenario": "Build It Yourself",
-      "signal_reading": "The Southwest Virginia apprenticeship summit, together with the Roanoke workforce board's healthcare training grant, shows that skills-building is happening through local, peer-style pathways outside the metros. These are the channels Build It Yourself depends on. But nothing here is AI-specific, so the depth of AI fluency is still unproven and the path to it depends on whether apprenticeships add AI content.",
-      "fetched": "2026-12-23"
+      "signal_reading": "An apprenticeship summit on Southwest Virginia workforce growth points to peer- and employer-based skill building outside the metros. It is the kind of channel through which deeper, distributed fluency could spread, but it is not AI-specific yet. It becomes a Build It Yourself signal only if AI content gets embedded in these pathways.",
+      "fetched": "2026-12-24"
     }
   ]
 }
