@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "next_check": "2026-12-26",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
@@ -17,8 +17,8 @@
       "published": "2026-12-24",
       "region": "Northern Virginia",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "Chinese firms renting AI GPUs in NoVA data centers shows that frontier compute is clustering in one metro corridor, and that the capability is owned and controlled by outside actors. This deepens concentration, and without local access or knowledge transfer it also exposes the hub to export-control risk.",
-      "fetched": "2026-12-25"
+      "signal_reading": "Warnings that export-control loopholes let Chinese firms rent GPU capacity in NoVA data centers show that compute is clustering in one metro corridor. The capacity is deep but is controlled by outside actors and is not building local fluency elsewhere in the state, which fits Pockets of Excellence with geopolitical risk.",
+      "fetched": "2026-12-26"
     },
     {
       "title": "Virginia regulatory changes that aim to make data centers 'pay their fair share' begin January 1st - WVTF",
@@ -27,8 +27,28 @@
       "published": "2026-12-22",
       "region": "Northern Virginia",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "Rules that make data centers 'pay their fair share' acknowledge that AI infrastructure is concentrated and its costs are spilling onto ratepayers. Whether the rules pull some benefits, such as revenue and grid investment, out to other regions will help decide if the hub stays isolated or spreads its capability.",
-      "fetched": "2026-12-25"
+      "signal_reading": "New rules that make data centers 'pay their fair share' starting January 1 are a policy attempt to capture the benefits of AI infrastructure that is concentrated in NoVA. If ratepayer costs are shared statewide while capability stays in the metro hub, the concentration deepens. If the revenue is redirected to other regions, it could start to spread capability.",
+      "fetched": "2026-12-26"
+    },
+    {
+      "title": "AI Ready Roanoke evaluates use for new technology in Roanoke Valley - Roanoke Times",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakdfc016Q28xNUdVNkxYOG9rNF9WMlpLZktmRFNKTGZQTzdQOWcweWxUMkRSRHBxbkNzTVZocUFab053d0lTek0zUmY5TmF5Um1uY2NEdjFOdE4wenVvTlgxMXctRjlOa3dGTHV6NUUzU3g3cDA2czZ5ZzEtWkZ0aWRvU1BhRmVPU05uek91U3hrNTRuX3FzdDJTcWlXc0lfWVlr?oc=5",
+      "source": "Roanoke Times",
+      "published": "2026-10-04",
+      "region": "Roanoke / New River Valley",
+      "scenario": "Build It Yourself",
+      "signal_reading": "AI Ready Roanoke is a community-led effort to evaluate AI use outside the NoVA/Richmond core. It is an early sign of the peer-network, locally driven fluency that Build It Yourself depends on. Its depth is still unproven, since evaluating AI is not yet the same as building with it.",
+      "fetched": "2026-12-26"
+    },
+    {
+      "title": "Only 22% of Richmond Small Businesses Appear in ChatGPT, AI Search Visibility Study Finds - Kitsap Sun",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcFRfZkF4LWk2NU1qX0hKSThrWkZOU20xcVhNZi1pMlk1Qkpjd0lva0ozUldDMG9JVTRjOEVNMkZsLWVCS3lkZEw3TFd0UlBCQ3JMLUExWEFTR2FCR3RnVjYwU3NjajMydVpSZE8yVTVFWmJrZ1JlNzV5VjREcExHU0IxX2Z1RHJveUZkRHdySkotVnY2MUlDdkNxYWlIMkdTaDFDUmJoM2Joel9CSV90b3MxQ1lNV2xGdGh5RDZTQ2tQdFQ4SVkwT0V5d0o1SEZnYTRZN1h3eUo?oc=5",
+      "source": "Kitsap Sun",
+      "published": "2026-12-11",
+      "region": "Richmond Metro",
+      "scenario": "The Widening Gap",
+      "signal_reading": "Only 22% of Richmond small businesses appear in ChatGPT search results, so even in a state capital metro most small firms are invisible to AI-mediated discovery. Adoption is thin and uneven, a Widening Gap signal in which capability pools among a few firms and small businesses are left behind.",
+      "fetched": "2026-12-26"
     },
     {
       "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
@@ -37,28 +57,8 @@
       "published": "2026-10-05",
       "region": "Hampton Roads",
       "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk's police E911 division deploying a vendor AI system on non-emergency lines is platform-delivered adoption in a non-NoVA locality. It reaches a mid-sized city broadly but shallowly, because staff use a packaged tool rather than build AI skill.",
-      "fetched": "2026-12-25"
-    },
-    {
-      "title": "CAREER CORNER: Greater Roanoke Workforce Development Board receives $500,000 state grant for healthcare training - WDBJ7",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOTRmbmR0M0pVVXowRWlUSXNlcTE0cXJxbnZ2ai1FYXNxUGkwdF9CdW9wTlBVai1ha2RNb0FfTmtqSWtybktROVBsVWROY0Q2aVV1WF9nWVVjNnRUeHpTc3RBY1hWU3lFZ3lYd3c1ckt3YVlONzVPYVpMcC1EVm5BNjRYczFlVzFoMGVoOXdpcjBQX2M4SDVWaVBESTVCZUhUTDM4eE1iQnBGN3R5cFI3YTQ2UGNXaFZJbU95VlRMdzFYX2ZSTnZrd3hTMUxsUnpXZXFRRExB0gHqAUFVX3lxTE9FcDdCMnJIaE9WUTN0cG1STjJRajVESHdLeTN5b1lveVZlbnJhcjNZSUFpWGlEbUZzSkVybzI2X3prNV9IUlY1UEFLUjlMM1BMM3EtQVhuS0pKemlNakZoVUlqeU9xTEdiQlZNeUw5ZXhHS1JhaS1oNW1lLVVBRHAwSUg0ajFIeWRpZi1TM0d5MVVfZld4emdCRllDeTlUeXAwZHFaWEN5VGpoQWZ3cnlkUHI5cGtNajI1cHJnR0o5ZGRzMlBQNzFhMUthZzFVcnAwaXFRRUM2XzJOZmVzZkVTUGhUVUtzQ05LZw?oc=5",
-      "source": "WDBJ7",
-      "published": "2026-11-25",
-      "region": "Roanoke / New River Valley",
-      "scenario": "Build It Yourself",
-      "signal_reading": "A $500K state grant for healthcare training through the Roanoke workforce board builds human capability outside the metro hubs. It is not AI-specific, but it is the kind of regional skills pipeline that deep, peer-driven AI fluency would depend on, so the signal is weak but points toward distribution.",
-      "fetched": "2026-12-25"
-    },
-    {
-      "title": "Then &#038; Now: Virginia has received more than $385 million through the Rural Health Transformation Program, but sustainability questions remain",
-      "url": "https://cardinalnews.org/2026/12/24/then-now-virginia-has-received-more-than-385-million-through-the-rural-health-transformation-program-but-sustainability-questions-remain/",
-      "source": "Cardinal News",
-      "published": "2026-12-24",
-      "region": "Southside",
-      "scenario": "The Widening Gap",
-      "signal_reading": "More than $385M in rural health funding, with open questions about sustainability, shows money reaching Southwest and Southside without proof of lasting capability. If one-time federal dollars buy technology but not local skills, rural areas stay shallow and fall further behind the AI-intensive metros.",
-      "fetched": "2026-12-25"
+      "signal_reading": "Norfolk's E911 division deploying an AI system on non-emergency lines is AI that arrives through a vendor-delivered platform and is adopted by a public agency. It reaches a mid-sized city without requiring local AI expertise. That is broad but shallow adoption, because staff use the tool without building skills.",
+      "fetched": "2026-12-26"
     }
   ]
 }
