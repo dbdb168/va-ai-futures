@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-26",
-  "next_check": "2026-12-26",
+  "next_check": "2026-12-27",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
     "Virginia Business (virginiabusiness.com)",
@@ -11,23 +11,23 @@
   ],
   "signals": [
     {
+      "title": "Virginia governor proposes sweeping AI regulations, including limits on computing power - StateScoop",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbDloT2RPMTFJUXFrT1U4OG1Wdlktb0JYOTltS29BSUl0UTUzZlRhaE5ka3Zob3Fkc1JQNWs2UUZMZjZQZUV4Slo5NmE4OFJoLTZ6cy1xN2RNU0xoLS1vTENBd2lGTmhQZ1V2ZkVuX1ZFYnA2Y1N0cm1JaEtjUFI3ZmFHbjdpWHNfbnQ4bmNQMnlTTkg1Z3hVN3JKX3RxOTV3b2xqY1kxalJQYm5KOUhF?oc=5",
+      "source": "StateScoop",
+      "published": "2026-12-10",
+      "region": "Northern Virginia",
+      "scenario": "The Widening Gap",
+      "signal_reading": "Proposed limits on computing power would target the infrastructure that makes deep capability possible, and the facilities in question sit mostly in NoVA. If enacted, they could cap depth at the hub without spreading capability elsewhere, which pushes toward shallow and concentrated outcomes. The design of the rules, and whether they exempt smaller or rural compute, will determine whether this bends toward distribution.",
+      "fetched": "2026-12-26"
+    },
+    {
       "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US — ex-White House official warns Northern Virginia could become a Chinese AI hub - Tom's Hardware",
       "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTnhfMnc5MjQ1V3MxdGQyNFBIUVcxWGVjMjZHVnhjLTYxVGxyeU1HT09lYWw4RnVkWmZ4bE96V2JHZVZZd21MZE1MTnRXY3VIVTlOTGFKQm9TWFNTUGljTHFWekUxN0tsbUtfVjNsaXZxUDM3LWhiZGpXVzZEdmdneGczME5FckRvNHFQdW5SdkhaSk1vUllRYWM1dElfWEppczhaeGNzS1l0VUJTTHlzWXFKRVhHMVBrNnM4c2EtQWNpVnFnVktVdU5WQ3RvMl9nSXVVbmdJRVpLSGxSZmJMNzdMSXdNaG9OOF9TdUt4YjRIVlY2TjhIU1BFUGEzOGl1ZVlBWXlPTmkyblY4dTdXNXVwYkRLaXY4MHlJZWE4aHlJNU0?oc=5",
       "source": "Tom's Hardware",
       "published": "2026-12-24",
       "region": "Northern Virginia",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "Chinese firms renting GPU capacity inside NoVA data centers shows how much frontier compute is concentrated in one corridor. The capability is deep, but it is concentrated and may serve outside interests rather than Virginia's own workforce, so the metro-rural divide widens unless local access mechanisms emerge.",
-      "fetched": "2026-12-26"
-    },
-    {
-      "title": "Virginia governor proposes sweeping AI regulations, including limits on computing power - StateScoop",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbDloT2RPMTFJUXFrT1U4OG1Wdlktb0JYOTltS29BSUl0UTUzZlRhaE5ka3Zob3Fkc1JQNWs2UUZMZjZQZUV4Slo5NmE4OFJoLTZ6cy1xN2RNU0xoLS1vTENBd2lGTmhQZ1V2ZkVuX1ZFYnA2Y1N0cm1JaEtjUFI3ZmFHbjdpWHNfbnQ4bmNQMnlTTkg1Z3hVN3JKX3RxOTV3b2xqY1kxalJQYm5KOUhF?oc=5",
-      "source": "StateScoop",
-      "published": "2026-12-10",
-      "region": "Northern Virginia",
-      "scenario": "Pockets of Excellence",
-      "signal_reading": "Proposed limits on computing power would act directly on the hubs where compute is concentrated, mainly NoVA. Rules aimed at capping or steering concentrated capability could either spread it outward or slow the metro hubs' lead, so the direction of Virginia's AI trajectory depends on how the rules are written.",
+      "signal_reading": "Rentable GPU capacity in NoVA that foreign firms can access shows how strongly compute concentrates in one metro corridor. The capability is deep, but access is shaped by who can pay and by export policy, not by Virginia's broader workforce. This is concentration of capability with little diffusion to other regions.",
       "fetched": "2026-12-26"
     },
     {
@@ -37,17 +37,17 @@
       "published": "2026-12-22",
       "region": "Northern Virginia",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "Rate changes that make data centers 'pay their fair share' acknowledge that AI infrastructure is concentrated in a few places while its costs spread across all ratepayers. Whether that money is reinvested in AI skills outside the hubs will decide whether concentrated capability ever benefits the rest of the state.",
+      "signal_reading": "Rate-class changes that make data centers 'pay their fair share' acknowledge that AI infrastructure benefits concentrate in a few localities while the costs spread across ratepayers statewide. Whether the revenue funds skills or access outside the hubs will decide if this corrects the imbalance or just prices it.",
       "fetched": "2026-12-26"
     },
     {
-      "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTThVY1JRdlZMQzQ1UWx1ZERBakpGQmhVazcwak1EOV91U01SaTVzZ25wX3hSOXRwQi1yaVRPa1JpVnBjZ2lyYmZkZlBKc25tNDVQOUNGNlluQmMwbmc?oc=5",
-      "source": "City of Norfolk (.gov)",
-      "published": "2026-10-05",
-      "region": "Hampton Roads",
+      "title": "Only 22% of Richmond Small Businesses Appear in ChatGPT, AI Search Visibility Study Finds - Kitsap Sun",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcFRfZkF4LWk2NU1qX0hKSThrWkZOU20xcVhNZi1pMlk1Qkpjd0lva0ozUldDMG9JVTRjOEVNMkZsLWVCS3lkZEw3TFd0UlBCQ3JMLUExWEFTR2FCR3RnVjYwU3NjajMydVpSZE8yVTVFWmJrZ1JlNzV5VjREcExHU0IxX2Z1RHJveUZkRHdySkotVnY2MUlDdkNxYWlIMkdTaDFDUmJoM2Joel9CSV90b3MxQ1lNV2xGdGh5RDZTQ2tQdFQ4SVkwT0V5d0o1SEZnYTRZN1h3eUo?oc=5",
+      "source": "Kitsap Sun",
+      "published": "2026-12-11",
+      "region": "Richmond Metro",
       "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk police adopting an AI system on non-emergency lines is platform-delivered AI reaching a mid-sized local government outside the hubs. It broadens exposure to AI, but through a vendor tool that requires little staff AI fluency, which is the broad-but-shallow pattern.",
+      "signal_reading": "Only 22% of Richmond small businesses appear in ChatGPT search results, so most small firms are not yet engaging with AI even at the surface level of platform-mediated visibility. Adoption is thin and passive, and it is lagging in a metro that is supposed to be a second hub. This is an early sign that platform-led diffusion may stay shallow, with firms depending on vendors rather than building skills.",
       "fetched": "2026-12-26"
     },
     {
@@ -57,7 +57,7 @@
       "published": "2026-11-25",
       "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "A $500K state grant to a regional workforce board for healthcare training shows skill-building investment outside NoVA and Richmond, run through local institutions. It is not AI-specific, so it only becomes a Build It Yourself signal if AI fluency gets built into these programs. Otherwise it is a missed opening for peer-driven depth in the region.",
+      "signal_reading": "A $500K state grant to the Greater Roanoke workforce board for healthcare training shows regional institutions building skills locally instead of importing them from hubs. It is not AI-specific, but it is the kind of locally rooted training pipeline that could carry AI fluency into a non-NoVA economy if AI content is added.",
       "fetched": "2026-12-26"
     }
   ]
