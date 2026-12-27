@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "next_check": "2026-12-27",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
@@ -16,9 +16,9 @@
       "source": "StateScoop",
       "published": "2026-12-10",
       "region": "Northern Virginia",
-      "scenario": "The Widening Gap",
-      "signal_reading": "Proposed limits on computing power would target the infrastructure that makes deep capability possible, and the facilities in question sit mostly in NoVA. If enacted, they could cap depth at the hub without spreading capability elsewhere, which pushes toward shallow and concentrated outcomes. The design of the rules, and whether they exempt smaller or rural compute, will determine whether this bends toward distribution.",
-      "fetched": "2026-12-26"
+      "scenario": "Pockets of Excellence",
+      "signal_reading": "Proposed limits on computing power are aimed at frontier-scale compute, which sits almost entirely in NoVA's data center corridor. Regulation is being designed around concentrated capability, and it could either channel that depth toward public benefit or constrain it before it spreads to other regions.",
+      "fetched": "2026-12-27"
     },
     {
       "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US — ex-White House official warns Northern Virginia could become a Chinese AI hub - Tom's Hardware",
@@ -27,18 +27,8 @@
       "published": "2026-12-24",
       "region": "Northern Virginia",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "Rentable GPU capacity in NoVA that foreign firms can access shows how strongly compute concentrates in one metro corridor. The capability is deep, but access is shaped by who can pay and by export policy, not by Virginia's broader workforce. This is concentration of capability with little diffusion to other regions.",
-      "fetched": "2026-12-26"
-    },
-    {
-      "title": "Virginia regulatory changes that aim to make data centers 'pay their fair share' begin January 1st - WVTF",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbDBCV3RNLXBscGpjNWo1OTdtYWlXalZpSzZOVno3alUwY0RHRklVb3hxWG9CNDczaTg5cWs2THpINTM2YnNTczZJeGYzQ0NLTGl5ZEdqR0lnN282QkJ3T21DQVROZExDS1JTbVdMUXNqcXJITTU4cFpoQXBudzBzd0FaTld2d2ZVa2FmRkFIeEIzbEpWdXNkZktHMF9BU3NUTUJxNXZmdU4tWS1YR3ZxUnk5T1dScWdFdlllYjVzN25Qd1NLRWQtYnJOay1zZw?oc=5",
-      "source": "WVTF",
-      "published": "2026-12-22",
-      "region": "Northern Virginia",
-      "scenario": "Pockets of Excellence",
-      "signal_reading": "Rate-class changes that make data centers 'pay their fair share' acknowledge that AI infrastructure benefits concentrate in a few localities while the costs spread across ratepayers statewide. Whether the revenue funds skills or access outside the hubs will decide if this corrects the imbalance or just prices it.",
-      "fetched": "2026-12-26"
+      "signal_reading": "Chinese firms renting GPU capacity inside NoVA data centers shows that compute depth is clustering in one metro area and is accessible to outside actors. Local firms and workers outside the hub gain little from it, which reinforces the concentrated-capability pattern.",
+      "fetched": "2026-12-27"
     },
     {
       "title": "Only 22% of Richmond Small Businesses Appear in ChatGPT, AI Search Visibility Study Finds - Kitsap Sun",
@@ -46,9 +36,19 @@
       "source": "Kitsap Sun",
       "published": "2026-12-11",
       "region": "Richmond Metro",
+      "scenario": "The Widening Gap",
+      "signal_reading": "Only 22% of Richmond small businesses appear in AI search results, so even in a state capital metro most small firms have not adapted to AI-mediated discovery. This points to shallow, uneven adoption among small employers, which is the Widening Gap pattern, and no peer-network diffusion is visible.",
+      "fetched": "2026-12-27"
+    },
+    {
+      "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTThVY1JRdlZMQzQ1UWx1ZERBakpGQmhVazcwak1EOV91U01SaTVzZ25wX3hSOXRwQi1yaVRPa1JpVnBjZ2lyYmZkZlBKc25tNDVQOUNGNlluQmMwbmc?oc=5",
+      "source": "City of Norfolk (.gov)",
+      "published": "2026-10-05",
+      "region": "Hampton Roads",
       "scenario": "Software Does It For You",
-      "signal_reading": "Only 22% of Richmond small businesses appear in ChatGPT search results, so most small firms are not yet engaging with AI even at the surface level of platform-mediated visibility. Adoption is thin and passive, and it is lagging in a metro that is supposed to be a second hub. This is an early sign that platform-led diffusion may stay shallow, with firms depending on vendors rather than building skills.",
-      "fetched": "2026-12-26"
+      "signal_reading": "Norfolk's police E911 division deploying an AI system on non-emergency lines is a packaged, vendor-delivered tool that a municipal government adopted. Adoption of this kind is broad and operationally useful but shallow, because staff use the tool without building AI skills of their own.",
+      "fetched": "2026-12-27"
     },
     {
       "title": "CAREER CORNER: Greater Roanoke Workforce Development Board receives $500,000 state grant for healthcare training - WDBJ7",
@@ -57,8 +57,8 @@
       "published": "2026-11-25",
       "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "A $500K state grant to the Greater Roanoke workforce board for healthcare training shows regional institutions building skills locally instead of importing them from hubs. It is not AI-specific, but it is the kind of locally rooted training pipeline that could carry AI fluency into a non-NoVA economy if AI content is added.",
-      "fetched": "2026-12-26"
+      "signal_reading": "A $500K state grant to the Greater Roanoke Workforce Development Board for healthcare training is the kind of regional, locally run skills pipeline that could carry AI fluency beyond NoVA. It is not AI-specific, so it counts as a weak signal that depends on AI content being added to the curriculum.",
+      "fetched": "2026-12-27"
     }
   ]
 }
