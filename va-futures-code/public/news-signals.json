@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-27",
-  "next_check": "2026-12-27",
+  "next_check": "2026-12-28",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
     "Virginia Business (virginiabusiness.com)",
@@ -11,13 +11,23 @@
   ],
   "signals": [
     {
+      "title": "AI Ready Roanoke evaluates use for new technology in Roanoke Valley - Roanoke Times",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakdfc016Q28xNUdVNkxYOG9rNF9WMlpLZktmRFNKTGZQTzdQOWcweWxUMkRSRHBxbkNzTVZocUFab053d0lTek0zUmY5TmF5Um1uY2NEdjFOdE4wenVvTlgxMXctRjlOa3dGTHV6NUUzU3g3cDA2czZ5ZzEtWkZ0aWRvU1BhRmVPU05uek91U3hrNTRuX3FzdDJTcWlXc0lfWVlr?oc=5",
+      "source": "Roanoke Times",
+      "published": "2026-10-04",
+      "region": "Roanoke / New River Valley",
+      "scenario": "Build It Yourself",
+      "signal_reading": "A locally organized 'AI Ready Roanoke' effort to evaluate AI use suggests regional peer networks building their own fluency outside the NoVA/Richmond core. Whether it moves past evaluation into hands-on, deep adoption by small employers will decide if this is Build It Yourself or just a discussion forum.",
+      "fetched": "2026-12-27"
+    },
+    {
       "title": "Virginia governor proposes sweeping AI regulations, including limits on computing power - StateScoop",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbDloT2RPMTFJUXFrT1U4OG1Wdlktb0JYOTltS29BSUl0UTUzZlRhaE5ka3Zob3Fkc1JQNWs2UUZMZjZQZUV4Slo5NmE4OFJoLTZ6cy1xN2RNU0xoLS1vTENBd2lGTmhQZ1V2ZkVuX1ZFYnA2Y1N0cm1JaEtjUFI3ZmFHbjdpWHNfbnQ4bmNQMnlTTkg1Z3hVN3JKX3RxOTV3b2xqY1kxalJQYm5KOUhF?oc=5",
       "source": "StateScoop",
       "published": "2026-12-10",
       "region": "Northern Virginia",
-      "scenario": "Pockets of Excellence",
-      "signal_reading": "Proposed limits on computing power are aimed at frontier-scale compute, which sits almost entirely in NoVA's data center corridor. Regulation is being designed around concentrated capability, and it could either channel that depth toward public benefit or constrain it before it spreads to other regions.",
+      "scenario": "The Widening Gap",
+      "signal_reading": "Proposed limits on computing power, along with sweeping state regulation, would apply mostly to the NoVA data center and compute cluster. Regulation aimed at frontier-scale infrastructure could slow capability concentration, but compliance burdens may favor large incumbents and leave smaller regions with neither depth nor distribution.",
       "fetched": "2026-12-27"
     },
     {
@@ -27,7 +37,7 @@
       "published": "2026-12-24",
       "region": "Northern Virginia",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "Chinese firms renting GPU capacity inside NoVA data centers shows that compute depth is clustering in one metro area and is accessible to outside actors. Local firms and workers outside the hub gain little from it, which reinforces the concentrated-capability pattern.",
+      "signal_reading": "The warning that NoVA could become a hub for rented AI compute shows how strongly GPU capacity gravitates to the metro core. The capability sits in the infrastructure layer and may be accessed by foreign firms, so deep capability can concentrate in NoVA without translating into skills or benefits elsewhere in Virginia.",
       "fetched": "2026-12-27"
     },
     {
@@ -36,8 +46,8 @@
       "source": "Kitsap Sun",
       "published": "2026-12-11",
       "region": "Richmond Metro",
-      "scenario": "The Widening Gap",
-      "signal_reading": "Only 22% of Richmond small businesses appear in AI search results, so even in a state capital metro most small firms have not adapted to AI-mediated discovery. This points to shallow, uneven adoption among small employers, which is the Widening Gap pattern, and no peer-network diffusion is visible.",
+      "scenario": "Software Does It For You",
+      "signal_reading": "Only 22% of Richmond small businesses appearing in ChatGPT results shows most local firms are passive subjects of platform-mediated AI, not active builders. Adoption is shallow and driven by platform visibility mechanics, even in a metro with a relatively strong tech base.",
       "fetched": "2026-12-27"
     },
     {
@@ -47,17 +57,7 @@
       "published": "2026-10-05",
       "region": "Hampton Roads",
       "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk's police E911 division deploying an AI system on non-emergency lines is a packaged, vendor-delivered tool that a municipal government adopted. Adoption of this kind is broad and operationally useful but shallow, because staff use the tool without building AI skills of their own.",
-      "fetched": "2026-12-27"
-    },
-    {
-      "title": "CAREER CORNER: Greater Roanoke Workforce Development Board receives $500,000 state grant for healthcare training - WDBJ7",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOTRmbmR0M0pVVXowRWlUSXNlcTE0cXJxbnZ2ai1FYXNxUGkwdF9CdW9wTlBVai1ha2RNb0FfTmtqSWtybktROVBsVWROY0Q2aVV1WF9nWVVjNnRUeHpTc3RBY1hWU3lFZ3lYd3c1ckt3YVlONzVPYVpMcC1EVm5BNjRYczFlVzFoMGVoOXdpcjBQX2M4SDVWaVBESTVCZUhUTDM4eE1iQnBGN3R5cFI3YTQ2UGNXaFZJbU95VlRMdzFYX2ZSTnZrd3hTMUxsUnpXZXFRRExB0gHqAUFVX3lxTE9FcDdCMnJIaE9WUTN0cG1STjJRajVESHdLeTN5b1lveVZlbnJhcjNZSUFpWGlEbUZzSkVybzI2X3prNV9IUlY1UEFLUjlMM1BMM3EtQVhuS0pKemlNakZoVUlqeU9xTEdiQlZNeUw5ZXhHS1JhaS1oNW1lLVVBRHAwSUg0ajFIeWRpZi1TM0d5MVVfZld4emdCRllDeTlUeXAwZHFaWEN5VGpoQWZ3cnlkUHI5cGtNajI1cHJnR0o5ZGRzMlBQNzFhMUthZzFVcnAwaXFRRUM2XzJOZmVzZkVTUGhUVUtzQ05LZw?oc=5",
-      "source": "WDBJ7",
-      "published": "2026-11-25",
-      "region": "Roanoke / New River Valley",
-      "scenario": "Build It Yourself",
-      "signal_reading": "A $500K state grant to the Greater Roanoke Workforce Development Board for healthcare training is the kind of regional, locally run skills pipeline that could carry AI fluency beyond NoVA. It is not AI-specific, so it counts as a weak signal that depends on AI content being added to the curriculum.",
+      "signal_reading": "Norfolk's E911 non-emergency lines adopting an AI system is a vendor-delivered deployment in a mid-sized city, which signals broad reach into public services outside NoVA. Because it is a turnkey platform rather than locally built skill, it points to shallow, distributed adoption.",
       "fetched": "2026-12-27"
     }
   ]
