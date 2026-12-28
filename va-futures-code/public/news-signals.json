@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-28",
-  "next_check": "2026-12-28",
+  "next_check": "2026-12-29",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
     "Virginia Business (virginiabusiness.com)",
@@ -17,17 +17,17 @@
       "published": "2026-10-04",
       "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "A local 'AI Ready Roanoke' initiative evaluating practical uses of AI shows a non-metro region building its own capability through community-level experimentation rather than waiting for platforms or NoVA spillover. If it turns into peer learning and applied projects, it is a real distributed-and-deep signal; if it stays at the evaluation stage, it risks being only awareness.",
+      "signal_reading": "A locally organized AI Ready Roanoke effort to evaluate and adopt AI suggests regional peer-network capacity building outside the NoVA/Richmond core. If it moves from evaluation to hands-on practice, it is the kind of bottom-up fluency that drives distributed, deeper adoption.",
       "fetched": "2026-12-28"
     },
     {
-      "title": "Virginia governor proposes sweeping AI regulations, including limits on computing power - StateScoop",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbDloT2RPMTFJUXFrT1U4OG1Wdlktb0JYOTltS29BSUl0UTUzZlRhaE5ka3Zob3Fkc1JQNWs2UUZMZjZQZUV4Slo5NmE4OFJoLTZ6cy1xN2RNU0xoLS1vTENBd2lGTmhQZ1V2ZkVuX1ZFYnA2Y1N0cm1JaEtjUFI3ZmFHbjdpWHNfbnQ4bmNQMnlTTkg1Z3hVN3JKX3RxOTV3b2xqY1kxalJQYm5KOUhF?oc=5",
-      "source": "StateScoop",
-      "published": "2026-12-10",
+      "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US — ex-White House official warns Northern Virginia could become a Chinese AI hub - Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTnhfMnc5MjQ1V3MxdGQyNFBIUVcxWGVjMjZHVnhjLTYxVGxyeU1HT09lYWw4RnVkWmZ4bE96V2JHZVZZd21MZE1MTnRXY3VIVTlOTGFKQm9TWFNTUGljTHFWekUxN0tsbUtfVjNsaXZxUDM3LWhiZGpXVzZEdmdneGczME5FckRvNHFQdW5SdkhaSk1vUllRYWM1dElfWEppczhaeGNzS1l0VUJTTHlzWXFKRVhHMVBrNnM4c2EtQWNpVnFnVktVdU5WQ3RvMl9nSXVVbmdJRVpLSGxSZmJMNzdMSXdNaG9OOF9TdUt4YjRIVlY2TjhIU1BFUGEzOGl1ZVlBWXlPTmkyblY4dTdXNXVwYkRLaXY4MHlJZWE4aHlJNU0?oc=5",
+      "source": "Tom's Hardware",
+      "published": "2026-12-24",
       "region": "Northern Virginia",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "Proposed limits on computing power would act directly on the hyperscale and GPU capacity clustered in NoVA, so state policy is now shaping where deep AI infrastructure can sit. Caps could slow concentration, but they could also push compute and the talent around it elsewhere, leaving smaller regions with little capacity to build on.",
+      "signal_reading": "Warnings that export-control loopholes could make Northern Virginia a hub for rented AI compute show how much GPU infrastructure is clustered in NoVA. That deepens concentration of capability, and the benefit may go to foreign or corporate tenants rather than to Virginia's wider workforce.",
       "fetched": "2026-12-28"
     },
     {
@@ -37,7 +37,7 @@
       "published": "2026-12-28",
       "region": "Southwest",
       "scenario": "The Widening Gap",
-      "signal_reading": "A Wise County data center scaled back and still dependent on power availability shows that the promised infrastructure spillover into Appalachia is fragile. Compute keeps gravitating to grid-rich NoVA, which reinforces concentration and leaves the Southwest with neither depth nor distribution.",
+      "signal_reading": "Scaling back Wise County's data center project because power is uncertain shows that infrastructure constraints limit AI investment in Appalachian Virginia. Without anchor compute or the jobs that come with it, Southwest stays on the periphery and concentration in metro hubs persists.",
       "fetched": "2026-12-28"
     },
     {
@@ -47,7 +47,7 @@
       "published": "2026-10-05",
       "region": "Hampton Roads",
       "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk's police E911 division adopting an AI system on non-emergency lines is a vendor-delivered tool placed into a municipal workflow. It spreads AI exposure beyond the metro cores, but the adoption is shallow because staff operate a packaged product and build little internal AI skill.",
+      "signal_reading": "Norfolk's police E911 division deploying an AI system on non-emergency lines is vendor-delivered, platform-style adoption by a local government. It spreads AI use into public services in a mid-sized metro, but staff are users of a packaged tool rather than builders, so the adoption is broad and shallow.",
       "fetched": "2026-12-28"
     },
     {
@@ -56,8 +56,8 @@
       "source": "Kitsap Sun",
       "published": "2026-12-11",
       "region": "Richmond Metro",
-      "scenario": "The Widening Gap",
-      "signal_reading": "Only 22% of Richmond small businesses appearing in ChatGPT-style AI search shows that even in a state-capital metro, most small firms are not yet visible or fluent in AI-mediated markets. Capability is clustering among a minority of firms, which points to a gap in depth and reach rather than broad adoption.",
+      "scenario": "Software Does It For You",
+      "signal_reading": "Only 22% of Richmond small businesses appearing in ChatGPT results shows that AI-mediated discovery is shaped by platforms, and most local firms lack the capability to adapt. Visibility depends on platform algorithms rather than internal AI skill, which suggests shallow engagement and a risk of widening gaps between firms.",
       "fetched": "2026-12-28"
     }
   ]
