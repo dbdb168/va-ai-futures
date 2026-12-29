@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-29",
-  "next_check": "2026-12-29",
+  "next_check": "2026-12-30",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
     "Virginia Business (virginiabusiness.com)",
@@ -17,7 +17,17 @@
       "published": "2026-10-04",
       "region": "Roanoke / New River Valley",
       "scenario": "Build It Yourself",
-      "signal_reading": "A local 'AI Ready Roanoke' initiative that evaluates how AI can be used across the Valley is the kind of community-level, peer-driven effort that builds AI fluency outside the NoVA/Richmond hubs. Whether it produces hands-on depth or stays at the evaluation stage will decide if it moves toward Build It Yourself or stalls.",
+      "signal_reading": "A local 'AI Ready Roanoke' effort to evaluate AI use suggests community-level capability building outside the NoVA and Richmond hubs. Whether it becomes hands-on, peer-driven fluency or stays a planning exercise will determine if Roanoke moves toward distributed depth.",
+      "fetched": "2026-12-29"
+    },
+    {
+      "title": "Industry leaders in Hampton Roads describe a mix of urgency and hesitancy to adopt AI - WHRO",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeWNJMTZZcnRNaWZ1YTVobi1IRUdTWm5HZDJOamVCMG5Del9hQVFwd2NrUmRGZVdpWlQ2Tkg1STNEcUlzUDM5QlNvZUpNQUZZOU1Td3JpU3BiOWtDei1vQXB2Wm03UlFYZVhQRjVnMnZ2ZzVMZGNqTFB4a3RfZGZjOEJZTU5NclN5TEhFemJLRUNodlRZUDFCNGNnRWZTS3VvQVowZGNKWU9fWlJLdk1naVMxRHFmbExVa3VJcl81bTlNamp1LUZRSm5xMTJ5UQ?oc=5",
+      "source": "WHRO",
+      "published": "2026-12-29",
+      "region": "Hampton Roads",
+      "scenario": "Software Does It For You",
+      "signal_reading": "Hampton Roads industry leaders describe both urgency and hesitancy about AI, which points to broad interest without deep in-house skills. That gap makes it likely firms will adopt vendor-packaged tools (shallow but distributed) rather than build internal capability.",
       "fetched": "2026-12-29"
     },
     {
@@ -27,7 +37,7 @@
       "published": "2026-12-24",
       "region": "Northern Virginia",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "Warnings that export-control loopholes could make Northern Virginia a hub for rented GPU capacity show how much deep compute capability is concentrated in NoVA. That capability is infrastructure that outside, including foreign, users can access, not capability held by Virginians, so it deepens the metro concentration without spreading skills to other regions.",
+      "signal_reading": "Warnings that NoVA could become a hub for rented AI GPU capacity show how much compute and infrastructure gravity is concentrated there. That depth is concentrated and may not be locally controlled, so it does not automatically transfer to the rest of the state.",
       "fetched": "2026-12-29"
     },
     {
@@ -35,9 +45,9 @@
       "url": "https://cardinalnews.org/2026/12/29/botetourt-county-board-approves-new-performance-agreement-with-google/",
       "source": "Cardinal News",
       "published": "2026-12-29",
-      "region": "Southwest",
+      "region": "Roanoke / New River Valley",
       "scenario": "The Widening Gap",
-      "signal_reading": "Botetourt's amended Google data center agreement, with a water cap and mostly opposing public comment, shows hyperscale infrastructure reaching Southwest and Southside Virginia. The local gains are tax revenue and construction, not AI skills or capability, and resident opposition shows the costs are felt locally while the capability stays with the operator. That pattern points toward a widening gap rather than distributed depth.",
+      "signal_reading": "Botetourt's Google data center deal, with a water cap added after heavy public opposition, shows rural Virginia hosting AI infrastructure and bearing its resource costs. Hosting compute is not the same as building AI skills locally, so the arrangement risks concentrating capability elsewhere while the community absorbs the burden.",
       "fetched": "2026-12-29"
     },
     {
@@ -45,19 +55,9 @@
       "url": "https://cardinalnews.org/2026/12/29/then-now-broadband-expansion-continues-across-southwest-and-southside-as-new-contractor-meets-federal-funding-deadline/",
       "source": "Cardinal News",
       "published": "2026-12-29",
-      "region": "Southside",
-      "scenario": "Software Does It For You",
-      "signal_reading": "Broadband buildout in Southwest and Southside, where a bankrupt contractor was replaced by ZiTel to meet a federal deadline, is the precondition for any distributed AI adoption. The fragile execution suggests access may arrive unevenly. If it does, rural residents are more likely to get shallow, platform-delivered AI than the deeper skills that build-it-yourself adoption requires.",
-      "fetched": "2026-12-29"
-    },
-    {
-      "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTThVY1JRdlZMQzQ1UWx1ZERBakpGQmhVazcwak1EOV91U01SaTVzZ25wX3hSOXRwQi1yaVRPa1JpVnBjZ2lyYmZkZlBKc25tNDVQOUNGNlluQmMwbmc?oc=5",
-      "source": "City of Norfolk (.gov)",
-      "published": "2026-10-05",
-      "region": "Hampton Roads",
-      "scenario": "Software Does It For You",
-      "signal_reading": "Norfolk's police E911 division putting an AI system on non-emergency lines is a vendor-delivered tool adopted by a local government, with no sign that staff are building their own AI skills. It shows broad, shallow adoption through packaged platforms, a clear Software Does It For You signal in a non-metro-hub region.",
+      "region": "Southwest",
+      "scenario": "The Widening Gap",
+      "signal_reading": "Broadband buildout in Southwest and Southside was disrupted when RiverStreet Networks went bankrupt and ZiTel stepped in to finish its work. That fragile connectivity is a precondition for any distributed AI adoption, and delays keep these regions on the shallow, concentrated side of the matrix.",
       "fetched": "2026-12-29"
     }
   ]
