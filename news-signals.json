@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "next_check": "2026-12-30",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
@@ -11,34 +11,24 @@
   ],
   "signals": [
     {
-      "title": "AI Ready Roanoke evaluates use for new technology in Roanoke Valley - Roanoke Times",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakdfc016Q28xNUdVNkxYOG9rNF9WMlpLZktmRFNKTGZQTzdQOWcweWxUMkRSRHBxbkNzTVZocUFab053d0lTek0zUmY5TmF5Um1uY2NEdjFOdE4wenVvTlgxMXctRjlOa3dGTHV6NUUzU3g3cDA2czZ5ZzEtWkZ0aWRvU1BhRmVPU05uek91U3hrNTRuX3FzdDJTcWlXc0lfWVlr?oc=5",
-      "source": "Roanoke Times",
-      "published": "2026-10-04",
+      "title": "Then &#038; Now: A regional plan to reckon with AI is moving forward, with some pushback",
+      "url": "https://cardinalnews.org/2026/12/30/then-now-a-regional-plan-to-reckon-with-ai-is-moving-forward-with-some-pushback/",
+      "source": "Cardinal News",
+      "published": "2026-12-30",
       "region": "Roanoke / New River Valley",
-      "scenario": "Build It Yourself",
-      "signal_reading": "A local 'AI Ready Roanoke' effort to evaluate AI use suggests community-level capability building outside the NoVA and Richmond hubs. Whether it becomes hands-on, peer-driven fluency or stays a planning exercise will determine if Roanoke moves toward distributed depth.",
-      "fetched": "2026-12-29"
+      "scenario": "Pockets of Excellence",
+      "signal_reading": "A business, higher-ed and government coalition hiring a consultant to build a regional AI Center of Excellence shows a non-NoVA region trying to build deep capability on purpose. The pushback and the hub-style design suggest capability may cluster in Roanoke rather than spread to surrounding rural areas, which would make it a second pocket, not a distributed network.",
+      "fetched": "2026-12-30"
     },
     {
-      "title": "Industry leaders in Hampton Roads describe a mix of urgency and hesitancy to adopt AI - WHRO",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeWNJMTZZcnRNaWZ1YTVobi1IRUdTWm5HZDJOamVCMG5Del9hQVFwd2NrUmRGZVdpWlQ2Tkg1STNEcUlzUDM5QlNvZUpNQUZZOU1Td3JpU3BiOWtDei1vQXB2Wm03UlFYZVhQRjVnMnZ2ZzVMZGNqTFB4a3RfZGZjOEJZTU5NclN5TEhFemJLRUNodlRZUDFCNGNnRWZTS3VvQVowZGNKWU9fWlJLdk1naVMxRHFmbExVa3VJcl81bTlNamp1LUZRSm5xMTJ5UQ?oc=5",
-      "source": "WHRO",
-      "published": "2026-12-29",
+      "title": "Industry leaders in Hampton Roads describe a mix of urgency and hesitancy to adopt AI",
+      "url": "https://virginiamercury.com/2026/12/30/industry-leaders-in-hampton-roads-describe-a-mix-of-urgency-and-hesitancy-to-adopt-ai/",
+      "source": "Virginia Mercury",
+      "published": "2026-12-30",
       "region": "Hampton Roads",
       "scenario": "Software Does It For You",
-      "signal_reading": "Hampton Roads industry leaders describe both urgency and hesitancy about AI, which points to broad interest without deep in-house skills. That gap makes it likely firms will adopt vendor-packaged tools (shallow but distributed) rather than build internal capability.",
-      "fetched": "2026-12-29"
-    },
-    {
-      "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US — ex-White House official warns Northern Virginia could become a Chinese AI hub - Tom's Hardware",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTnhfMnc5MjQ1V3MxdGQyNFBIUVcxWGVjMjZHVnhjLTYxVGxyeU1HT09lYWw4RnVkWmZ4bE96V2JHZVZZd21MZE1MTnRXY3VIVTlOTGFKQm9TWFNTUGljTHFWekUxN0tsbUtfVjNsaXZxUDM3LWhiZGpXVzZEdmdneGczME5FckRvNHFQdW5SdkhaSk1vUllRYWM1dElfWEppczhaeGNzS1l0VUJTTHlzWXFKRVhHMVBrNnM4c2EtQWNpVnFnVktVdU5WQ3RvMl9nSXVVbmdJRVpLSGxSZmJMNzdMSXdNaG9OOF9TdUt4YjRIVlY2TjhIU1BFUGEzOGl1ZVlBWXlPTmkyblY4dTdXNXVwYkRLaXY4MHlJZWE4aHlJNU0?oc=5",
-      "source": "Tom's Hardware",
-      "published": "2026-12-24",
-      "region": "Northern Virginia",
-      "scenario": "Pockets of Excellence",
-      "signal_reading": "Warnings that NoVA could become a hub for rented AI GPU capacity show how much compute and infrastructure gravity is concentrated there. That depth is concentrated and may not be locally controlled, so it does not automatically transfer to the rest of the state.",
-      "fetched": "2026-12-29"
+      "signal_reading": "Hampton Roads industry leaders who feel both urgency and hesitancy are describing adoption that is wanted but not yet backed by in-house skills. Firms in this position tend to buy platform-delivered tools instead of building fluency, which points to broad but shallow uptake unless peer learning or training closes the gap.",
+      "fetched": "2026-12-30"
     },
     {
       "title": "Botetourt County board approves new performance agreement with Google data centers",
@@ -47,18 +37,28 @@
       "published": "2026-12-29",
       "region": "Roanoke / New River Valley",
       "scenario": "The Widening Gap",
-      "signal_reading": "Botetourt's Google data center deal, with a water cap added after heavy public opposition, shows rural Virginia hosting AI infrastructure and bearing its resource costs. Hosting compute is not the same as building AI skills locally, so the arrangement risks concentrating capability elsewhere while the community absorbs the burden.",
-      "fetched": "2026-12-29"
+      "signal_reading": "Botetourt's Google data center agreement, passed over three hours of mostly opposed public comment and with a water cap added, shows AI infrastructure arriving in a rural-adjacent county. Hosting the physical footprint brings tax revenue and strain but not AI skills, so capability stays with the operators while local communities carry the costs.",
+      "fetched": "2026-12-30"
     },
     {
-      "title": "Then &#038; Now: Broadband expansion continues across Southwest and Southside as new contractor meets federal funding deadline",
-      "url": "https://cardinalnews.org/2026/12/29/then-now-broadband-expansion-continues-across-southwest-and-southside-as-new-contractor-meets-federal-funding-deadline/",
-      "source": "Cardinal News",
-      "published": "2026-12-29",
-      "region": "Southwest",
-      "scenario": "The Widening Gap",
-      "signal_reading": "Broadband buildout in Southwest and Southside was disrupted when RiverStreet Networks went bankrupt and ZiTel stepped in to finish its work. That fragile connectivity is a precondition for any distributed AI adoption, and delays keep these regions on the shallow, concentrated side of the matrix.",
-      "fetched": "2026-12-29"
+      "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuTThVY1JRdlZMQzQ1UWx1ZERBakpGQmhVazcwak1EOV91U01SaTVzZ25wX3hSOXRwQi1yaVRPa1JpVnBjZ2lyYmZkZlBKc25tNDVQOUNGNlluQmMwbmc?oc=5",
+      "source": "City of Norfolk (.gov)",
+      "published": "2026-10-05",
+      "region": "Hampton Roads",
+      "scenario": "Software Does It For You",
+      "signal_reading": "Norfolk's police E911 division putting AI on non-emergency lines is AI delivered to a public service as a vendor-supplied system. It widens exposure to AI in everyday government work but builds little deep skill among staff, which is typical of platform-driven, shallow adoption in a mid-sized metro.",
+      "fetched": "2026-12-30"
+    },
+    {
+      "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US — ex-White House official warns Northern Virginia could become a Chinese AI hub - Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTnhfMnc5MjQ1V3MxdGQyNFBIUVcxWGVjMjZHVnhjLTYxVGxyeU1HT09lYWw4RnVkWmZ4bE96V2JHZVZZd21MZE1MTnRXY3VIVTlOTGFKQm9TWFNTUGljTHFWekUxN0tsbUtfVjNsaXZxUDM3LWhiZGpXVzZEdmdneGczME5FckRvNHFQdW5SdkhaSk1vUllRYWM1dElfWEppczhaeGNzS1l0VUJTTHlzWXFKRVhHMVBrNnM4c2EtQWNpVnFnVktVdU5WQ3RvMl9nSXVVbmdJRVpLSGxSZmJMNzdMSXdNaG9OOF9TdUt4YjRIVlY2TjhIU1BFUGEzOGl1ZVlBWXlPTmkyblY4dTdXNXVwYkRLaXY4MHlJZWE4aHlJNU0?oc=5",
+      "source": "Tom's Hardware",
+      "published": "2026-12-24",
+      "region": "Northern Virginia",
+      "scenario": "Pockets of Excellence",
+      "signal_reading": "The warning that an export-control loophole could make Northern Virginia a hub for Chinese firms renting AI GPUs shows how strongly compute concentrates in NoVA. That concentration brings deep infrastructure and expertise to the metro, but control over it may not serve Virginia's wider workforce or other regions.",
+      "fetched": "2026-12-30"
     }
   ]
 }
