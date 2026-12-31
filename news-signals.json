@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "next_check": "2026-12-31",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
@@ -11,34 +11,44 @@
   ],
   "signals": [
     {
-      "title": "Then &#038; Now: A regional plan to reckon with AI is moving forward, with some pushback",
-      "url": "https://cardinalnews.org/2026/12/30/then-now-a-regional-plan-to-reckon-with-ai-is-moving-forward-with-some-pushback/",
-      "source": "Cardinal News",
-      "published": "2026-12-30",
-      "region": "Roanoke / New River Valley",
-      "scenario": "Build It Yourself",
-      "signal_reading": "A coalition of business, higher ed and government leaders is building a regional AI Center of Excellence outside the NoVA/Richmond core, a locally owned capability-building model that could spread depth through peer networks. The pushback and reliance on a consultant show it is still unproven and could stall at the planning stage.",
-      "fetched": "2026-12-30"
-    },
-    {
       "title": "Industry leaders in Hampton Roads describe a mix of urgency and hesitancy to adopt AI",
       "url": "https://virginiamercury.com/2026/12/30/industry-leaders-in-hampton-roads-describe-a-mix-of-urgency-and-hesitancy-to-adopt-ai/",
       "source": "Virginia Mercury",
       "published": "2026-12-30",
       "region": "Hampton Roads",
-      "scenario": "Software Does It For You",
-      "signal_reading": "Hampton Roads industry leaders describe urgency alongside hesitancy, which suggests adoption driven by vendor tools and competitive pressure rather than internal skill-building. Without deliberate fluency investment, the region risks broad but shallow use, or slipping toward The Widening Gap if hesitancy wins out.",
-      "fetched": "2026-12-30"
+      "scenario": "The Widening Gap",
+      "signal_reading": "Hampton Roads industry leaders who describe both urgency and hesitancy suggest awareness without capability. That is the condition where adoption stays shallow and metro hubs pull further ahead. Whether it tips toward Software Does It For You or toward the Gap depends on whether peer networks or vendors fill the skills vacuum.",
+      "fetched": "2026-12-31"
     },
     {
-      "title": "Botetourt County board approves new performance agreement with Google data centers",
-      "url": "https://cardinalnews.org/2026/12/29/botetourt-county-board-approves-new-performance-agreement-with-google/",
-      "source": "Cardinal News",
+      "title": "AI Ready Roanoke evaluates use for new technology in Roanoke Valley - Roanoke Times",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakdfc016Q28xNUdVNkxYOG9rNF9WMlpLZktmRFNKTGZQTzdQOWcweWxUMkRSRHBxbkNzTVZocUFab053d0lTek0zUmY5TmF5Um1uY2NEdjFOdE4wenVvTlgxMXctRjlOa3dGTHV6NUUzU3g3cDA2czZ5ZzEtWkZ0aWRvU1BhRmVPU05uek91U3hrNTRuX3FzdDJTcWlXc0lfWVlr?oc=5",
+      "source": "Roanoke Times",
+      "published": "2026-10-04",
+      "region": "Roanoke / New River Valley",
+      "scenario": "Build It Yourself",
+      "signal_reading": "A locally organized 'AI Ready Roanoke' effort to evaluate uses in the Valley is the kind of community-driven, peer-learning infrastructure that could produce deep, distributed fluency outside NoVA. It is still at the evaluation stage, so the signal is early and depends on whether it leads to hands-on practice or stays at the level of awareness.",
+      "fetched": "2026-12-31"
+    },
+    {
+      "title": "Botetourt approves new Google performance agreement",
+      "url": "https://virginiabusiness.com/botetourt-approves-new-google-data-center-performance-agreement/",
+      "source": "Virginia Business",
       "published": "2026-12-29",
       "region": "Roanoke / New River Valley",
       "scenario": "The Widening Gap",
-      "signal_reading": "Botetourt approved a Google data center agreement, with a 2 million gallon per day water cap, after three hours of mostly hostile public comment. Rural Virginia is hosting AI's physical infrastructure and bearing its resource costs, while the capability and high-skill jobs stay elsewhere. That is concentration of benefit without local depth, and growing community resistance.",
-      "fetched": "2026-12-30"
+      "signal_reading": "A Google data center performance agreement in Botetourt spreads physical AI infrastructure into the Roanoke area, but data centers bring capital, tax revenue and few jobs rather than AI skills. Without deliberate training pipelines, the region hosts compute that others use, which is distribution of infrastructure without distribution of capability.",
+      "fetched": "2026-12-31"
+    },
+    {
+      "title": "Virginia’s universities are rethinking degrees in the AI era - VPM",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSDg1Y3ZYZndmWnROamNZUEFfWEVYVkhQNG1mUnRJQzU0MTRKSUlhSDFNQ09hRW1SMHJRZWNaUGVLX29vQ1hfdy01WTVYQmFfLUNnZnAxN3Qzd3FEQXg1TEdBdnI3SW1SbkI1aXVDWFJLa3l2Y3F3YVdEc2ZFYmdBbXlST3RueGFXclpwSGhTV2hvbnc?oc=5",
+      "source": "VPM",
+      "published": "2026-12-30",
+      "region": "Richmond Metro",
+      "scenario": "Pockets of Excellence",
+      "signal_reading": "Universities rethinking degrees for the AI era is a key lever for depth, since curricula determine whether graduates are AI-fluent. Flagship and research institutions will likely move fastest, which concentrates deep capability near existing hubs unless community colleges and regional campuses adapt at the same pace.",
+      "fetched": "2026-12-31"
     },
     {
       "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US — ex-White House official warns Northern Virginia could become a Chinese AI hub - Tom's Hardware",
@@ -47,18 +57,8 @@
       "published": "2026-12-24",
       "region": "Northern Virginia",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "Warnings that export-control loopholes could make Northern Virginia a hub for Chinese-rented AI GPUs show how strongly compute capacity clusters in NoVA. The concentration is deep in infrastructure, but it creates geopolitical and regulatory risk, and the capability may not translate into broader Virginia skills.",
-      "fetched": "2026-12-30"
-    },
-    {
-      "title": "Virginia’s universities are rethinking degrees in the AI era - VPM",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSDg1Y3ZYZndmWnROamNZUEFfWEVYVkhQNG1mUnRJQzU0MTRKSUlhSDFNQ09hRW1SMHJRZWNaUGVLX29vQ1hfdy01WTVYQmFfLUNnZnAxN3Qzd3FEQXg1TEdBdnI3SW1SbkI1aXVDWFJLa3l2Y3F3YVdEc2ZFYmdBbXlST3RueGFXclpwSGhTV2hvbnc?oc=5",
-      "source": "VPM",
-      "published": "2026-12-30",
-      "region": "Statewide",
-      "scenario": "Build It Yourself",
-      "signal_reading": "Universities across Virginia are rethinking degrees for the AI era, a possible channel for deep AI fluency to reach every region through campuses outside the metro hubs. Whether it becomes distributed depth or credential relabeling depends on whether the changes reach regional and community institutions.",
-      "fetched": "2026-12-30"
+      "signal_reading": "A warning that NoVA could become a hub for Chinese firms renting GPUs shows how strongly compute concentrates in the region, and how that concentration creates policy and security risk. The capability is deep but concentrated, and export-control pressure could restrict how much of it spills over to Virginia firms and regions.",
+      "fetched": "2026-12-31"
     }
   ]
 }
