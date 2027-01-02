@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-01",
-  "next_check": "2027-01-01",
+  "last_updated": "2027-01-02",
+  "next_check": "2027-01-02",
   "methodology": "Articles sourced from Virginia-specific RSS feeds and Google News RSS, filtered for AI/technology/workforce relevance, then assessed by Claude against the scenario framework. Each article is tagged with the region it most affects and the scenario it signals toward.",
   "sources": [
     "Virginia Business (virginiabusiness.com)",
@@ -17,8 +17,8 @@
       "published": "2026-12-30",
       "region": "Hampton Roads",
       "scenario": "The Widening Gap",
-      "signal_reading": "Hampton Roads industry leaders who feel urgency but hesitate to adopt AI show that demand exists without the capacity or confidence to act on it. Adoption stays shallow outside the NoVA and Richmond hubs, which is the Widening Gap dynamic. Peer networks or trusted intermediaries would have to form for this to shift toward Build It Yourself.",
-      "fetched": "2027-01-01"
+      "signal_reading": "Hampton Roads industry leaders who feel urgency but hesitate to adopt AI show that demand outside the NoVA core is not turning into deployment. Without peer networks or practical on-ramps, this regional hesitancy leans toward shallow, concentrated capability instead of distributed depth.",
+      "fetched": "2027-01-02"
     },
     {
       "title": "Botetourt approves new Google performance agreement",
@@ -27,8 +27,8 @@
       "published": "2026-12-29",
       "region": "Roanoke / New River Valley",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "A Google data center performance agreement in Botetourt extends AI infrastructure beyond NoVA into the Roanoke region, a geographic spread of physical capacity. Data centers bring capital and tax base but few AI-skilled jobs, so the county hosts compute without building local capability. This points to concentrated expertise sitting on top of distributed infrastructure.",
-      "fetched": "2027-01-01"
+      "signal_reading": "Botetourt's Google data center agreement brings AI-era infrastructure to the Roanoke area, a real geographic spread beyond NoVA. But data centers bring capital, tax base and few high-skill jobs, so this is distributed physical footprint without distributed capability. It only moves toward Build It Yourself if the agreement carries workforce or training commitments.",
+      "fetched": "2027-01-02"
     },
     {
       "title": "$2 million ARC grant to expand workforce training across Southwest Virginia - Patriot Publishing LLC",
@@ -37,18 +37,18 @@
       "published": "2026-12-15",
       "region": "Southwest",
       "scenario": "Build It Yourself",
-      "signal_reading": "A $2M ARC grant for workforce training in Southwest Virginia is the kind of place-based investment that could build local skills in a region with broadband and economic-transition challenges. The signal is modest and its depth is unproven. It matters only if the training reaches practical AI fluency rather than generic credentials.",
-      "fetched": "2027-01-01"
+      "signal_reading": "A $2M ARC grant for Southwest Virginia workforce training is the kind of place-based investment that could build local skills in a region with broadband and economic-transition challenges. Its scale is modest, and the signal depends on whether the training teaches real AI and technical fluency or only basic credentials.",
+      "fetched": "2027-01-02"
     },
     {
-      "title": "Only 22% of Richmond Small Businesses Appear in ChatGPT, AI Search Visibility Study Finds - The Desert Sun",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWXUyemlSX1pJdWRWZ0JZbmdtNDFXLTVscUVHckxIajZkWFlDaV9qX1Y5NHF6X0NSVU9BN0tfbm1PTm9ndkFGSDRIN1BVYk51MHc4dzNHMnhGejNidnJWQ2F1Q3N3MmxNSnRROTF4NGFXS19NcUhJQnJoR2drRUlKQU1PX0V2MkdiRFJwSDF0bnE5MU5TLWl6U1Y5bnRKX195dzNaSTBWaVBLS2dQOU5DVWdNYUFSRmp4Q3owYTVWTTRFSkxWcTBWNzNQV1RISmlTMENNRTBQaE8?oc=5",
-      "source": "The Desert Sun",
-      "published": "2026-12-11",
-      "region": "Richmond Metro",
+      "title": "News Flash Archive - NPD E911 Division implements Artificial Intelligence (AI) system on non-emergency lines - City of Norfolk (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOZTdRTjJ2VWh3VXBWVTBTSU1qZVZpQ0hXOGRLa3FCZnRmdjVEb0cwcXRsTkNjLXExUHBnQjhuYURkbXFRTUtBbndVRlpVUndybEd4UjhNSnptd2FkOGJN?oc=5",
+      "source": "City of Norfolk (.gov)",
+      "published": "2026-11-09",
+      "region": "Hampton Roads",
       "scenario": "Software Does It For You",
-      "signal_reading": "Only 22% of Richmond small businesses appear in ChatGPT search results, so even in a metro hub most small firms have not adapted to AI-mediated discovery. Where small businesses do engage with AI, they are likely to rely on platform-driven tools such as visibility services, which is shallow adoption. It also shows a gap inside metro regions, not just between metros and rural areas.",
-      "fetched": "2027-01-01"
+      "signal_reading": "Norfolk's police E911 division deploying AI on non-emergency lines is platform-delivered adoption: a government office gets AI through a vendor tool, not through staff skill. It shows broad public-sector uptake that is shallow, with efficiency gains but little internal capability built.",
+      "fetched": "2027-01-02"
     },
     {
       "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US — ex-White House official warns Northern Virginia could become a Chinese AI hub - Tom's Hardware",
@@ -57,8 +57,8 @@
       "published": "2026-12-24",
       "region": "Northern Virginia",
       "scenario": "Pockets of Excellence",
-      "signal_reading": "Warnings that export-control loopholes could make Northern Virginia a hub for Chinese firms renting AI GPUs confirm that NoVA's compute concentration is deep and strategically significant. The capability gravity stays in the metro core, and it creates security and governance risks that could shape how concentrated AI capacity is regulated.",
-      "fetched": "2027-01-01"
+      "signal_reading": "The warning that export-control loopholes could make NoVA a hub for Chinese AI GPU rentals shows compute capacity piling up in one corridor. That is deep concentration, but much of it may serve outside interests and not build Virginia's own skills or spread capability to other regions.",
+      "fetched": "2027-01-02"
     }
   ]
 }
